@@ -23,6 +23,12 @@ Source of the public wiki page https://github.com/eccestanczyk/dfmc/wiki/Movemen
 - Tapping your own tile: touch = Wait; mouse click does nothing (Space waits).
 - Walking into a wall does nothing: no step, no turn spent, no step sound — one dull thud per press.
 
+## Terrain
+- **Water** — no one can stand on it; attacks and sight pass over it. Pushes stop at the edge like a wall.
+- **Lava** — walkable, but stepping on it burns 10% of max HP; Elemental creatures are immune. Enemies walk around it.
+- **Rubble** — walkable stone heaps that block line of sight both ways.
+- Each zone has its own mix (deep water in the Bog and the Underwater Cave, lava in the Flaming Hellscape). Boss floors have none.
+
 ## Traps
 - A trap that fires bursts red on its cell and leaves a cracked, dim plate behind for the rest of the floor. The plate is walkable and never fires again.
 - Warp traps throw you to a random free cell of the floor; summon traps spawn two enemies beside you; reveal traps show every trap on the floor.
