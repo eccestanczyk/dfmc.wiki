@@ -1,0 +1,18 @@
+# Interface
+
+Source of the public wiki page https://github.com/eccestanczyk/dfmc/wiki/Interface. Binding rules live in `docs/spec-ui.md`.
+
+## Screen corners
+- **Top-left**: floor and zone, gate progress, your mon's HP / SP / energy and statuses.
+- **Top-right**: the **minimap**, a fullscreen button under it, then the Survey Lens panel once a Lens has been used on the floor.
+- **Bottom-left**: the four ability slots (1–4 / pad face buttons) and the context action.
+- **Bottom-right**: **Bag** in the corner, **Settings** to its left, **Report a bug** above Settings.
+
+## Minimap
+- Shows only what you have explored: rooms as pale plates, corridors as strokes; water (blue), lava (orange), rubble (grey), locked doors (gold).
+- The stairs once you have seen them (gold square), items you have seen (green; bodies pale; keys gold), revealed traps (red), unfired plates and levers (gold).
+- Enemies appear only while they stand in your light (red dots; bosses bigger). The Survey Lens tells you *how many* are on the floor; the minimap only ever shows *where* the ones you can see are.
+- You are the gold dot. Tap the minimap to open the full map, where you can plot an auto-walk.
+
+## Bug reports
+- Report a bug (bottom-right, above Settings): pick a kind, write what happened, Send. A screenshot of the moment you opened the panel, the floor, your mon and the last messages go with it automatically. You see "Sent. Thank you." and nothing else.
