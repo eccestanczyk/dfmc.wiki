@@ -16,3 +16,7 @@ Source of the public wiki page https://github.com/eccestanczyk/dfmc/wiki/Interfa
 
 ## Bug reports
 - Report a bug (bottom-right, above Settings): pick a kind, write what happened, Send. A screenshot of the moment you opened the panel, the floor, your mon and the last messages go with it automatically. You see "Sent. Thank you." and nothing else.
+
+## Bag and items
+- The bag is a list: icon, name, count, and a **Use** (or **Aim**) button. Gear rows show the piece's icon in its grade colour with **Equip** or **Swap**; the three worn slots sit beside the list.
+- Hover (or focus) any row for its details — what a consumable does, a piece's lines. Items on the floor use the same icons.
