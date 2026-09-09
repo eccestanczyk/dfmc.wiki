@@ -6,6 +6,7 @@ Player-facing summary. Binding rules live in the dungeon repo: `docs/spec-floors
 - Movement is 4-way (orthogonal). A diagonal neighbour is two steps away.
 - Each step is one 100-energy action; the enemy pass resolves between steps.
 - Corner rule: a route never cuts a wall corner (`spec-targeting.md § 1`).
+- Nothing ever stands on a wall — not the player, not enemies, not displaced or summoned actors. There are no wall-walking creatures.
 
 ## Auto-walk
 1. **Trigger.** Tap or click a floor tile more than one step away. The route is previewed — an arrow on every tile crossed, the destination outlined. Tap the same tile again to walk. From the map overlay: pick a tile, confirm.
