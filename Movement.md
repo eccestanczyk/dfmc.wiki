@@ -25,7 +25,7 @@ Source of the public wiki page https://github.com/eccestanczyk/dfmc/wiki/Movemen
 
 ## Stairs and leaving
 - Stepping on the stairs asks: Descend or Stay. Enter descends, Esc stays.
-- On a checkpoint floor (B10, B20, …) the stairs also offer **Return to Geistburg**: the run ends there with everything you carry, no corpse. There is no exit on other floors except a Homeward Orb — or dying.
+- On a checkpoint floor (every 5th floor: B5, B10, …) the stairs also offer **Return to Geistburg**: the run ends there with everything you carry, no corpse. There is no exit on other floors except a Homeward Orb — or dying.
 
 ## Terrain
 - **Water** — no one can stand on it; attacks and sight pass over it. Pushes stop at the edge like a wall.
