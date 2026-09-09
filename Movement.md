@@ -23,6 +23,10 @@ Source of the public wiki page https://github.com/eccestanczyk/dfmc/wiki/Movemen
 - Tapping your own tile: touch = Wait; mouse click does nothing (Space waits).
 - Walking into a wall does nothing: no step, no turn spent, no step sound — one dull thud per press.
 
+## Stairs and leaving
+- Stepping on the stairs asks: Descend or Stay. Enter descends, Esc stays.
+- On a checkpoint floor (B10, B20, …) the stairs also offer **Return to Geistburg**: the run ends there with everything you carry, no corpse. There is no exit on other floors except a Homeward Orb — or dying.
+
 ## Terrain
 - **Water** — no one can stand on it; attacks and sight pass over it. Pushes stop at the edge like a wall.
 - **Lava** — walkable, but stepping on it burns 10% of max HP; Elemental creatures are immune. Enemies walk around it.
