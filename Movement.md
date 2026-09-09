@@ -1,6 +1,6 @@
 # Movement
 
-Player-facing summary. Binding rules live in the dungeon repo: `docs/spec-floors.md`, `docs/spec-targeting.md`, `docs/spec-engine.md`.
+Source of the public wiki page https://github.com/eccestanczyk/dfmc/wiki/Movement (wiki lives on the public `dfmc` repo — this private repo cannot host one on the Free plan). Edit here, then push to the wiki. Binding rules live in `docs/spec-floors.md`, `docs/spec-targeting.md` and `docs/spec-engine.md`.
 
 ## Basics
 - Movement is 4-way (orthogonal). A diagonal neighbour is two steps away.
@@ -9,7 +9,7 @@ Player-facing summary. Binding rules live in the dungeon repo: `docs/spec-floors
 - Nothing ever stands on a wall — not the player, not enemies, not displaced or summoned actors. There are no wall-walking creatures.
 
 ## Auto-walk
-1. **Trigger.** Tap or click a floor tile more than one step away. The route is previewed — an arrow on every tile crossed, the destination outlined. Tap the same tile again to walk. From the map overlay: pick a tile, confirm.
+1. **Trigger.** Tap or click a floor tile more than one step away. The route is previewed — an arrow on every tile crossed, the destination outlined. Tap the same tile again to walk. From the map overlay: pick a tile, then tap it again (or press Walk).
 2. **Where you can go.** Any *revealed* tile, in any room. Destination and every tile on the route must have been seen; unrevealed tiles refuse ("Unexplored — walk there first"). There is no same-room restriction (dropped 2026-09-09). The fog is the only limit.
 3. **Floor 0 — starter chamber.** The chamber is fully lit, so every floor tile is revealed, including the stairs in the alcove. The alcove is a paint region of the chamber, not a separate room; the old same-room check that refused walking to the stairs is gone (fixed 2026-09-09).
 4. **Route.** Genuine shortest path over revealed tiles (A*, Manhattan), corner rule honoured; among equally short routes the one with the fewest changes of heading.
@@ -21,3 +21,14 @@ Player-facing summary. Binding rules live in the dungeon repo: `docs/spec-floors
 ## Tap-to-move (one step)
 - Tapping an adjacent tile moves one step immediately, no preview.
 - Tapping your own tile: touch = Wait; mouse click does nothing (Space waits).
+- Walking into a wall does nothing: no step, no turn spent, no step sound — one dull thud per press.
+
+## Traps
+- A trap that fires bursts red on its cell and leaves a cracked, dim plate behind for the rest of the floor. The plate is walkable and never fires again.
+- Warp traps throw you to a random free cell of the floor; summon traps spawn two enemies beside you; reveal traps show every trap on the floor.
+
+## Targeting
+- Press an ability (button, 1–4, pad face): the legal cells light up and a cursor sits on the auto-picked target.
+- **Mouse:** press the same ability again to fire on the cell under the pointer. If the pointer is not on a legal cell, the ability is cancelled instead. Clicking a lit cell fires; clicking anywhere else cancels.
+- **Keyboard / pad:** Space, Enter or the same slot fires on the cursor cell; the map still refuses illegal cells.
+- **Anything else cancels:** Esc, walking, the context action, opening an overlay. Pressing a different ability switches to it.
