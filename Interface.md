@@ -36,7 +36,7 @@ In the bag every item row has a square Slot button: press it to put the item on 
 The game opens on a loading screen and shows one on every floor arrival — the gold alchemical circle turning over the floor's name — until everything on the other side has loaded.
 
 ## Fog and memory
-What you see now is lit. What you have seen is drawn dimmed. A room you have never entered is a bank of drifting mist over its whole footprint, its edge curling like smoke — nothing under it is brighter than ordinary memory, and the mist lifts the moment you step in.
+What you see now is lit. What you have seen is drawn dimmed. A room you have never entered is a bank of slowly drifting grey mist over its whole footprint, its edge curling like smoke — nothing under it is brighter than ordinary memory, and the mist lifts the moment you step in. Corridors you have not walked yet lie under the same mist, which thins cell by cell as you see them.
 
 ## Saves
 The game saves itself after every action you take and whenever you arrive on a floor — there is no save or load button. Close or reload the game mid-run and it comes back on the same floor, on the same tile, with the same enemies and items; the enemies' pending moves play out from the save first. Dying or returning to Geistburg ends the run save; the town then loads at its fixed spawn.
