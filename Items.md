@@ -1,6 +1,6 @@
 # Items
 
-A thrown Dart flies as itself, point first, to whatever it hits.
+A thrown Dart flies as itself, point first, to whatever it hits: pick a target, the dart flies, the hit lands, then the enemies take their turn. Aiming at an empty cell cancels the throw and keeps the Dart.
 
 Walk onto an item to take it; the message names it — "Potion acquired", "Worn Weapon acquired", "7 Ichor acquired".
 
