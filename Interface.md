@@ -29,6 +29,9 @@ Source of the public wiki page https://github.com/eccestanczyk/dfmc/wiki/Interfa
 - Slots 5–12 on the action bar hold items. In the bag, press **Slot** on an item and a window shows all twelve slots — pick where it goes (a taken slot is swapped out). Press the key that then shows on the button to take it off. Keys 5 and 6 are the first row; 7 8 9 0 - = add a second, smaller row of six.
 - A slot keeps its item's icon greyed when you run out.
 
+## Fog and memory
+What you see now is lit. What you have seen is drawn dimmed. A room you have never entered is a block of drifting mist over its whole footprint — nothing under it is brighter than ordinary memory, and the mist lifts the moment you step in.
+
 ## Saves
 The game saves itself after every action you take and whenever you arrive on a floor — there is no save or load button. Close or reload the game mid-run and it comes back on the same floor, on the same tile, with the same enemies and items; the enemies' pending moves play out from the save first. Dying or returning to Geistburg ends the run save; the town then loads at its fixed spawn.
 
