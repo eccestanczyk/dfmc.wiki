@@ -48,7 +48,7 @@ Source of the public wiki page https://github.com/eccestanczyk/dfmc/wiki/Movemen
 
 ## Targeting
 - Press an ability (button, 1–4, pad face): the legal cells light up and a cursor sits on the auto-picked target.
-- **Mouse:** press the same ability again to fire on the cell under the pointer. If the pointer is not on a legal cell, the ability is cancelled instead. Clicking a lit cell fires; clicking anywhere else cancels.
+- **Mouse:** press the same ability again to fire on the cell under the pointer. For an area ability, the pointer anywhere inside the highlighted area counts as aiming at it — click or hotkey fires. If the pointer is on neither a legal cell nor the current area, the ability is cancelled instead. Clicking a lit cell fires; clicking anywhere else cancels. The plate under the abilities shows what the ability does while you aim.
 - **Keyboard / pad:** Space, Enter or the same slot fires on the cursor cell; the map still refuses illegal cells.
 - **Anything else cancels:** Esc, walking, the context action, opening an overlay. Pressing a different ability switches to it.
 
