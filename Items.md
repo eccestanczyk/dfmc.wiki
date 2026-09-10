@@ -7,3 +7,6 @@ Source of the public wiki page https://github.com/eccestanczyk/dfmc/wiki/Items. 
 - **Soul Anchor** — a self-revive. Forged at the crafting table for a large sum of Scrap and Ichor; it never drops and is never sold. You can hold only one, and it packs itself for your next descent. It does nothing from the bag: the moment your mon would die, the anchor shatters and your mon stands up again at full HP where it fell, every status cleared. After that, the next death is real.
 - **Bodies and sacks** — a mon that dies leaves a bone pile where it fell, with everything it carried; the starter comes home instead and leaves a burlap sack. Walk any mon onto it to recover the lot into the run.
 - Neither works in the Halls of beginning.
+
+## Where drops land
+Drops never pile up on one tile. If a kill pays more than one item, the extras land on the nearest free floor tiles around the body, so each is one step to pick up.
