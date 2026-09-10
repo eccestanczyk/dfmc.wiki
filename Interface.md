@@ -4,6 +4,7 @@ Source of the public wiki page https://github.com/eccestanczyk/dfmc/wiki/Interfa
 
 ## Screen corners
 - **Top-left**: floor and zone, gate progress, your mon's HP / SP / energy and statuses.
+- **Bottom-right**: the bag, the settings wheel, and a small camera button that opens a zoom slider; the mouse wheel over the game zooms too, separately for the dungeon and the town, and it is remembered.
 - **Top-right**: the **minimap**, a fullscreen button under it, then the All-seeing Eye panel once an Eye has been used on the floor.
 - **Bottom-left**: the four ability slots (1–4 / pad face buttons) and the context action.
 - **Bottom-right**: **Bag** (the sack) in the corner, **Settings** to its left, **Report a bug** above the Bag.
