@@ -1,5 +1,7 @@
 # Movement
 
+Press and drag anywhere on the floor — including on an item or a creature — and the stick appears under your finger or pointer.
+
 A portal trap leaves two marks: the cracked grey plate where you fell in, and a small grey portal still slowly turning where you came out.
 
 Every floor is generated fresh each time you enter it — layout, enemies, items and drops all change; only the gate type follows its dealt sequence. A run resumed from its save is the same floor it saved.
