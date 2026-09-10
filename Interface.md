@@ -28,3 +28,6 @@ Source of the public wiki page https://github.com/eccestanczyk/dfmc/wiki/Interfa
 ## Quickslots
 - Slots 5–12 on the action bar hold items. In the bag, press **Slot** on an item and a window shows all twelve slots — pick where it goes (a taken slot is swapped out). Press the key that then shows on the button to take it off. Keys 5 and 6 are the first row; 7 8 9 0 - = add a second, smaller row of six.
 - A slot keeps its item's icon greyed when you run out.
+
+## Arriving on a floor
+A loading screen shows the floor, its name, the zone and a tip while the floor is laid out. Nothing moves under it; you get control back when it fades.
