@@ -23,6 +23,7 @@ The bug button and its panel stay on top of every menu, card and window, and the
 - Hover (or focus) any row for its details — what a consumable does, a piece's lines. Items on the floor use the same icons.
 
 ## Reading the screen
+Bottom-left: HP, SP and an XP strip that fills toward the next level, with the mon's face beside them. Tap the face for the stat sheet — level and XP, HP/SP, Attack, Defense, Speed and Utility with their grades, the creature's description, and its four abilities with what each does and when it upgrades.
 - Top left: the floor and its name; under it the stairs gate, your run Scrap and Ichor, and the next checkpoint. Hover it for the full rundown.
 - Town panels keep their rules behind a small **?** — hover or focus it.
 
