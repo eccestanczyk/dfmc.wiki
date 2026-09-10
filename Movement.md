@@ -44,7 +44,7 @@ Source of the public wiki page https://github.com/eccestanczyk/dfmc/wiki/Movemen
 
 ## Traps
 - A trap that fires announces itself in a banner at the top of the screen, bursts red on its cell and leaves a cracked, dim plate behind for the rest of the floor. The plate is walkable and never fires again.
-- Warp traps throw you to a random free cell of the floor; summon traps spawn two enemies beside you; reveal traps show every trap on the floor.
+- Warp traps throw you to a random free cell of the floor; summon traps spawn two enemies beside you; reveal traps — a blinking, bloodshot eye set in the floor — show every trap on the floor.
 
 ## Targeting
 - Press an ability (button, 1–4, pad face): the legal cells light up and a cursor sits on the auto-picked target.
