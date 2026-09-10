@@ -1,5 +1,7 @@
 # Items
 
+A thrown Dart flies as itself, point first, to whatever it hits.
+
 Walk onto an item to take it; the message names it — "Potion acquired", "Worn Weapon acquired", "7 Ichor acquired".
 
 Source of the public wiki page https://github.com/eccestanczyk/dfmc/wiki/Items. Binding rules live in `docs/spec-consumables.md` and `docs/spec-run.md`.
