@@ -27,6 +27,7 @@ The bug button and its panel stay on top of every menu, card and window, and the
 - Town panels keep their rules behind a small **?** — hover or focus it.
 
 ## Quickslots
+In the bag every item row has a square Slot button: press it to put the item on the next free quickslot; once slotted it shows the key under the word, e.g. Slot [7], and pressing it again takes the item off.
 - Slots 5–12 on the action bar hold items. In the bag, press **Slot** on an item and a window shows all twelve slots — pick where it goes (a taken slot is swapped out). Press the key that then shows on the button to take it off. Keys 5 and 6 are the first row; 7 8 9 0 - = add a second, smaller row of six.
 - A slot keeps its item's icon greyed when you run out.
 
