@@ -15,6 +15,7 @@ Source of the public wiki page https://github.com/eccestanczyk/dfmc/wiki/Interfa
 - You are the gold dot. Tap the minimap to open the full map, where you can plot an auto-walk.
 
 ## Bug reports
+The bug button and its panel stay on top of every menu, card and window, and the button always works — report from wherever you are.
 - Report a bug (bottom-right, above the Bag): pick a kind, write what happened, Send. A screenshot of the moment you opened the panel, the floor, your mon and the last messages go with it automatically. You see "Sent. Thank you." and nothing else.
 
 ## Bag and items
