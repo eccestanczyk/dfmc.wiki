@@ -31,7 +31,7 @@ Source of the public wiki page https://github.com/eccestanczyk/dfmc/wiki/Movemen
 - **Water** — no one can stand on it; attacks and sight pass over it. Pushes stop at the edge like a wall.
 - **Lava** — walkable, but stepping on it burns 10% of max HP; Elemental creatures are immune. Enemies walk around it.
 - **Rubble** — walkable stone heaps that block line of sight both ways.
-- **Corner cracks** — sight never slips diagonally between two blockers that only touch at a corner (a wall and the rock beside it). What is behind a wall's shoulder stays dark until you round it.
+- **Line of sight is a straight line** from the middle of your tile to the middle of the target. Anything solid on that line hides the tile; it may graze a single corner but never slip between two. So a side corridor shows one tile until you stand in line with it, and if you can see a tile, whatever stands on it can see you.
 - Each zone has its own mix (deep water in the Bog and the Underwater Cave, lava in the Flaming Hellscape). Boss floors have none.
 
 ## Traps
