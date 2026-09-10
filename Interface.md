@@ -20,3 +20,7 @@ Source of the public wiki page https://github.com/eccestanczyk/dfmc/wiki/Interfa
 ## Bag and items
 - The bag is a list: icon, name, count, and a **Use** (or **Aim**) button. Gear rows show the piece's icon in its grade colour with **Equip** or **Swap**; the three worn slots sit beside the list.
 - Hover (or focus) any row for its details — what a consumable does, a piece's lines. Items on the floor use the same icons.
+
+## Reading the screen
+- Top left: the floor and its name; under it the stairs gate, your run Scrap and Ichor, and the next checkpoint. Hover it for the full rundown.
+- Town panels keep their rules behind a small **?** — hover or focus it.
