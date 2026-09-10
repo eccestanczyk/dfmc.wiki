@@ -1,5 +1,7 @@
 # Movement
 
+Every floor is generated fresh each time you enter it — layout, enemies, items and drops all change; only the gate type follows its dealt sequence. A run resumed from its save is the same floor it saved.
+
 Source of the public wiki page https://github.com/eccestanczyk/dfmc/wiki/Movement (wiki lives on the public `dfmc` repo — this private repo cannot host one on the Free plan). Edit here, then push to the wiki. Binding rules live in `docs/spec-floors.md`, `docs/spec-targeting.md` and `docs/spec-engine.md`.
 
 ## Basics
