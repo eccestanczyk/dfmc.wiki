@@ -33,7 +33,7 @@ In the bag every item row has a square Slot button: press it to put the item on 
 - A slot keeps its item's icon greyed when you run out.
 
 ## Fog and memory
-What you see now is lit. What you have seen is drawn dimmed. A room you have never entered is a block of drifting mist over its whole footprint — nothing under it is brighter than ordinary memory, and the mist lifts the moment you step in.
+What you see now is lit. What you have seen is drawn dimmed. A room you have never entered is a bank of drifting mist over its whole footprint, its edge curling like smoke — nothing under it is brighter than ordinary memory, and the mist lifts the moment you step in.
 
 ## Saves
 The game saves itself after every action you take and whenever you arrive on a floor — there is no save or load button. Close or reload the game mid-run and it comes back on the same floor, on the same tile, with the same enemies and items; the enemies' pending moves play out from the save first. Dying or returning to Geistburg ends the run save; the town then loads at its fixed spawn.
