@@ -6,7 +6,7 @@ Source of the public wiki page https://github.com/eccestanczyk/dfmc/wiki/Interfa
 - **Top-left**: floor and zone, gate progress, your mon's HP / SP / energy and statuses.
 - **Top-right**: the **minimap**, a fullscreen button under it, then the Survey Lens panel once a Lens has been used on the floor.
 - **Bottom-left**: the four ability slots (1–4 / pad face buttons) and the context action.
-- **Bottom-right**: **Bag** in the corner, **Settings** to its left, **Report a bug** above Settings.
+- **Bottom-right**: **Bag** (the sack) in the corner, **Settings** to its left, **Report a bug** above the Bag.
 
 ## Minimap
 - Shows only what you have explored: rooms as pale plates, corridors as strokes; water (blue), lava (orange), rubble (grey), locked doors (gold).
@@ -15,7 +15,7 @@ Source of the public wiki page https://github.com/eccestanczyk/dfmc/wiki/Interfa
 - You are the gold dot. Tap the minimap to open the full map, where you can plot an auto-walk.
 
 ## Bug reports
-- Report a bug (bottom-right, above Settings): pick a kind, write what happened, Send. A screenshot of the moment you opened the panel, the floor, your mon and the last messages go with it automatically. You see "Sent. Thank you." and nothing else.
+- Report a bug (bottom-right, above the Bag): pick a kind, write what happened, Send. A screenshot of the moment you opened the panel, the floor, your mon and the last messages go with it automatically. You see "Sent. Thank you." and nothing else.
 
 ## Bag and items
 - The bag is a list: icon, name, count, and a **Use** (or **Aim**) button. Gear rows show the piece's icon in its grade colour with **Equip** or **Swap**; the three worn slots sit beside the list.
@@ -24,3 +24,7 @@ Source of the public wiki page https://github.com/eccestanczyk/dfmc/wiki/Interfa
 ## Reading the screen
 - Top left: the floor and its name; under it the stairs gate, your run Scrap and Ichor, and the next checkpoint. Hover it for the full rundown.
 - Town panels keep their rules behind a small **?** — hover or focus it.
+
+## Quickslots
+- Slots 5 and 6 on the action bar hold items. In the bag, press **Slot** on an item to put it there (and again to take it off). Keys 5 and 6 use them; 7 8 9 0 - = add a second, smaller row of six.
+- A slot keeps its item's icon greyed when you run out.

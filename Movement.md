@@ -31,6 +31,7 @@ Source of the public wiki page https://github.com/eccestanczyk/dfmc/wiki/Movemen
 - **Water** — no one can stand on it; attacks and sight pass over it. Pushes stop at the edge like a wall.
 - **Lava** — walkable, but stepping on it burns 10% of max HP; Elemental creatures are immune. Enemies walk around it.
 - **Rubble** — walkable stone heaps that block line of sight both ways.
+- **Corner cracks** — sight never slips diagonally between two blockers that only touch at a corner (a wall and the rock beside it). What is behind a wall's shoulder stays dark until you round it.
 - Each zone has its own mix (deep water in the Bog and the Underwater Cave, lava in the Flaming Hellscape). Boss floors have none.
 
 ## Traps
@@ -42,3 +43,12 @@ Source of the public wiki page https://github.com/eccestanczyk/dfmc/wiki/Movemen
 - **Mouse:** press the same ability again to fire on the cell under the pointer. If the pointer is not on a legal cell, the ability is cancelled instead. Clicking a lit cell fires; clicking anywhere else cancels.
 - **Keyboard / pad:** Space, Enter or the same slot fires on the cursor cell; the map still refuses illegal cells.
 - **Anything else cancels:** Esc, walking, the context action, opening an overlay. Pressing a different ability switches to it.
+
+## Checkpoints and leaving
+- Every fifth floor is a checkpoint floor. Its stairs let you **return to Geistburg** with everything you carry; every other staircase only goes down.
+- Clearing a checkpoint floor registers it at the dungeon entrance. Coming back to it lands you in a quiet antechamber above the next floor — no enemies, the stairs ahead and the way out both open. Going down from there is a fresh floor.
+- Passing a checkpoint refills HP and SP and banks your Scrap and Ichor.
+
+## Traps
+- A revealed trap shows what it is: a **portal** (throws you across the floor), a **summoning circle** (an ambush — two enemies answer), or a **watching eye** (reveals every trap on the floor). A sprung trap stays on the floor, dead, and never fires again.
+- Traps play out before you can act again: a portal pulls you in and spits you out elsewhere; an ambush materialises around you.
