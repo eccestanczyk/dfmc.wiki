@@ -45,3 +45,6 @@ The game saves itself after every action you take and whenever you arrive on a f
 
 ## Arriving on a floor
 A loading screen shows the floor, its name, the zone and a tip while the floor is laid out. Nothing moves under it; you get control back when it fades.
+
+## Cutscenes
+When a scene plays, the rest of the interface hides and a dialogue box sits at the bottom of the screen with the speakers' portraits and name cards on its top edge; lines are voiced and the text appears as it is spoken. Click, tap, Enter or Space completes the line and then moves to the next; any input shows a Skip button bottom-right (Esc skips too). A skipped scene counts as seen.
