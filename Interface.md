@@ -59,3 +59,8 @@ When a scene plays, the rest of the interface hides and a dialogue box sits at t
 - The interact button is the circle centred just above your slot bar. It appears only when there is something to do, and its hotkey is on the badge. **The icon tells you what it will do**: an **eye** to inspect, a **hand** to throw a lever, a **down arrow** to take the stairs, a **key** to unlock a door.
 
 - **Pressing a slot again fires it.** That is true of an item on a quickslot exactly as it is of an ability: the first press opens the aim, the second commits it on whatever you are pointing at. With no mouse — keyboard or pad — it fires on the cursor cell.
+
+## Remapping the keys
+- **Settings → Controls · remap.** Click the key beside an action, press the new one. Esc keeps the old key, and **Defaults** puts the whole lot back.
+- A key can only do one thing: try to take one that is already in use and it tells you what owns it, and nothing changes.
+- Three things stay put on purpose — the arrows always move, Enter always confirms, Esc always backs out — and the number row belongs to your slots.
