@@ -15,3 +15,8 @@ Source of the public wiki page https://github.com/eccestanczyk/dfmc/wiki/Items. 
 
 ## Where drops land
 Drops never pile up on one tile. If a kill pays more than one item, the extras land on the nearest free floor tiles around the body, so each is one step to pick up.
+
+## Coming back to Geistburg
+- You keep **up to five of each item** on you. Anything over five goes into the bank on arrival, and **all** your Scrap and Ichor is banked whatever the amount.
+- What was banked floats up the screen as you arrive — one line per thing, with its icon, so you can see what went in without opening anything.
+- The bank lists its stored items beside the Scrap and Ichor. **Take** pulls a class back out, but only as far as five: it can never overfill you.

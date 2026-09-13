@@ -2,7 +2,7 @@
 
 Press and drag anywhere on the floor — including on an item or a creature — and the stick appears under your finger or pointer.
 
-The stairs down are an open stone stairwell; while the floor's gate holds they are a locked, wax-sealed trapdoor. Step onto a sealed one and it tells you what would open it — how many kills are left, which lever is unthrown, that a key turns it.
+The stairs down are an open stone stairwell; while the floor's gate holds they are a locked, wax-sealed trapdoor. Step onto a sealed one and it tells you what would open it — how many kills are left, which lever is unthrown, that a key turns it. **Standing on a sealed staircase does not tie your hands**: if a lever, a door or something to Inspect is beside you, the interact button offers that instead, and falls back to the stairs when there is nothing else.
 
 A portal is a spinning alchemical circle — purple and fast while it is live, grey and slowly turning once spent, both where you fell in and where you came out.
 
@@ -74,13 +74,19 @@ The floor starts buried under drifting smoke. Walk toward a patch and it thins a
 ## Checkpoints and leaving
 - Every fifth floor is a checkpoint floor. Its stairs let you **return to Geistburg** with everything you carry; every other staircase only goes down.
 - Clearing a checkpoint floor registers it at the dungeon entrance. Coming back to it lands you in a quiet antechamber above the next floor — no enemies, the stairs ahead and the way out both open. Going down from there is a fresh floor.
+- The entrance opens on the **deepest checkpoint you have unlocked**, so the usual run needs no picking at all. Choose a shallower one any time you want to farm it; closing the panel forgets the choice.
 - Passing a checkpoint refills HP and SP and banks your Scrap and Ichor.
 - **If you die, you do not leave.** The stairs, the checkpoint exit and the Homeward Orb are all refused once you are down: your bag, your gear and your purse are on your body, on the floor you fell on, and the only way back to them is to go and get them.
 
 ## Traps
 - **Stone spires** block the way and block sight. Hit one and it cracks, then bursts into a heap of rubble you can walk over; sometimes there is a little Scrap in it. Rubble and the loose rock heaps already on the floor lie flat — they never cover you, an item or a body.
-- A pressure plate is a carved stone disc set in the floor. Step on it and the carving lights red and stays lit for the rest of the floor — plates are one-way and never reset.
+- A pressure plate is a carved stone disc set in the floor. Step on it and the carving lights red and **stays lit** for the rest of the floor — plates are one-way and never reset. The line under it reads *Pressure plate activated.* (a lever says *Lever activated.*).
+- **Some plates are traps wearing a plate's face.** You cannot tell until you stand on one. When one goes off it is an ambush, and what it leaves behind is the burnt summoning circle, not a lit plate.
 - A revealed trap shows what it is: a **portal** (throws you across the floor), a **summoning circle** (an ambush — two enemies answer), or a **watching eye** (reveals every trap on the floor). A sprung trap stays on the floor, dead, and never fires again.
 - Traps play out before you can act again: a portal pulls you in and spits you out elsewhere; an ambush materialises around you.
 - **The watching eye** rises out of the floor on top of you, opens, throws a ring of sick green light out across the room, closes and sinks back under your feet. Everything it saw stays on your map.
 - The map only ever shows what you have explored. A revealed trap appears on it once you have seen the ground it sits on — knowing a trap exists is not the same as knowing the room it is in.
+
+## Your creature in town
+- Your bound creature walks Geistburg behind you, a step or so back, along the route you actually took rather than cutting across props. It walks with the same gait it uses in the dungeon and turns to face the way it is going.
+- Revive it at the Soulbinder and it falls in behind you straight away — it no longer has to shake itself loose of the shrine first.
