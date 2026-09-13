@@ -20,3 +20,9 @@ Drops never pile up on one tile. If a kill pays more than one item, the extras l
 - You keep **up to five of each item** on you. Anything over five goes into the bank on arrival, and **all** your Scrap and Ichor is banked whatever the amount.
 - What was banked floats up the screen as you arrive — one line per thing, with its icon, so you can see what went in without opening anything.
 - The bank lists its stored items beside the Scrap and Ichor. **Take** pulls a class back out, but only as far as five: it can never overfill you.
+
+## Your inventory in town
+- Press **I** in Geistburg to open it. It is a grid of tiles: the art, the name, and one badge in the corner — how many you hold for an item, the tier in roman numerals for a piece of gear.
+- **Identical gear stacks.** Two pieces only stack if you could not tell them apart: same type, tier, grade, refinement and the same lines at the same values. Anything rolled differently keeps its own tile.
+- The **Bank** tab sits beside Carried, with your Scrap and Ichor above both. Tap a stored item to take it out — up to five, never more.
+- Clicking a piece of gear takes you to the crafting table, where it is upgraded and equipped.
