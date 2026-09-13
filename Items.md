@@ -26,3 +26,5 @@ Drops never pile up on one tile. If a kill pays more than one item, the extras l
 - **Identical gear stacks.** Two pieces only stack if you could not tell them apart: same type, tier, grade, refinement and the same lines at the same values. Anything rolled differently keeps its own tile.
 - The **Bank** tab sits beside Carried, with your Scrap and Ichor above both. Tap a stored item to take it out — up to five, never more.
 - Clicking a piece of gear takes you to the crafting table, where it is upgraded and equipped.
+
+- **A piece of gear carries at most one line of each kind.** No more two Attack lines on the same weapon, and no more than one “Damage vs …” whatever creature it names.
