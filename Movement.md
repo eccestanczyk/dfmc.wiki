@@ -91,3 +91,8 @@ The floor starts buried under drifting smoke. Walk toward a patch and it thins a
 ## Your creature in town
 - Your bound creature walks Geistburg behind you, a step or so back, along the route you actually took rather than cutting across props. It walks with the same gait it uses in the dungeon and turns to face the way it is going.
 - Revive it at the Soulbinder and it falls in behind you straight away — it no longer has to shake itself loose of the shrine first.
+
+## Walking, and being interrupted
+- **Autowalk speeds up when the way is long** and slows back to its normal pace as it arrives, so the last few cells are still easy to read.
+- **Anything that hits you stops you.** Held keys, the stick and an autowalk all drop the moment you take a blow — you will not walk three more cells into it before you notice.
+- **While something is in view the stick turns dark red** and its dead centre grows: a small nudge in a fight no longer becomes a step.
