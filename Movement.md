@@ -2,7 +2,7 @@
 
 Press and drag anywhere on the floor — including on an item or a creature — and the stick appears under your finger or pointer.
 
-The stairs down are an open stone stairwell; while the floor's gate holds they are a locked, wax-sealed trapdoor.
+The stairs down are an open stone stairwell; while the floor's gate holds they are a locked, wax-sealed trapdoor. Step onto a sealed one and it tells you what would open it — how many kills are left, which lever is unthrown, that a key turns it.
 
 A portal is a spinning alchemical circle — purple and fast while it is live, grey and slowly turning once spent, both where you fell in and where you came out.
 
@@ -19,6 +19,21 @@ Source of the public wiki page https://github.com/eccestanczyk/dfmc/wiki/Movemen
 ## Auto-walk
 1. **Trigger.** Tap or click a floor tile more than one step away. The route is previewed — an arrow on every tile crossed, the destination outlined. Tap the same tile again to walk. From the map overlay: pick a tile, then tap it again (or press Walk).
 2. **Where you can go.** Any *revealed* tile, in any room. Destination and every tile on the route must have been seen; unrevealed tiles refuse ("Unexplored — walk there first"). There is no same-room restriction (dropped 2026-09-09). The fog is the only limit.
+
+### Stone and rubble
+
+Heaps of blasted stone lie about the floor. You can walk over them and anything dropped on one sits on top of it.
+
+**Stone spires** are different: tall rocks you cannot walk through and cannot see past. Hit one and it cracks, and the cracks deepen as it weakens — there is no health bar, the stone itself is the readout. Break it and it collapses in a cloud of dust, leaving rubble you can walk straight over. A spire takes about as much work as one of the floor's monsters, and nothing ever spawns on top of one.
+
+### The ambush trap
+
+A pentagram burnt into the floor, glowing red. Step on it and the circle flares, something laughs, and whatever was waiting warps in around you. Nothing spins: the circle swells and falls back. Once it has sprung the pentagram stays where it is, grey and dead, under your feet for the rest of the floor, and it will not catch you twice.
+- The circle and the shapes coming out of it burn **dark red**, not white — the things it calls arrive as red silhouettes that resolve into themselves.
+
+### The fog
+
+The floor starts buried under drifting smoke. Walk toward a patch and it thins and pulls apart as you get close, and it never comes back — what you have opened stays open for the rest of the run, leaving a room does not re-fog it, and a save keeps it.
 3. **Floor 0 — starter chamber.** The chamber is fully lit, so every floor tile is revealed, including the stairs in the alcove. The alcove is a paint region of the chamber, not a separate room; the old same-room check that refused walking to the stairs is gone (fixed 2026-09-09).
 4. **Route.** Genuine shortest path over revealed tiles (A*, Manhattan), corner rule honoured; among equally short routes the one with the fewest changes of heading.
 5. **Refused before it starts** when an enemy is in view ("Not while something is watching"), the target is a wall, or no revealed route exists ("No known way there").
@@ -34,6 +49,10 @@ Source of the public wiki page https://github.com/eccestanczyk/dfmc/wiki/Movemen
 ## Stairs and leaving
 - Stepping on the stairs asks: Descend or Stay. Enter descends, Esc stays.
 - On a checkpoint floor (B1, B6, B11, B16 … — every 5 floors, starting at B1) the stairs also offer **Return to Geistburg**: the run ends there with everything you carry, no corpse. There is no exit on other floors except a Homeward Orb — or dying.
+
+## The fog and the dark
+- Smoke hides what you have never seen, and it never comes back once it lifts.
+- A room you have already walked through stays on your map but goes **dark** once you leave its light — you remember the shape, not what is in it. Step back in and it lights up again. The walls keep their own light either way.
 
 ## Terrain
 - **Water** — no one can stand on it; attacks and sight pass over it. Pushes stop at the edge like a wall.
@@ -56,7 +75,12 @@ Source of the public wiki page https://github.com/eccestanczyk/dfmc/wiki/Movemen
 - Every fifth floor is a checkpoint floor. Its stairs let you **return to Geistburg** with everything you carry; every other staircase only goes down.
 - Clearing a checkpoint floor registers it at the dungeon entrance. Coming back to it lands you in a quiet antechamber above the next floor — no enemies, the stairs ahead and the way out both open. Going down from there is a fresh floor.
 - Passing a checkpoint refills HP and SP and banks your Scrap and Ichor.
+- **If you die, you do not leave.** The stairs, the checkpoint exit and the Homeward Orb are all refused once you are down: your bag, your gear and your purse are on your body, on the floor you fell on, and the only way back to them is to go and get them.
 
 ## Traps
+- **Stone spires** block the way and block sight. Hit one and it cracks, then bursts into a heap of rubble you can walk over; sometimes there is a little Scrap in it. Rubble and the loose rock heaps already on the floor lie flat — they never cover you, an item or a body.
+- A pressure plate is a carved stone disc set in the floor. Step on it and the carving lights red and stays lit for the rest of the floor — plates are one-way and never reset.
 - A revealed trap shows what it is: a **portal** (throws you across the floor), a **summoning circle** (an ambush — two enemies answer), or a **watching eye** (reveals every trap on the floor). A sprung trap stays on the floor, dead, and never fires again.
 - Traps play out before you can act again: a portal pulls you in and spits you out elsewhere; an ambush materialises around you.
+- **The watching eye** rises out of the floor on top of you, opens, throws a ring of sick green light out across the room, closes and sinks back under your feet. Everything it saw stays on your map.
+- The map only ever shows what you have explored. A revealed trap appears on it once you have seen the ground it sits on — knowing a trap exists is not the same as knowing the room it is in.

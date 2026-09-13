@@ -7,6 +7,14 @@ Source of the public wiki page https://github.com/eccestanczyk/dfmc/wiki/Enemies
 - From B20, one floor in about seven hides a **monster house**: a room full of bait items where a second roster wakes the moment you step in.
 - Boss floors (every 10) hold the zone's lord and its two escorts instead of a roster.
 
+## Lords are big
+- A lord stands on a **2x2 block of 4 cells**, not on one. All four are solid: you cannot walk through any of them, and you cannot see past them.
+- Because its body is 4 cells wide, it **strikes from whichever of its cells is nearest you**, and an attack of yours that covers **any** of the four hits it.
+- It walks like the block it is: a gap one cell wide is not a gap to it, so it comes round the corner rather than squeezing through.
+- **A lord is drawn as itself** — its own portrait from the codex, not a stand-in.
+- **Its den is an arena**: one walled room, no corridors and no side rooms, nothing on the floor but the lord and its two escorts. You come in at the south wall, it holds the middle, and the stairs are behind it — they do not open until it falls.
+- When a lord falls, **its hoard drops on the floor where it died** — there is no reward screen, and nothing is safe until you carry it out. The egg it leaves is the exception: that goes to the hatchery.
+
 ## Mutants
 - About one spawn in forty is a **mutant** — the line's off-colour form. It is named "Mutant …" and drawn in its mutant colours.
 - A mutant is one soul grade stronger than its kin: more Attack, Defense and HP, the same Speed.

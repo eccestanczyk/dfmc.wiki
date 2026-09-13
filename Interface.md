@@ -4,9 +4,10 @@ Source of the public wiki page https://github.com/eccestanczyk/dfmc/wiki/Interfa
 
 ## Screen corners
 - **Top-left**: floor and zone, gate progress, your mon's HP / SP / energy and statuses.
-- Your bound creature walks with you around Geistburg and the void chamber — it follows your path a step behind.
+- Your bound creature walks with you around Geistburg and the void chamber — it follows your path a step behind, taking the route you took around buildings rather than cutting corners, and turning to face the way it is going.
+- Everyone in town — you, your creature and the townsfolk — breathes gently while standing still, and passes behind a building or a prop until you are south of its base.
 - Browser zoom (Ctrl +/−) does not change the game's size; use the camera zoom instead.
-- **Bottom-right**: the bag, the settings wheel, and a small camera button that opens a zoom slider; the mouse wheel over the game zooms too, separately for the dungeon and the town, and it is remembered.
+- **Bottom-right**: the bag, the settings wheel, and a small camera button that opens a zoom slider; the mouse wheel over the game zooms too, separately for the dungeon and the town, and it is remembered. Tap anywhere off the slider to put it away.
 - **Top-right**: the **minimap**, a fullscreen button under it, then the All-seeing Eye panel once an Eye has been used on the floor.
 - **Bottom-left**: the four ability slots (1–4 / pad face buttons) and the context action.
 - **Bottom-right**: **Bag** (the sack) in the corner, **Settings** to its left, **Report a bug** above the Bag.
@@ -26,7 +27,7 @@ The bug button and its panel stay on top of every menu, card and window, and the
 - Hover (or focus) any row for its details — what a consumable does, a piece's lines. Items on the floor use the same icons.
 
 ## Reading the screen
-Bottom-left: HP, SP and an XP strip that fills toward the next level, with the mon's face beside them. Tap the face for the stat sheet — level and XP, HP/SP, Attack, Defense, Speed and Utility with their grades, the creature's description, and its four abilities with what each does and when it upgrades.
+Bottom-left: HP, SP and an XP strip that fills toward the next level, with the mon's face just above them on the left. Tap the face for the stat sheet — level and XP, HP/SP, Attack, Defense, Speed and Utility with their grades, the creature's description, and its four abilities with what each does and when it upgrades.
 - Top left: the floor and its name; under it the stairs gate, your run Scrap and Ichor, and the next checkpoint. Hover it for the full rundown.
 - Town panels keep their rules behind a small **?** — hover or focus it.
 
@@ -36,10 +37,10 @@ In the bag every item row has a square Slot button: press it to put the item on 
 - A slot keeps its item's icon greyed when you run out.
 
 ## Loading
-The game opens on a loading screen and shows one on every floor arrival — the gold alchemical circle turning over the floor's name — until everything on the other side has loaded.
+The game opens on a loading screen and shows one on every floor arrival — the gold alchemical circle turning over the floor's name — until everything on the other side has loaded. The circle keeps turning even while the game is at its busiest loading in, so a still ring means something is wrong rather than something is slow.
 
 ## Fog and memory
-What you see now is lit. What you have seen is drawn dimmed. A room you have never entered is a bank of slowly drifting grey mist over its whole footprint, its edge curling like smoke — nothing under it is brighter than ordinary memory, and the mist lifts the moment you step in. Corridors you have not walked yet lie under the same mist, which thins cell by cell as you see them.
+What you see now is lit. What you have seen is drawn dimmed. A room you have never entered is a bank of grey mist over its whole footprint, slowly breathing, its edge ragged like smoke rather than ruled — nothing under it is brighter than ordinary memory, and the mist lifts the moment you step in. Corridors you have not walked yet lie under the same mist, which thins cell by cell as you see them.
 
 ## Saves
 The game saves itself after every action you take and whenever you arrive on a floor — there is no save or load button. Close or reload the game mid-run and it comes back on the same floor, on the same tile, with the same enemies and items; the enemies' pending moves play out from the save first. Dying or returning to Geistburg ends the run save; the town then loads at its fixed spawn.
@@ -50,4 +51,9 @@ A loading screen shows the floor, its name, the zone and a tip while the floor i
 ## Cutscenes
 The first time you stand in Geistburg, Deca greets you — the arrival plays itself, once.
 
-When a scene plays, the rest of the interface hides and a dialogue box sits at the bottom of the screen with the speakers' portraits and name cards on its top edge; lines are voiced and the text appears as it is spoken. Click, tap, Enter or Space completes the line and then moves to the next; any input shows a Skip button bottom-right (Esc skips too). A skipped scene counts as seen.
+When a scene plays, the rest of the interface hides and a dialogue box sits at the bottom of the screen with the speakers' portraits and name cards on its top edge; lines are voiced and the text appears as it is spoken. Click, tap, Enter or Space completes the line and then moves to the next; any input shows a Skip button bottom-right (Esc skips too). A skipped scene counts as seen. The box is always the same size, whatever the screen; a long speech is broken into pages, and a small arrow at its corner means there is more to read — tap to go on.
+- Black miasma laps at the south, east and west edges of Geistburg — the city sits on it rather than on any ground you can reach.
+
+## Traps and the interact button
+- A revealed trap tells you what it is: hover it with the mouse, or stand on it, and its name appears with **(active)** or **(inactive)** underneath — active means it can still spring, inactive means it is spent.
+- The interact button is the circle centred just above your slot bar. It appears only when there is something to do, and its hotkey is on the badge. **The icon tells you what it will do**: an **eye** to inspect, a **hand** to throw a lever, a **down arrow** to take the stairs, a **key** to unlock a door.
