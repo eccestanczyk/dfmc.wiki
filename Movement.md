@@ -96,3 +96,9 @@ The floor starts buried under drifting smoke. Walk toward a patch and it thins a
 - **Autowalk speeds up when the way is long** and slows back to its normal pace as it arrives, so the last few cells are still easy to read.
 - **Anything that hits you stops you.** Held keys, the stick and an autowalk all drop the moment you take a blow — you will not walk three more cells into it before you notice.
 - **While something is in view the stick turns dark red** and its dead centre grows: a small nudge in a fight no longer becomes a step.
+
+## The camera
+- **Zooming, going fullscreen or resizing the window no longer drags the character across the screen.** The view is re-drawn at the new size rather than sliding to it.
+- Rolling the wheel shows the zoom percentage for a moment and then it fades; open it from the camera button if you want it to stay.
+- **A corner is two steps, never a diagonal**, however fast you turn.
+- Stepping onto a trap ends the walk there. You will not carry on past it while the trap plays out.
