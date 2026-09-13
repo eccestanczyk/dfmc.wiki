@@ -84,6 +84,7 @@ The floor starts buried under drifting smoke. Walk toward a patch and it thins a
 - **Some plates are traps wearing a plate's face.** You cannot tell until you stand on one. When one goes off it is an ambush, and what it leaves behind is the burnt summoning circle, not a lit plate.
 - A revealed trap shows what it is: a **portal** (throws you across the floor), a **summoning circle** (an ambush — two enemies answer), or a **watching eye** (reveals every trap on the floor). A sprung trap stays on the floor, dead, and never fires again.
 - Traps play out before you can act again: a portal pulls you in and spits you out elsewhere; an ambush materialises around you.
+- A live portal is a solid violet well in the floor, not a glow on it — and while it is pulling you in, the room around you stays lit. Whatever was closing on you is still there right up until you go through.
 - **The watching eye** rises out of the floor on top of you, opens, throws a ring of sick green light out across the room, closes and sinks back under your feet. Everything it saw stays on your map.
 - The map only ever shows what you have explored. A revealed trap appears on it once you have seen the ground it sits on — knowing a trap exists is not the same as knowing the room it is in.
 
