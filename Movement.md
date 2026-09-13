@@ -47,7 +47,7 @@ The floor starts buried under drifting smoke. Walk toward a patch and it thins a
 - Walking into a wall does nothing: no step, no turn spent, no step sound — one dull thud per press.
 
 ## Stairs and leaving
-- Stepping on the stairs asks: Descend or Stay. Enter descends, Esc stays.
+- Stepping on the stairs asks: Descend or Stay — and, on a checkpoint floor, Return to Geistburg. **Each option has a number**: press 1, 2 or 3, or E for the first one. Enter also descends, Esc stays.
 - On a checkpoint floor (B1, B6, B11, B16 … — every 5 floors, starting at B1) the stairs also offer **Return to Geistburg**: the run ends there with everything you carry, no corpse. There is no exit on other floors except a Homeward Orb — or dying.
 
 ## The fog and the dark

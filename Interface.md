@@ -57,3 +57,5 @@ When a scene plays, the rest of the interface hides and a dialogue box sits at t
 ## Traps and the interact button
 - A revealed trap tells you what it is: hover it with the mouse, or stand on it, and its name appears with **(active)** or **(inactive)** underneath — active means it can still spring, inactive means it is spent.
 - The interact button is the circle centred just above your slot bar. It appears only when there is something to do, and its hotkey is on the badge. **The icon tells you what it will do**: an **eye** to inspect, a **hand** to throw a lever, a **down arrow** to take the stairs, a **key** to unlock a door.
+
+- **Pressing a slot again fires it.** That is true of an item on a quickslot exactly as it is of an ability: the first press opens the aim, the second commits it on whatever you are pointing at. With no mouse — keyboard or pad — it fires on the cursor cell.
