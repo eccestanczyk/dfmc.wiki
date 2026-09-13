@@ -64,3 +64,5 @@ When a scene plays, the rest of the interface hides and a dialogue box sits at t
 - **Settings → Controls · remap.** Click the key beside an action, press the new one. Esc keeps the old key, and **Defaults** puts the whole lot back.
 - A key can only do one thing: try to take one that is already in use and it tells you what owns it, and nothing changes.
 - Three things stay put on purpose — the arrows always move, Enter always confirms, Esc always backs out — and the number row belongs to your slots.
+
+- **Starting up.** The turning circle is on screen from the first frame now, and it stays until whatever you are returning to is ready — the town, or the floor you were standing on. Reloading mid-run no longer flashes the starter chamber on the way past.
