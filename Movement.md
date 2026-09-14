@@ -68,7 +68,8 @@ The floor starts buried under drifting smoke. Walk toward a patch and it thins a
 ## Targeting
 - Press an ability (button, 1–4, pad face): the legal cells light up and a cursor sits on the auto-picked target.
 - **Mouse:** press the same ability again to fire on the cell under the pointer. For an area ability, the pointer anywhere inside the highlighted area counts as aiming at it — click or hotkey fires. If the pointer is on neither a legal cell nor the current area, the ability is cancelled instead. Clicking a lit cell fires; clicking anywhere else cancels. The plate under the abilities shows what the ability does while you aim.
-- **Keyboard / pad:** Space, Enter or the same slot fires on the cursor cell; the map still refuses illegal cells.
+- **Keyboard / pad / touch:** Space, Enter, the same slot or a second tap fires **on the cell the cursor is drawn on** — what you see highlighted is what gets hit, never somewhere else; the map still refuses illegal cells.
+- **With nothing chosen, the aim opens on the nearest enemy** — on its cell when it is in range, and otherwise on the legal cell closest to it, so a second press still goes that way rather than the way you last walked.
 - **Anything else cancels:** Esc, walking, the context action, opening an overlay. Pressing a different ability switches to it.
 
 ## Checkpoints and leaving
@@ -94,6 +95,7 @@ The floor starts buried under drifting smoke. Walk toward a patch and it thins a
 - Revive it at the Soulweaver and it falls in behind you straight away — it no longer has to shake itself loose of the shrine first.
 
 ## Walking, and being interrupted
+- **Right-click a minimap square to plot a walk to it, right-click again to take it** — the same auto-walk the full map plots, without opening the map. Mouse only.
 - **Autowalk speeds up when the way is long** and slows back to its normal pace as it arrives, so the last few cells are still easy to read.
 - **Anything that hits you stops you.** Held keys, the stick and an autowalk all drop the moment you take a blow — you will not walk three more cells into it before you notice.
 - **While something is in view the stick turns dark red** and its dead centre grows: a small nudge in a fight no longer becomes a step.
