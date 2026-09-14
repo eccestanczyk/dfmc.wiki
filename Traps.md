@@ -1,0 +1,72 @@
+# Traps
+
+Traps lie hidden until something reveals them: a Reveal trap, a Revealing Beacon, or stepping on one. **Only you spring them — enemies never do.** A sprung trap stays on the floor for the rest of the run in its spent form, so you can see where you have already been caught.
+
+Every floor rolls **1–4 traps**. Floors **B1 to B9 also carry 3 guaranteed Healing traps and 2 guaranteed Revealing traps on top of that roll** — the early floors were too hard, and this is the valve. Healing traps still roll normally at every depth below B9.
+
+While a trap's theatre plays, input is locked and your walk ends at the trap. The trap's name card is hidden until a second after the theatre finishes.
+
+---
+
+## Biting trap
+
+![Biting trap](../../play/assets/ui/trap/maw_1.webp)
+
+A mouth in the floor. It sits shut and **breathes**, and every so often it yawns part-way open and settles again — that is the only warning you get.
+
+Step on it and it opens across the cell above and the cell below, rears up, and **snaps shut for 25% of your maximum HP**. You go red and are thrown about; the maw drops back to its own size and stays there, spent.
+
+It is drawn as a floor decal, always under your mon, so you can see yourself being bitten.
+
+- **Damage**: `trap_bite_pct` — 25% of max HP
+- **Reach**: three cells tall while open, one cell at rest
+- **Kills**: a killing bite is a real death, not a clamp at 1 HP
+
+## Healing trap
+
+![Healing trap](../../play/assets/ui/rune_circle_solid.webp)
+
+A green alchemical circle, turning slowly. A trap that is good for you: step on it and it **restores 50% of your maximum HP**, capped at full. Nothing else happens.
+
+- **Heal**: `trap_heal_pct` — 50% of max HP
+- **Guaranteed**: 3 on every floor from B1 to B9, plus whatever rolls
+
+## Portal trap
+
+![Portal trap](../../play/assets/ui/rune_circle_solid.webp)
+
+A violet alchemical circle. Step on it and the floor opens: the plate becomes a live portal, your mon is pulled in, and it comes out somewhere else on the same floor. Roughly two and a half seconds, and you cannot act through it.
+
+**The landing cell keeps a dead exit portal for the rest of the floor**, so you can always see where a portal put you. The source plate keeps the same spent grey circle.
+
+- **Dormant**: violet, a slow turn
+- **Live**: brighter violet, fast, with a dark well and rising motes
+- **Spent**: grey and slow, identical at both ends
+
+## Ambush trap
+
+![Ambush trap](../../play/assets/ui/trap/pentagram.webp)
+
+A pentagram. It glows red while it is armed. Step on it and it swells, an evil laugh answers, and **two enemies materialise around you** in dark red rings — clones of something already on the floor, spawned with no energy, so you act first.
+
+They count toward a Quota gate, so an ambush lengthens the job on a floor you are clearing.
+
+On a floor with nothing left alive there is nothing to clone: the trap still fires and is still spent, and summons nobody.
+
+## Reveal trap
+
+![Reveal trap](../../play/assets/ui/trap/eye_1.webp)
+
+A blinking golden eye. Step on it and **every trap on the floor is revealed and armed** — including the ones you have not found. Markers only appear on cells you have actually seen, so nothing is painted into unexplored black.
+
+Spent, the eye closes.
+
+## Snares
+
+Snares are yours, not the dungeon's — laid by your own abilities. Whatever walks onto one takes a status or a share of damage, and the snare is used up. Your own snares are visible to you and read **Snare** on the tile, whichever effect they carry.
+
+---
+
+## Where traps cannot be
+
+Nothing spawns on a prop cell, on water or on lava. A Portal trap never lands you on terrain. Boss floors are arenas and carry **no traps at all**.
