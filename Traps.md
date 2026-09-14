@@ -14,7 +14,7 @@ While a trap's theatre plays, input is locked and your walk ends at the trap. Th
 
 A mouth in the floor. It sits shut and **breathes**, and every so often it yawns part-way open and settles again — that is the only warning you get.
 
-Step on it and it opens across the cell above and the cell below, rears up, and **snaps shut for 25% of your maximum HP**. You go red and are thrown about; the maw drops back to its own size and stays there, spent.
+Step on it and it opens across the cell above and the cell below, rearing up as it goes, and **holds fully open for a second** — long enough for you to see what is about to happen and not long enough to do anything about it. Then it snaps, at full size: you go red and are thrown about as the jaws come down, you vanish behind the teeth for a frame, and when the mouth is fully shut it drops back to its own size and you are standing there again, **25% of your maximum HP lighter**.
 
 It is drawn as a floor decal, always under your mon, so you can see yourself being bitten.
 
