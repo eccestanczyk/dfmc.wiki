@@ -31,6 +31,16 @@ A green alchemical circle, turning slowly. A trap that is good for you: step on 
 - **Heal**: `trap_heal_pct` — 50% of max HP
 - **Guaranteed**: 3 on every floor from B1 to B9, plus whatever rolls
 
+## Meteor trap
+
+![Meteor trap](../../play/assets/ui/rune_circle_solid.webp)
+
+A red alchemical circle, turning clockwise — the other way from the green healing one, so you can tell them apart at a glance. Step on it and the ceiling splits: the circle marks the ground it is about to hit, a burning rock falls, and everything inside the blast loses **half of its maximum HP**. You included.
+
+- **Blast**: a **13-cell diamond** — the trap's cell and every cell within **2 steps** of it. The far corners of the 5x5 block around it are outside. Walls stop it.
+- **Damage**: 50% of each victim's **own** maximum HP. Nothing at full health dies to one meteor — but anything already below half does.
+- **It hits enemies too.** Standing beside a mon when one goes off costs it half its health as surely as it costs you half of yours. Stone spires in the blast are broken by it as well.
+
 ## Portal trap
 
 ![Portal trap](../../play/assets/ui/rune_circle_solid.webp)
