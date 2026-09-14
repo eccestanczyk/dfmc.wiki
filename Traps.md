@@ -47,6 +47,8 @@ A red alchemical circle, turning clockwise — the other way from the green heal
 
 A violet alchemical circle. Step on it and the floor opens: the plate becomes a live portal, your mon is pulled in, and it comes out somewhere else on the same floor. Roughly two and a half seconds, and you cannot act through it.
 
+Your mon spins as it is pulled down, and it spins **inside the circle** — the turn is anchored on the middle of the trap, not on its feet.
+
 **The landing cell keeps a dead exit portal for the rest of the floor**, so you can always see where a portal put you. The source plate keeps the same spent grey circle.
 
 - **Dormant**: violet, a slow turn
