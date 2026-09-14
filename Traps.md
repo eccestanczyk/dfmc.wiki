@@ -77,6 +77,8 @@ A blinking golden eye. Step on it and **every trap on the floor is revealed and 
 
 The eye blinks on a five-second cycle — two seconds almost shut, one second on each of the other steps.
 
+It opens on several overlapping voices whispering something you cannot make out. That is deliberate: there are no words in it to make out.
+
 Spent, the eye closes.
 
 ## Snares
