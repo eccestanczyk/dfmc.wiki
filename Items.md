@@ -4,6 +4,8 @@ A thrown Dart flies as itself, point first, to whatever it hits: pick a target, 
 
 Walk onto an item to take it; the message names it — "Potion acquired", "Worn Weapon acquired", "7 Ichor acquired".
 
+**A Potion at full health and an Ether at full ether will not be drunk.** The game says which one is already full and refuses; the vial stays in your bag and the turn is not spent. Nothing else is blocked this way — every other item is yours to waste as you like.
+
 Source of the public wiki page https://github.com/eccestanczyk/dfmc/wiki/Items. Binding rules live in `docs/spec-consumables.md` and `docs/spec-run.md`.
 
 ## Getting out alive
@@ -24,6 +26,11 @@ Drops never pile up on one tile. If a kill pays more than one item, the extras l
 ## Your inventory in town
 - Press **I** in Geistburg to open it. It is a grid of tiles: the art, the name, and one badge in the corner — how many you hold for an item, the tier in roman numerals for a piece of gear.
 - **Identical gear stacks.** Two pieces only stack if you could not tell them apart: same type, tier, grade, refinement and the same lines at the same values. Anything rolled differently keeps its own tile.
+- **Grade is how many lines a piece carries**, up to nine at Void, and **no piece ever rolls the same line twice**. There are nine possible lines for each of the three types, so a Void piece really can carry one of each.
+  - **Weapon** — Attack, Crit chance, Damage vs a creature type, Armour pierce, Life steal, Finisher (more damage to something nearly dead), Opener (more damage to something at full health), Crit damage, Bleed on hit.
+  - **Armour** — Defense, Max HP, Heal on kill, Defense against a creature type, Thorns, flat Damage reduction, Status resistance, Heal on descend, Max HP as a percentage.
+  - **Accessory** — SP max, SP on hit, SP on kill, SP drain, Sleep immunity, Stun immunity, Floor sight, **Feather Steps** (a chance that walking past a sleeping enemy does not wake it — at the very best roll, it never does) and **Trap Avoidance** (a chance not to spring a trap you could not see; it is revealed instead, and stepping on it again after that will still spring it).
+  - **Crit damage does nothing on its own.** It raises what a critical hit is worth, so without a Crit chance line somewhere on you, it never pays. That is the trade, not a bug.
 - The **Bank** tab sits beside Carried, with your Scrap and Ichor above both. Tap a stored item to take it out — up to five, never more.
 - Clicking a piece of gear takes you to the crafting table, where it is upgraded and equipped.
 

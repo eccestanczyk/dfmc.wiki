@@ -77,6 +77,7 @@ The floor starts buried under drifting smoke. Walk toward a patch and it thins a
 - The entrance opens on the **deepest checkpoint you have unlocked**, so the usual run needs no picking at all. Choose a shallower one any time you want to farm it; closing the panel forgets the choice.
 - Passing a checkpoint refills HP and SP and banks your Scrap and Ichor.
 - **If you die, you do not leave.** The stairs, the checkpoint exit and the Homeward Orb are all refused once you are down: your bag, your gear and your purse are on your body, on the floor you fell on, and the only way back to them is to go and get them.
+- A death is not quiet. Your mon **comes apart into pieces of itself** and they fall to the cell, on top of the splatter. What stays behind afterwards is the Retrieved Corpse and the Retrieved Satchel.
 
 ## Traps
 - **Stone spires** block the way and block sight. Hit one and it cracks, then bursts into a heap of rubble you can walk over; sometimes there is a little Scrap in it. Rubble and the loose rock heaps already on the floor lie flat — they never cover you, an item or a body.

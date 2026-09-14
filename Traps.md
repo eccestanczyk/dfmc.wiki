@@ -16,7 +16,9 @@ While a trap's theatre plays, input is locked and your walk ends at the trap. Th
 
 A mouth in the floor. It sits shut and **breathes**, slowly, and every so often it yawns part-way open and settles again — that is the only warning you get.
 
-Step on it and it opens across the cell above and the cell below, rearing up as it goes, and **holds fully open for a second** — long enough for you to see what is about to happen and not long enough to do anything about it. Then it snaps, at full size: you go red and are thrown about as the jaws come down, and you vanish behind the teeth. **It keeps you for a moment** — shut, with nothing on the cell — then opens again and **spits you back out**, and closes behind you for good. You land where you were, **25% of your maximum HP lighter**.
+Step on it and it opens across the cell above and the cell below, rearing up as it goes, and **holds fully open for a second** — long enough for you to see what is about to happen and not long enough to do anything about it. Then it snaps, at full size: you go red and are thrown about as the jaws come down, and you vanish behind the teeth. **It keeps you for a moment** — shut, with nothing on the cell — then opens again and **spits you back out** — you reappear tiny at the centre of the mouth and grow back to size on the spot — and it closes behind you for good. You land where you were, **25% of your maximum HP lighter**.
+
+If the bite is the one that kills you, it kills you when the jaws come down, not when you step on the plate. You get to watch it.
 
 It is drawn as a floor decal, always under your mon, so you can see yourself being bitten.
 
@@ -83,9 +85,19 @@ Spent, the eye closes.
 
 ## Snares
 
-Snares are yours, not the dungeon's — laid by your own abilities. Whatever walks onto one takes a status or a share of damage, and the snare is used up. Your own snares are visible to you and read **Snare** on the tile, whichever effect they carry.
+![Snare](../../play/assets/ui/rune_circle_solid.webp)
+
+Snares are yours, not the dungeon's — laid by your own abilities. A light blue alchemical circle marked with **ᛁ Isa** — ice, and standstill — turning slowly.
+
+Whatever walks onto one is **frozen in place**, and takes whatever else the ability that laid it does. Ice crystals close round its feet, and for **three tries** trying to walk only shakes it in place while shards crackle off the trap. The third try breaks the ice in a pale blue dust, and it walks on the fourth.
+
+That includes you. Your own snares are visible to you and read **Snare** on the tile, whichever effect they carry — and standing in one is exactly as cold as standing in anybody else's.
 
 ---
+
+## Spent circles all look the same
+
+Once an alchemical circle has been sprung — healing, meteor or portal, and both ends of a portal — it settles into the same grey ring with a dark middle, turning very slowly, with **its own rune still in it**. So a spent plate tells you *that* you have been here and *which* trap it was, and never pretends to still be armed. While a trap is live it keeps its own colour: green, red, violet.
 
 ## The runes
 
