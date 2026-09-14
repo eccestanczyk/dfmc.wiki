@@ -16,7 +16,7 @@ Source of the public wiki page https://github.com/eccestanczyk/dfmc/wiki/Interfa
 - Shows only what you have explored: rooms as pale plates, corridors as strokes; water (blue), lava (orange), rubble (grey), locked doors (gold).
 - The stairs once you have seen them (gold square), items you have seen (green; bodies pale; keys gold), revealed traps (red), unfired plates and levers (gold).
 - Enemies appear only while they stand in your light (red dots; bosses bigger). The All-seeing Eye tells you *how many* are on the floor; the minimap only ever shows *where* the ones you can see are.
-- You are the gold dot. Tap the minimap to open the full map, where you can plot an auto-walk. The full map shows everything the minimap knows: items (green), keys (gold), bodies (pale rings), revealed traps (red blocks) and sprung ones (red rings), plates and levers, stairs, enemies in view.
+- You are the gold dot. Tap the minimap — or press **Tab** — to open the full map, where you can plot an auto-walk. The full map shows everything the minimap knows: items (green), keys (gold), bodies (pale rings), revealed traps (red blocks) and sprung ones (red rings), plates and levers, stairs, enemies in view.
 
 ## Bug reports
 The bug button and its panel stay on top of every menu, card and window, and the button always works — report from wherever you are.
