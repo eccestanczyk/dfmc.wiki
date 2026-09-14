@@ -28,6 +28,8 @@ It is drawn as a floor decal, always under your mon, so you can see yourself bei
 
 A green alchemical circle, turning slowly, with the rune **ᛒ Berkano** standing still in the middle of it — birch: growth and renewal. A trap that is good for you: step on it and it **restores 50% of your maximum HP**, capped at full. Nothing else happens.
 
+Walking into one **stops you on it**, whether you tapped the key or were holding it down. It announces itself, light comes up out of the circle, the amount shows, and then you are free to step off.
+
 - **Heal**: `trap_heal_pct` — 50% of max HP
 - **Guaranteed**: 3 on every floor from B1 to B9, plus whatever rolls
 
