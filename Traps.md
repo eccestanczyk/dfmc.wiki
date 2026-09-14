@@ -89,9 +89,11 @@ Spent, the eye closes.
 
 Snares are yours, not the dungeon's — laid by your own abilities. A light blue alchemical circle marked with **ᛁ Isa** — ice, and standstill — turning slowly.
 
-Whatever walks onto one is **frozen in place**, and takes whatever else the ability that laid it does. Ice crystals close round its feet, and for **three tries** trying to walk only shakes it in place while shards crackle off the trap. The third try breaks the ice in a pale blue dust, and it walks on the fourth.
+Whatever walks onto one is **frozen in place**. Ice crystals close round its feet, and for **three tries** trying to walk only shakes it in place while shards crackle off the trap. The third try breaks the ice in a pale blue dust, and it walks on the fourth.
 
-That includes you. Your own snares are visible to you and read **Snare** on the tile, whichever effect they carry — and standing in one is exactly as cold as standing in anybody else's.
+Only walking breaks it. **Attacking, waiting or using an item costs you nothing and gets you nowhere** — and you cannot hold the key down to spend the three tries at once; each one is its own press, tap or drag.
+
+That includes you. Your own snares are visible to you and read **Snare** on the tile — and standing in one is exactly as cold as standing in anybody else's.
 
 ---
 
@@ -101,7 +103,7 @@ Once an alchemical circle has been sprung — healing, meteor or portal, and bot
 
 ## The runes
 
-The three circle traps each carry a real Elder Futhark letter in the middle, and it never turns while the ring does: **ᛒ Berkano** (birch — renewal) on the healing circle, **ᚱ Raido** (the journey) on the portal, **ᚺ Hagalaz** (hail) on the meteor. Once a portal is open it has no rune — its middle is the well.
+The circle traps each carry a real Elder Futhark letter in the middle, and it never turns while the ring does: **ᛒ Berkano** (birch — renewal) on the healing circle, **ᚱ Raido** (the journey) on the portal, **ᚺ Hagalaz** (hail) on the meteor, **ᛁ Isa** (ice) on a snare. Once a portal is open it has no rune — its middle is the well.
 
 ## Where traps cannot be
 
