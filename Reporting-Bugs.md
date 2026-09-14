@@ -1,0 +1,36 @@
+# Reporting bugs
+
+The **Report a bug** button sits bottom-right, above the Bag. It stays on top of every menu, card and window and it always works — report from wherever you are, without losing what you were doing.
+
+Pick a kind, write what happened, press **Send**. You see "Sent. Thank you." and nothing else.
+
+## What goes with a report, always
+
+You do not have to describe any of this — it is attached for you:
+
+- **Where you were**: floor, gate, your mon and its level and HP, your position, whether auto-walk was running, how many enemies were alive.
+- **How you were playing**: input mode, viewport size, pixel ratio, browser.
+- **The last 40 messages** from the in-game log, and **the last 20 errors** the page recorded.
+
+## The screenshot is a tick-box
+
+**Include a screenshot** sits just above Send, and it is **off until you tick it**.
+
+Ticking it asks the browser to share this tab. That prompt is the point: the capture is taken from what the browser is **actually drawing**, so the picture is the game as you are seeing it.
+
+- The **panel hides itself** for the instant of the capture, so the picture is the game and not the form you are filling in.
+- The label tells you where it has got to — *Pick this tab to share…*, *Capturing…*, *Screenshot attached* — and a **thumbnail** appears beside it so you can see exactly what was grabbed.
+- **One frame, then it stops.** Nothing is recorded, nothing keeps running, and the picture only ever leaves with the report you send.
+- Untick it and the picture is dropped.
+
+**It is never in the way.** If the browser cannot share a tab — most phones, for instance — the box is greyed out and says so. If you dismiss the prompt or change your mind, the label says *Screenshot not captured — sending without*, and Send still works.
+
+## Why it is not automatic any more
+
+It used to take the screenshot by itself, by redrawing the page into an image. That redraw could not handle how this game is put together: trap circles came out as flat coloured squares, the floor came out as a plain stone tile sheet instead of the zone you were standing in, and the minimap came out as a grey block.
+
+Reports were arriving with pictures of something that was never on screen — which is worse than arriving with no picture at all. The tick-box costs one extra click and gives a picture that can be trusted.
+
+## Known: the screen may twitch
+
+While the browser is sharing a tab it shows a bar saying so, and that bar makes the page a little shorter. The game holds its layout still for the length of the capture so the world does not jump, and settles once afterwards. If you do see a twitch, say so in a report — with the box ticked.

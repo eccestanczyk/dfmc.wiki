@@ -20,7 +20,8 @@ Source of the public wiki page https://github.com/eccestanczyk/dfmc/wiki/Interfa
 
 ## Bug reports
 The bug button and its panel stay on top of every menu, card and window, and the button always works — report from wherever you are.
-- Report a bug (bottom-right, above the Bag): pick a kind, write what happened, Send. A screenshot of the moment you opened the panel, the floor, your mon and the last messages go with it automatically. You see "Sent. Thank you." and nothing else.
+- Report a bug (bottom-right, above the Bag): pick a kind, write what happened, Send. The floor, your mon and the last messages go with it automatically; a **screenshot** goes with it if you tick the box above Send. You see "Sent. Thank you." and nothing else.
+- Full detail, including what the screenshot does and why it is a tick-box: **[[Reporting-Bugs]]**.
 
 ## Bag and items
 - The bag is a list: icon, name, count, and a **Use** (or **Aim**) button. Gear rows are ordered best first (grade, then tier, then refinement, then slot) and show the piece's icon in its grade colour with **Equip**; hovering a piece compares it with what you wear in that slot. Everything you find is fully read on pickup — there is no appraising. A piece shows its +N only once it has been refined; the three worn slots sit beside the list.
