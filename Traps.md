@@ -73,6 +73,8 @@ On a floor with nothing left alive there is nothing to clone: the trap still fir
 
 A blinking golden eye. Step on it and **every trap on the floor is revealed and armed** — including the ones you have not found. Markers only appear on cells you have actually seen, so nothing is painted into unexplored black.
 
+The eye blinks on a five-second cycle — two seconds almost shut, one second on each of the other steps.
+
 Spent, the eye closes.
 
 ## Snares
