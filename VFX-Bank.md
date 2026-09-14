@@ -3,7 +3,7 @@
 Every effect available to the mystery dungeon, with its number, its name and where it is used.
 **This page is generated** by `tools/render/fx_bank.py` from `play/codex/fx_bank.csv` -- do not edit it by hand.
 
-**24 effects** - 3 wired, 21 unassigned - 2262 KB - all CC0
+**37 effects** - 3 wired, 34 unassigned - 2551 KB - all CC0
 (Unity Labs Paris; see `docs/assets-licences.md`).
 
 ![VFX bank contact sheet](https://playdfmc.com/dungeon-dev/assets/fx/bank/_contact.webp)
@@ -25,9 +25,18 @@ alpha to cut. That is right for fire and wrong for smoke, which is why the FX la
 
 ## The bank, by category
 
+### Melee impact
+
+2 effects - 0 wired - 19 KB
+
+| # | Name | Blend | Frames | Size | Used in | Candidate | |
+| --- | --- | --- | ---: | ---: | --- | --- | --- |
+| **FX-038** | Strike Flash | `lighter` | 7 | 128x128 | _unassigned_ | [P] basic attack connects | [Play](https://playdfmc.com/dungeon-dev/vfx.html#FX-038) |
+| **FX-039** | Shard Burst | `lighter` | 11 | 128x107 | _unassigned_ | [P] critical hit, armour break | [Play](https://playdfmc.com/dungeon-dev/vfx.html#FX-039) |
+
 ### Explosion & blast
 
-7 effects - 1 wired - 763 KB
+8 effects - 1 wired - 829 KB
 
 | # | Name | Blend | Frames | Size | Used in | Candidate | |
 | --- | --- | --- | ---: | ---: | --- | --- | --- |
@@ -38,6 +47,7 @@ alpha to cut. That is right for fire and wrong for smoke, which is why the FX la
 | **FX-005** | Ash Plume | `source-over` | 24 | 128x128 | _unassigned_ | [P] creature death | [Play](https://playdfmc.com/dungeon-dev/vfx.html#FX-005) |
 | **FX-006** | Ember Blast | `source-over` | 24 | 128x128 | _unassigned_ | [P] boss phase change | [Play](https://playdfmc.com/dungeon-dev/vfx.html#FX-006) |
 | **FX-007** | Ember Blast, Greater | `source-over` | 24 | 128x128 | meteor trap impact | [P] boss death | [Play](https://playdfmc.com/dungeon-dev/vfx.html#FX-007) |
+| **FX-040** | Ember Sphere | `lighter` | 24 | 125x128 | _unassigned_ | [P] fire ability impact | [Play](https://playdfmc.com/dungeon-dev/vfx.html#FX-040) |
 
 ### Fire projectiles
 
@@ -59,6 +69,44 @@ alpha to cut. That is right for fire and wrong for smoke, which is why the FX la
 | **FX-012** | Standing Flame | `source-over` | 24 | 64x128 | _unassigned_ | [P] zone 10 lava vein, town brazier | [Play](https://playdfmc.com/dungeon-dev/vfx.html#FX-012) |
 | **FX-013** | Slender Flame | `source-over` | 24 | 64x128 | meteor trap tail | [P] town brazier | [Play](https://playdfmc.com/dungeon-dev/vfx.html#FX-013) |
 | **FX-014** | Hollow Flame | `lighter` | 48 | 64x128 | _unassigned_ | [P] burning status on an actor | [Play](https://playdfmc.com/dungeon-dev/vfx.html#FX-014) |
+
+### Ice & frost
+
+3 effects - 0 wired - 31 KB
+
+| # | Name | Blend | Frames | Size | Used in | Candidate | |
+| --- | --- | --- | ---: | ---: | --- | --- | --- |
+| **FX-028** | Frost Burst | `lighter` | 24 | 127x128 | _unassigned_ | [P] ice ability impact | [Play](https://playdfmc.com/dungeon-dev/vfx.html#FX-028) |
+| **FX-029** | Rime Bloom | `lighter` | 24 | 105x128 | _unassigned_ | [P] freeze status applied | [Play](https://playdfmc.com/dungeon-dev/vfx.html#FX-029) |
+| **FX-030** | Shatterfrost | `lighter` | 24 | 121x128 | _unassigned_ | [P] ice ability impact, greater | [Play](https://playdfmc.com/dungeon-dev/vfx.html#FX-030) |
+
+### Lightning & shock
+
+3 effects - 0 wired - 53 KB
+
+| # | Name | Blend | Frames | Size | Used in | Candidate | |
+| --- | --- | --- | ---: | ---: | --- | --- | --- |
+| **FX-031** | Arc Strike | `lighter` | 24 | 128x126 | _unassigned_ | [P] thunder ability impact | [Play](https://playdfmc.com/dungeon-dev/vfx.html#FX-031) |
+| **FX-032** | Thunder Ring | `lighter` | 24 | 128x121 | _unassigned_ | [P] shock burst, stun applied | [Play](https://playdfmc.com/dungeon-dev/vfx.html#FX-032) |
+| **FX-033** | Storm Descent | `lighter` | 32 | 80x128 | _unassigned_ | [P] charged thunder, boss cast | [Play](https://playdfmc.com/dungeon-dev/vfx.html#FX-033) |
+
+### Holy & light
+
+1 effect - 0 wired - 20 KB
+
+| # | Name | Blend | Frames | Size | Used in | Candidate | |
+| --- | --- | --- | ---: | ---: | --- | --- | --- |
+| **FX-034** | Sanctified Circle | `lighter` | 24 | 114x128 | _unassigned_ | [P] heal, revive, blessing | [Play](https://playdfmc.com/dungeon-dev/vfx.html#FX-034) |
+
+### Wind & vortex
+
+3 effects - 0 wired - 100 KB
+
+| # | Name | Blend | Frames | Size | Used in | Candidate | |
+| --- | --- | --- | ---: | ---: | --- | --- | --- |
+| **FX-035** | Gale Vortex | `lighter` | 24 | 128x127 | _unassigned_ | [P] wind ability impact | [Play](https://playdfmc.com/dungeon-dev/vfx.html#FX-035) |
+| **FX-036** | Cyclone Ring | `lighter` | 24 | 124x128 | _unassigned_ | [P] knockback, gust | [Play](https://playdfmc.com/dungeon-dev/vfx.html#FX-036) |
+| **FX-037** | Tempest Coil | `lighter` | 24 | 128x128 | _unassigned_ | [P] wind ability, greater | [Play](https://playdfmc.com/dungeon-dev/vfx.html#FX-037) |
 
 ### Smoke & dust
 
