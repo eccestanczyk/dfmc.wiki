@@ -8,6 +8,7 @@ Pick a kind, write what happened, press **Send**. You see "Sent. Thank you." and
 
 You do not have to describe any of this — it is attached for you:
 
+- **Which build you were on**: the live game, the dev build or the test bench.
 - **Where you were**: floor, gate, your mon and its level and HP, your position, whether auto-walk was running, how many enemies were alive.
 - **How you were playing**: input mode, viewport size, pixel ratio, browser.
 - **The last 40 messages** from the in-game log, and **the last 20 errors** the page recorded.
