@@ -6,3 +6,8 @@ Player-facing rules for the DFMC games (Herumon Tower and the mystery dungeon).
 - [[Interface]] — screen corners, minimap, bug reports
 - [[Enemies]] — the roster, monster houses and mutants
 - [[Items]] — escaping a run: Homeward Orb and Soul Anchor
+- [[Traps]] — what is in the floor, what it does to you, and what it leaves behind
+
+## Reference
+
+- [[VFX-Bank]] — every visual effect by number and name, what it is used for, and a link that plays it
