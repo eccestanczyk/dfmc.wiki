@@ -1,6 +1,6 @@
 # Traps
 
-Traps lie hidden until something reveals them: a Reveal trap, a Revealing Beacon, or stepping on one. **Only you spring them — enemies never do.** A sprung trap stays on the floor for the rest of the run in its spent form, so you can see where you have already been caught.
+Traps lie hidden until something reveals them: a Magan Trap, a Revealing Beacon, or stepping on one. **Only you spring them — enemies never do.** A sprung trap stays on the floor for the rest of the run in its spent form, so you can see where you have already been caught.
 
 Every floor rolls **1–4 traps**. Floors **B1 to B9 also carry 3 guaranteed Healing traps and 2 guaranteed Revealing traps on top of that roll** — the early floors were too hard, and this is the valve. Healing traps still roll normally at every depth below B9.
 
@@ -67,9 +67,9 @@ They count toward a Quota gate, so an ambush lengthens the job on a floor you ar
 
 On a floor with nothing left alive there is nothing to clone: the trap still fires and is still spent, and summons nobody.
 
-## Reveal trap
+## Magan Trap
 
-![Reveal trap](../../play/assets/ui/trap/eye_1.webp)
+![Magan Trap](../../play/assets/ui/trap/eye_1.webp)
 
 A blinking golden eye. Step on it and **every trap on the floor is revealed and armed** — including the ones you have not found. Markers only appear on cells you have actually seen, so nothing is painted into unexplored black.
 
