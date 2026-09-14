@@ -3,7 +3,7 @@
 Every effect available to the mystery dungeon, with its number, its name and where it is used.
 **This page is generated** by `tools/render/fx_bank.py` from `play/codex/fx_bank.csv` -- do not edit it by hand.
 
-**52 effects** - 3 wired, 49 unassigned - 2915 KB - all CC0
+**48 effects** - 3 wired, 45 unassigned - 2464 KB - all CC0
 (Unity Labs Paris; see `docs/assets-licences.md`).
 
 ![VFX bank contact sheet](https://playdfmc.com/dungeon-dev/assets/fx/bank/_contact.webp)
@@ -158,22 +158,11 @@ alpha to cut. That is right for fire and wrong for smoke, which is why the FX la
 | # | Name | Blend | Frames | Size | Used in | Candidate | |
 | --- | --- | --- | ---: | ---: | --- | --- | --- |
 | **FX-018** | Candle Smoke | `source-over` | 24 | 51x128 | _unassigned_ | [P] snuffed torch | [Play](https://playdfmc.com/dungeon-dev/vfx.html#FX-018) |
-| **FX-019** | Ground Ring Smoke | `source-over` | 24 | 64x128 | _unassigned_ | [P] floor arrival, stairs | [Play](https://playdfmc.com/dungeon-dev/vfx.html#FX-019) |
+| **FX-019** | Rising Column | `source-over` | 24 | 64x128 | _unassigned_ | [P] stairs, vent, snuffed torch | [Play](https://playdfmc.com/dungeon-dev/vfx.html#FX-019) |
 | **FX-020** | Wisp Smoke I | `source-over` | 24 | 128x128 | _unassigned_ | [P] replaces CSS hud-puff | [Play](https://playdfmc.com/dungeon-dev/vfx.html#FX-020) |
 | **FX-021** | Wisp Smoke II | `source-over` | 24 | 128x128 | _unassigned_ | [P] replaces CSS hud-smoke | [Play](https://playdfmc.com/dungeon-dev/vfx.html#FX-021) |
 | **FX-022** | Wisp Smoke III | `source-over` | 24 | 128x128 | _unassigned_ | [P] corpse placement | [Play](https://playdfmc.com/dungeon-dev/vfx.html#FX-022) |
 | **FX-023** | Wisp Smoke IIIb | `source-over` | 24 | 128x128 | _unassigned_ | [P] corpse placement | [Play](https://playdfmc.com/dungeon-dev/vfx.html#FX-023) |
-
-### Vapour & cloud
-
-4 effects - 0 wired - 451 KB
-
-| # | Name | Blend | Frames | Size | Used in | Candidate | |
-| --- | --- | --- | ---: | ---: | --- | --- | --- |
-| **FX-024** | Vapour Bank I | `source-over` | 24 | 128x128 | _unassigned_ | [P] parallax backdrop drift | [Play](https://playdfmc.com/dungeon-dev/vfx.html#FX-024) |
-| **FX-025** | Vapour Bank II | `source-over` | 24 | 128x128 | _unassigned_ | [P] parallax backdrop drift | [Play](https://playdfmc.com/dungeon-dev/vfx.html#FX-025) |
-| **FX-026** | Vapour Bank III | `source-over` | 24 | 128x128 | _unassigned_ | [P] parallax backdrop drift | [Play](https://playdfmc.com/dungeon-dev/vfx.html#FX-026) |
-| **FX-027** | Vapour Bank IV | `source-over` | 24 | 128x128 | _unassigned_ | [P] parallax backdrop drift | [Play](https://playdfmc.com/dungeon-dev/vfx.html#FX-027) |
 
 
 **Used in** is the wiring ledger: it stays *unassigned* until an effect has a real call site in the game, and
