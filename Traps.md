@@ -26,7 +26,7 @@ It is drawn as a floor decal, always under your mon, so you can see yourself bei
 
 ![Healing trap](../../play/assets/ui/rune_circle_solid.webp)
 
-A green alchemical circle, turning slowly. A trap that is good for you: step on it and it **restores 50% of your maximum HP**, capped at full. Nothing else happens.
+A green alchemical circle, turning slowly, with the rune **ᛒ Berkano** standing still in the middle of it — birch: growth and renewal. A trap that is good for you: step on it and it **restores 50% of your maximum HP**, capped at full. Nothing else happens.
 
 - **Heal**: `trap_heal_pct` — 50% of max HP
 - **Guaranteed**: 3 on every floor from B1 to B9, plus whatever rolls
@@ -35,7 +35,7 @@ A green alchemical circle, turning slowly. A trap that is good for you: step on 
 
 ![Meteor trap](../../play/assets/ui/rune_circle_solid.webp)
 
-A red alchemical circle, turning clockwise — the other way from the green healing one, so you can tell them apart at a glance. Step on it and the ceiling splits: the circle marks the ground it is about to hit, a burning rock falls, and everything inside the blast loses **half of its maximum HP**. You included.
+A red alchemical circle marked with **ᚺ Hagalaz** — hail, destruction out of the sky — turning clockwise, the other way from the green healing one, so you can tell them apart at a glance. Step on it and the ceiling splits: the circle marks the ground it is about to hit, a burning rock falls, and everything inside the blast loses **half of its maximum HP**. You included.
 
 - **Blast**: a **13-cell diamond** — the trap's cell and every cell within **2 steps** of it. The far corners of the 5x5 block around it are outside. Walls stop it.
 - **Damage**: 50% of each victim's **own** maximum HP. Nothing at full health dies to one meteor — but anything already below half does.
@@ -45,7 +45,7 @@ A red alchemical circle, turning clockwise — the other way from the green heal
 
 ![Portal trap](../../play/assets/ui/rune_circle_solid.webp)
 
-A violet alchemical circle. Step on it and the floor opens: the plate becomes a live portal, your mon is pulled in, and it comes out somewhere else on the same floor. Roughly two and a half seconds, and you cannot act through it.
+A violet alchemical circle marked with **ᚱ Raido**, the journey rune — riding, being carried somewhere. Step on it and the floor opens: the plate becomes a live portal, your mon is pulled in, and it comes out somewhere else on the same floor. Roughly two and a half seconds, and you cannot act through it.
 
 Your mon spins as it is pulled down, and it spins **inside the circle** — the turn is anchored on the middle of the trap, not on its feet.
 
@@ -78,6 +78,10 @@ Spent, the eye closes.
 Snares are yours, not the dungeon's — laid by your own abilities. Whatever walks onto one takes a status or a share of damage, and the snare is used up. Your own snares are visible to you and read **Snare** on the tile, whichever effect they carry.
 
 ---
+
+## The runes
+
+The three circle traps each carry a real Elder Futhark letter in the middle, and it never turns while the ring does: **ᛒ Berkano** (birch — renewal) on the healing circle, **ᚱ Raido** (the journey) on the portal, **ᚺ Hagalaz** (hail) on the meteor. Once a portal is open it has no rune — its middle is the well.
 
 ## Where traps cannot be
 
