@@ -35,3 +35,9 @@ Drops never pile up on one tile. If a kill pays more than one item, the extras l
 - Clicking a piece of gear takes you to the crafting table, where it is upgraded and equipped.
 
 - **A piece of gear carries at most one line of each kind.** No more two Attack lines on the same weapon, and no more than one “Damage vs …” whatever creature it names.
+
+
+## Scrap and Ichor on the floor
+- Currency does not go straight into your purse. A kill leaves its **Scrap** where it fell and a broken spire leaves its own in the rubble; walk over a pile to collect it.
+- Every pile shows **how much is in it** on its icon — gold for Scrap, violet for Ichor.
+- Picking currency up never costs a bag slot.
