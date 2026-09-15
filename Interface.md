@@ -14,7 +14,7 @@ Source of the public wiki page https://github.com/eccestanczyk/dfmc/wiki/Interfa
 
 ## Minimap
 - Shows only what you have explored: rooms as pale plates, corridors as strokes; water (blue), lava (orange), rubble (grey), locked doors (gold).
-- The stairs once you have seen them (gold square), items you have seen (green; bodies pale; keys gold), revealed traps (red), unfired plates and levers (gold).
+- The stairs once you have seen them (gold treads), items you have seen (green; bodies pale; keys gold), revealed traps (red), unfired plates and levers (gold).
 - Enemies appear only while they stand in your light (red dots; bosses bigger). The All-seeing Eye tells you *how many* are on the floor; the minimap only ever shows *where* the ones you can see are.
 - You are the gold dot. Tap the minimap — or press **Tab** — to open the full map, where you can plot an auto-walk.
 - **Right-click a square on the minimap** to plot a walk to it without opening anything; right-click it again to take it. The route appears as gold pips on the minimap with the destination ringed, and it obeys the same rules as any other auto-walk — explored ground only, and never while something is watching. (Mouse only: the minimap is too small to aim at on a phone.) The full map shows everything the minimap knows: items (green), keys (gold), bodies (pale rings), revealed traps (red blocks) and sprung ones (red rings), plates and levers, stairs, enemies in view.

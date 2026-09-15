@@ -107,6 +107,11 @@ The floor starts buried under drifting smoke. Walk toward a patch and it thins a
 - Stepping onto a trap ends the walk there. You will not carry on past it while the trap plays out.
 
 
+## Stairs
+- Stepping onto a staircase **stops you where you are** and asks what you want to do — you cannot drift off it while the prompt comes up.
+- What locks a staircase is **not shown until you stand on it**. Once you have, the condition and its progress sit in the corner, and the moment it is met the game says **Stairs unlocked.** (The All-seeing Eye can tell you without the walk.)
+- On the minimap the stairs are drawn as stairs, in gold.
+
 ## Locked stairs
 - A floor key is **spent at the trapdoor**, not when you find it. Walk onto the stairs — or onto any square touching them — and the key turns, the gate opens and the key is gone.
 - A locked **room** door is different: you turn that key deliberately, standing next to the door.
