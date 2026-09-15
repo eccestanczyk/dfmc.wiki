@@ -26,6 +26,12 @@ Source of the public wiki page https://github.com/eccestanczyk/dfmc/wiki/Enemies
 - **Diaphanous Miasma** hangs over **B1 to B5**: *Enemies have 30% less all stats.* Every enemy there is built with 70% of its hit points, attack, defence and speed. The first five floors were harder than they were meant to be, and this is the thinning.
 - It reaches everything the floor spawns, monster houses and summoned clones included, and it lands after the mutant roll — a mutant on B3 is a mutant the miasma has thinned. It never touches you.
 
+## Eggs off kills
+- Any kill can drop an **egg**, about one in eight, rolled separately from the gear drop — so a kill can pay both, one, or neither.
+- The egg is always the **Stage 1** of the line you killed. Kill a Thornhide and you get a Bristle egg.
+- Its grade is rolled on the floor you are on and never passes **Legendary** — breeding is the only way to anything above that.
+- Eggs are **not** floor items. One goes straight to the hatchery in town, so it cannot be lost with your body.
+
 ## The Void Apex
 - Once the Godforge on B100 falls, a second door opens in Geistburg: the Void Apex, twenty floors, V1 to V20.
 - Every creature there is a level-100 mutant, and any creature in the codex can appear. Their souls grow with depth — Worn on V1, Void by V19.
