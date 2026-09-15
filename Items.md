@@ -41,3 +41,8 @@ Drops never pile up on one tile. If a kill pays more than one item, the extras l
 - Currency does not go straight into your purse. A kill leaves its **Scrap** where it fell and a broken spire leaves its own in the rubble; walk over a pile to collect it.
 - Every pile shows **how much is in it** on its icon — gold for Scrap, violet for Ichor.
 - Picking currency up never costs a bag slot.
+
+
+## Ichor and your ceiling
+- **Devour** and **Ichor spent at the Soulweaver** both give a mon XP, and both stop at the same line: the **highest level any of your mons has ever reached**. You cannot feed fodder into your main to push it past your own ceiling.
+- That ceiling never falls — losing the mon that set it does not lower it.

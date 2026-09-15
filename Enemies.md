@@ -26,6 +26,11 @@ Source of the public wiki page https://github.com/eccestanczyk/dfmc/wiki/Enemies
 - **Diaphanous Miasma** hangs over **B1 to B5**: *Enemies have 30% less all stats.* Every enemy there is built with 70% of its hit points, attack, defence and speed. The first five floors were harder than they were meant to be, and this is the thinning.
 - It reaches everything the floor spawns, monster houses and summoned clones included, and it lands after the mutant roll — a mutant on B3 is a mutant the miasma has thinned. It never touches you.
 
+## Breeding passes moves down
+- A bred hatchling can know moves from **either parent**, overriding its own line's: 35% of the time none, 30% one, 20% two, 10% three, 5% all four. Its basic attack is never replaced.
+- Those moves pass **further down**: breed the offspring and its inherited moves are in the pool, which is how you build a creature no codex describes.
+- **Devour never passes moves**, and your starter can never be devoured.
+
 ## Levelling
 - Levelling up **fully heals you**. Your ether is not refilled — that is what Ether vials are for.
 
