@@ -26,6 +26,9 @@ Source of the public wiki page https://github.com/eccestanczyk/dfmc/wiki/Enemies
 - **Diaphanous Miasma** hangs over **B1 to B5**: *Enemies have 30% less all stats.* Every enemy there is built with 70% of its hit points, attack, defence and speed. The first five floors were harder than they were meant to be, and this is the thinning.
 - It reaches everything the floor spawns, monster houses and summoned clones included, and it lands after the mutant roll — a mutant on B3 is a mutant the miasma has thinned. It never touches you.
 
+## Levelling
+- Levelling up **fully heals you**. Your ether is not refilled — that is what Ether vials are for.
+
 ## Sleeping enemies
 - Many enemies are asleep when you find them. Walking next to one is a **chance** it wakes — about one action in three — not a certainty, so creeping past is a real option and standing beside one is a real risk.
 - **Hitting a sleeper always wakes it**, and the blow does **20% more damage** for catching it asleep.

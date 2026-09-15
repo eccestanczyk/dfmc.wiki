@@ -105,3 +105,8 @@ The floor starts buried under drifting smoke. Walk toward a patch and it thins a
 - Rolling the wheel shows the zoom percentage for a moment and then it fades; open it from the camera button if you want it to stay.
 - **A corner is two steps, never a diagonal**, however fast you turn.
 - Stepping onto a trap ends the walk there. You will not carry on past it while the trap plays out.
+
+
+## Locked stairs
+- A floor key is **spent at the trapdoor**, not when you find it. Walk onto the stairs — or onto any square touching them — and the key turns, the gate opens and the key is gone.
+- A locked **room** door is different: you turn that key deliberately, standing next to the door.
