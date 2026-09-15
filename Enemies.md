@@ -21,6 +21,11 @@ Source of the public wiki page https://github.com/eccestanczyk/dfmc/wiki/Enemies
 - Killing one always drops a piece of gear, rolled a grade band above the floor (the same edge boss loot gets), and pays double Ichor.
 - Bosses, boss escorts and summon-trap clones are never mutants, and none appear on B0.
 
+## Floor effects
+- A floor can carry a **floor effect**: a rule that applies to every enemy standing on it. The badges under the minimap tell you which ones are in force, and hovering or tapping one names it.
+- **Diaphanous Miasma** hangs over **B1 to B5**: *Enemies have 30% less all stats.* Every enemy there is built with 70% of its hit points, attack, defence and speed. The first five floors were harder than they were meant to be, and this is the thinning.
+- It reaches everything the floor spawns, monster houses and summoned clones included, and it lands after the mutant roll — a mutant on B3 is a mutant the miasma has thinned. It never touches you.
+
 ## The Void Apex
 - Once the Godforge on B100 falls, a second door opens in Geistburg: the Void Apex, twenty floors, V1 to V20.
 - Every creature there is a level-100 mutant, and any creature in the codex can appear. Their souls grow with depth — Worn on V1, Void by V19.

@@ -18,6 +18,7 @@ Source of the public wiki page https://github.com/eccestanczyk/dfmc/wiki/Interfa
 - Enemies appear only while they stand in your light (red dots; bosses bigger). The All-seeing Eye tells you *how many* are on the floor; the minimap only ever shows *where* the ones you can see are.
 - You are the gold dot. Tap the minimap — or press **Tab** — to open the full map, where you can plot an auto-walk.
 - **Right-click a square on the minimap** to plot a walk to it without opening anything; right-click it again to take it. The route appears as gold pips on the minimap with the destination ringed, and it obeys the same rules as any other auto-walk — explored ground only, and never while something is watching. (Mouse only: the minimap is too small to aim at on a phone.) The full map shows everything the minimap knows: items (green), keys (gold), bodies (pale rings), revealed traps (red blocks) and sprung ones (red rings), plates and levers, stairs, enemies in view.
+- **Floor effects** hang under the minimap: one badge per effect this floor carries. Hover it — or tap it, on a phone — for its name and what it does. On **B1 to B5** that is the **Diaphanous Miasma**: *Enemies have 30% less all stats.*
 
 ## Bug reports
 The bug button and its panel stay on top of every menu, card and window, and the button always works — report from wherever you are.
