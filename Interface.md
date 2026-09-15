@@ -20,6 +20,11 @@ Source of the public wiki page https://github.com/eccestanczyk/dfmc/wiki/Interfa
 - **Right-click a square on the minimap** to plot a walk to it without opening anything; right-click it again to take it. The route appears as gold pips on the minimap with the destination ringed, and it obeys the same rules as any other auto-walk — explored ground only, and never while something is watching. (Mouse only: the minimap is too small to aim at on a phone.) The full map shows everything the minimap knows: items (green), keys (gold), bodies (pale rings), revealed traps (red blocks) and sprung ones (red rings), plates and levers, stairs, enemies in view.
 - **Floor effects** hang under the minimap: one badge per effect this floor carries. Hover it — or tap it, on a phone — for its name and what it does. On **B1 to B5** that is the **Diaphanous Miasma**: *Enemies have 30% less all stats.*
 
+## Fog of war
+- The floor is under a field of drifting smoke. Getting close clears it, and **once a patch is gone it is gone** — walking out of a room never brings it back.
+- Clearing is measured **through the floor**: walls hold the smoke back, and a room you have never set foot in keeps its fog however close you walk past the outside of it.
+- The fog runs past the edges of the map, so it never ends in a straight line.
+
 ## Bug reports
 The bug button and its panel stay on top of every menu, card and window, and the button always works — report from wherever you are.
 - Report a bug (bottom-right, above the Bag): pick a kind, write what happened, Send. The floor, your mon and the last messages go with it automatically; a **screenshot** goes with it if you tick the box above Send. You see "Sent. Thank you." and nothing else.
