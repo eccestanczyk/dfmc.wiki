@@ -26,6 +26,14 @@ Source of the public wiki page https://github.com/eccestanczyk/dfmc/wiki/Enemies
 - **Diaphanous Miasma** hangs over **B1 to B5**: *Enemies have 30% less all stats.* Every enemy there is built with 70% of its hit points, attack, defence and speed. The first five floors were harder than they were meant to be, and this is the thinning.
 - It reaches everything the floor spawns, monster houses and summoned clones included, and it lands after the mutant roll — a mutant on B3 is a mutant the miasma has thinned. It never touches you.
 
+## Sleeping enemies
+- Many enemies are asleep when you find them. Walking next to one is a **chance** it wakes — about one action in three — not a certainty, so creeping past is a real option and standing beside one is a real risk.
+- **Hitting a sleeper always wakes it**, and the blow does **20% more damage** for catching it asleep.
+- **Waking costs it its turn.** Something you woke with a hit spends its next action coming to, so you get the first move — it cannot wake and swing back in the same breath.
+
+## The order of a turn
+- Your action resolves first. Then the enemies act, **one at a time, nearest to you first** — and that is how it is shown: one actor's numbers land, then the next.
+
 ## Eggs off kills
 - Any kill can drop an **egg**, about one in eight, rolled separately from the gear drop — so a kill can pay both, one, or neither.
 - The egg is always the **Stage 1** of the line you killed. Kill a Thornhide and you get a Bristle egg.
