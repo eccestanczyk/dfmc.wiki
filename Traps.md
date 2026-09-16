@@ -6,7 +6,7 @@ Every floor rolls **1–4 traps**. Floors **B1 to B9 also carry 3 guaranteed Hea
 
 While a trap's theatre plays, input is locked and your walk ends at the trap. The trap's name card is hidden until a second after the theatre finishes.
 
-**Every trap is painted on the floor**, sprung or not, so your mon always walks over the top of one and is never hidden behind it — including traps on the row below you as you walk north. The only thing that covers you is a trap's own theatre, which is meant to: the maw really does close over you.
+**Every trap is painted on the floor**, sprung or not — and so is every pressure plate, lever and glyph — so your mon always walks over the top of one and is never hidden behind it, including anything on the row below you as you walk north. The only thing that covers you is a trap's own theatre, which is meant to: the maw really does close over you.
 
 ---
 
