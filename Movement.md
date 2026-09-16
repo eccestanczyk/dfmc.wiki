@@ -103,6 +103,7 @@ The floor starts buried under drifting smoke. Walk toward a patch and it thins a
 
 ## The camera
 - **Zooming, going fullscreen or resizing the window no longer drags the character across the screen.** The view is re-drawn at the new size rather than sliding to it.
+- **Zooming the browser no longer turns spent traps into white squares.** Every trap ring and rune is a plain picture now, so there is nothing for the browser to draw half-finished while it re-draws the page at the new size.
 - Rolling the wheel shows the zoom percentage for a moment and then it fades; open it from the camera button if you want it to stay.
 - **A corner is two steps, never a diagonal**, however fast you turn.
 - Stepping onto a trap ends the walk there, on that very step — even with enemies on the move around you. You will not carry on past it while the trap plays out.
