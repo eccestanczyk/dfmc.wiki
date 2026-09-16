@@ -29,7 +29,7 @@ Source of the public wiki page https://github.com/eccestanczyk/dfmc/wiki/Interfa
 ## Fog of war
 - The floor is under a field of drifting smoke. Getting close clears it, and **once a patch is gone it is gone** — walking out of a room never brings it back.
 - Clearing is measured **through the floor**: walls hold the smoke back, and a room you have never set foot in keeps its fog however close you walk past the outside of it.
-- The fog runs past the edges of the map, so it never ends in a straight line.
+- The fog runs past the edges of the map and thins out there, so it ends in torn smoke a few tiles beyond the map, never in a straight line. Light a room on the map's border and the smoke drains beside it like anywhere else.
 
 ## Bug reports
 The bug button and its panel stay on top of every menu, card and window, and the button always works — report from wherever you are.
