@@ -22,7 +22,8 @@ Ticking it asks the browser to share this tab. That prompt is the point: the cap
 - The **panel hides itself** for the instant of the capture, so the picture is the game and not the form you are filling in.
 - The label tells you where it has got to — *Pick this tab to share…*, *Capturing…*, *Screenshot attached* — and a **thumbnail** appears beside it so you can see exactly what was grabbed.
 - **One frame, then it stops.** Nothing is recorded, nothing keeps running, and the picture only ever leaves with the report you send.
-- Untick it and the picture is dropped.
+- **One box per picture.** Once a picture is taken it becomes its own row with its thumbnail, and a fresh box — *Include another screenshot* — appears under it. Up to four per report. Untick a row and that picture is dropped.
+- **They go with the report you send.** After *Sent. Thank you.* the pictures are cleared; the next report starts clean.
 
 **It is never in the way.** If the browser cannot share a tab — most phones, for instance — the box is greyed out and says so. If you dismiss the prompt or change your mind, the label says *Screenshot not captured — sending without*, and Send still works.
 
