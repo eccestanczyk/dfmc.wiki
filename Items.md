@@ -16,8 +16,9 @@ Source of the public wiki page https://github.com/eccestanczyk/dfmc/wiki/Items. 
 - Neither works in the Halls of beginning.
 
 ## Glyphs and the totem
-- **Glyph of Enfeeblement** (the old Ward Glyph, renamed) lays a five-cell cross up to two cells ahead, over walls, for **five turns**: an enemy that starts an action inside it hits for 20 % less. Its squares glow **purple** while it lasts.
-- **Glyph of Warding** is its twin: same cross, same range, same five turns, and whoever stands inside takes **20 % less damage** — you included. Its squares glow **light blue**. The protection shows above your health bar as a buff, so a Panacea leaves it alone.
+- **Glyph of Enfeeblement** (the old Ward Glyph, renamed) lays a five-cell cross up to two cells ahead, over walls, for **five turns**: an enemy that starts an action inside it hits for 20 % less. It lies on the floor as one soft **purple** glow with the rune **ᚾ Naudiz** (need — constraint) in its middle while it lasts, and its bag icon is the purple disc.
+- **Glyph of Warding** is its twin: same cross, same range, same five turns, and whoever stands inside takes **20 % less damage** — you included. Its glow is **light blue** with **ᛉ Algiz** (the protection rune) in the middle, and its icon is the light-blue disc. The protection shows above your health bar as a buff, so a Panacea leaves it alone.
+- Every glyph a creature's ability lays looks the same way: one soft-edged patch over its cells, never hard squares, with a rune for what it does — **ᚲ Kenaz** (torch) on one that burns, **ᛜ Ingwaz** on one that slows (the slow trap's own rune), **ᚦ Thurisaz** (thorn) on one that strips Defence. Yours are gold, an enemy's violet.
 - **Taunting Totem** is placed on a cell within three. It has 24 HP and stands for five turns; every enemy that can see it goes for it instead of you, and goes back to hunting you the moment it falls. You cannot hit it, and its breaking is not a death — no corpse, no drop, nothing lost.
 
 ## Where drops land

@@ -115,7 +115,7 @@ Once an alchemical circle has been sprung — healing, meteor, slow or portal, a
 
 ## The runes
 
-The circle traps each carry a real Elder Futhark letter in the middle, and it never turns while the ring does: **ᛒ Berkano** (birch — renewal) on the healing circle, **ᚱ Raido** (the journey) on the portal, **ᚺ Hagalaz** (hail) on the meteor, **ᛜ Ingwaz** (gestation — the seed that waits) on the slow trap, **ᛁ Isa** (ice) on a snare. Once a portal is open it has no rune — its middle is the well.
+The circle traps each carry a real Elder Futhark letter in the middle, and it never turns while the ring does: **ᛒ Berkano** (birch — renewal) on the healing circle, **ᚱ Raido** (the journey) on the portal, **ᚺ Hagalaz** (hail) on the meteor, **ᛜ Ingwaz** (gestation — the seed that waits) on the slow trap, **ᛁ Isa** (ice) on a snare. Once a portal is open it has no rune — its middle is the well. The glyphs that abilities and the two Glyph items lay on the floor carry runes of the same family in the middle of their soft patch: **ᚾ Naudiz** (Enfeeblement), **ᛉ Algiz** (Warding), **ᚲ Kenaz** (a burning glyph), **ᛜ Ingwaz** (a slowing one), **ᚦ Thurisaz** (one that strips Defence) — see [Items](Items).
 
 ## Where traps cannot be
 
