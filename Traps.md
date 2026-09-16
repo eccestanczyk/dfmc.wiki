@@ -47,6 +47,18 @@ A red alchemical circle marked with **ᚺ Hagalaz** — hail, destruction out of
 - **Damage**: 50% of each victim's **own** maximum HP. Nothing at full health dies to one meteor — but anything already below half does.
 - **It hits enemies too.** Standing beside a mon when one goes off costs it half its health as surely as it costs you half of yours. Stone spires in the blast are broken by it as well.
 
+## Slow trap
+
+![Slow trap](../../play/assets/ui/rune_circle_solid.webp)
+
+A dull amber alchemical circle marked with **ᛜ Ingwaz** — gestation, the seed that waits — turning clockwise and **slower than any of the others**, which is how you tell it from across the room. Step on it and you are **Slowed for four turns**: your speed drops one band, so everything on the floor gets its turn before you get yours. It does not stop you. There is no lock and nothing to break out of — the plate dims, one amber ripple crosses the cell, the **Slow** badge appears beside your bars, and your very next press walks you off it.
+
+A snare says *you are stuck here*. This one says *you are late*.
+
+- **Slow**: `trap_slow_turns` — 4 turns, one speed stage down
+- **Lock**: none — walk off it at once
+- **Spent**: the same grey circle as the others, with its rune still in it
+
 ## Portal trap
 
 ![Portal trap](../../play/assets/ui/rune_circle_solid.webp)
@@ -99,11 +111,11 @@ That includes you. Your own snares are visible to you and read **Snare** on the 
 
 ## Spent circles all look the same
 
-Once an alchemical circle has been sprung — healing, meteor or portal, and both ends of a portal — it settles into the same grey ring with a dark middle, turning very slowly, with **its own rune still in it**. So a spent plate tells you *that* you have been here and *which* trap it was, and never pretends to still be armed. While a trap is live it keeps its own colour: green, red, violet.
+Once an alchemical circle has been sprung — healing, meteor, slow or portal, and both ends of a portal — it settles into the same grey ring with a dark middle, turning very slowly, with **its own rune still in it**. So a spent plate tells you *that* you have been here and *which* trap it was, and never pretends to still be armed. While a trap is live it keeps its own colour: green, red, violet.
 
 ## The runes
 
-The circle traps each carry a real Elder Futhark letter in the middle, and it never turns while the ring does: **ᛒ Berkano** (birch — renewal) on the healing circle, **ᚱ Raido** (the journey) on the portal, **ᚺ Hagalaz** (hail) on the meteor, **ᛁ Isa** (ice) on a snare. Once a portal is open it has no rune — its middle is the well.
+The circle traps each carry a real Elder Futhark letter in the middle, and it never turns while the ring does: **ᛒ Berkano** (birch — renewal) on the healing circle, **ᚱ Raido** (the journey) on the portal, **ᚺ Hagalaz** (hail) on the meteor, **ᛜ Ingwaz** (gestation — the seed that waits) on the slow trap, **ᛁ Isa** (ice) on a snare. Once a portal is open it has no rune — its middle is the well.
 
 ## Where traps cannot be
 
