@@ -15,6 +15,11 @@ Source of the public wiki page https://github.com/eccestanczyk/dfmc/wiki/Items. 
 - **The Retrieved Corpse and the Retrieved Satchel** — a mon that dies leaves **two** things where it fell: its **Retrieved Corpse**, a bone pile, which is the mon itself and carries nothing — **it must be carried back to the Soulweaver in Geistburg before that mon can be revived at all** — and its **Retrieved Satchel**, a burlap sack holding everything it had: gear, bag and unbanked purse. The starter comes home instead and leaves only its satchel. Walk any mon onto either to shoulder it. It is **sealed**: what is inside stays inside until you reach Geistburg, where it opens and banks with everything else you carried out. You cannot use, bank or spend any of it on the way. Die on the way and it drops again, on the floor you fell on, beside your own. Several bodies on one floor lie scattered, one per room where the rooms allow, and the floor plate in the top-left corner shows how many are still down there.
 - Neither works in the Halls of beginning.
 
+## Glyphs and the totem
+- **Glyph of Enfeeblement** (the old Ward Glyph, renamed) lays a 3x3 up to two cells ahead, over walls, for **five turns**: an enemy that starts an action inside it hits for 20 % less. Its squares glow **purple** while it lasts.
+- **Glyph of Warding** is its twin: same shape, same range, same five turns, and whoever stands inside takes **20 % less damage** — you included. Its squares glow **light blue**. The protection shows above your health bar as a buff, so a Panacea leaves it alone.
+- **Taunting Totem** is placed on a cell within three. It has 24 HP and stands for five turns; every enemy that can see it goes for it instead of you, and goes back to hunting you the moment it falls. You cannot hit it, and its breaking is not a death — no corpse, no drop, nothing lost.
+
 ## Where drops land
 Drops never pile up on one tile. If a kill pays more than one item, the extras land on the nearest free floor tiles around the body, so each is one step to pick up.
 

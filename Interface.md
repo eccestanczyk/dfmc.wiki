@@ -24,6 +24,7 @@ Source of the public wiki page https://github.com/eccestanczyk/dfmc/wiki/Interfa
 - Anything on you — a bleed, a curse, a buff — shows as an icon above your health bar with the number of your own actions it has left.
 - A **Panacea** clears everything working against you and leaves what is helping. It is the rarest vial in the dungeon and never appears above the first zone's floors.
 - A **key** you are carrying sits to the right of your health bar: gold for a floor key, pale for a door key.
+- **Kinship.** Some abilities carried a "<Type> allies gain +N%" line from Herumon Tower. There are no allies here, so that buff lands on **you** instead, at half the size and for the same turns; the ability sheet says exactly what you get ("Kinship: +5% Defense to you, 2t."). A line that would only have weakened allies gives nothing.
 
 ## Fog of war
 - The floor is under a field of drifting smoke. Getting close clears it, and **once a patch is gone it is gone** — walking out of a room never brings it back.
