@@ -47,8 +47,8 @@ The floor starts buried under drifting smoke. Walk toward a patch and it thins a
 - Walking into a wall does nothing: no step, no turn spent, no step sound — one dull thud per press.
 
 ## Stairs and leaving
-- Stepping on the stairs asks: Descend or Stay — and, on a checkpoint floor, Return to Geistburg. **Each option has a number**: press 1, 2 or 3, or E for the first one. Enter also descends, Esc stays.
-- On a checkpoint floor (B1, B6, B11, B16 … — every 5 floors, starting at B1) the stairs also offer **Return to Geistburg**: the run ends there with everything you carry, no corpse. There is no exit on other floors except a Homeward Orb — or dying.
+- Stepping on the stairs asks: Descend or Stay — and, on a checkpoint floor, Return to Geistburg. **Each option has a number**: press 1, 2 or 3, or E for the first one. Enter also descends, Esc stays. Landing on any stairs stops you where you stand, quietly; only a sealed staircase says anything, and what it says is what would open it.
+- On a checkpoint floor (B1, B6, B11, B16 … — every 5 floors, starting at B1) the stairs also offer **Return to Geistburg**: the run ends there with everything you carry, no corpse. **That card is green** — you can tell a checkpoint before you read a word — and the first time you reach it a chime plays and the line says *B5 cleared — checkpoint registered*: the checkpoint is yours from that moment, whether you then descend, walk out, or stay. There is no exit on other floors except a Homeward Orb — or dying.
 
 ## The fog and the dark
 - Smoke hides what you have never seen, and it never comes back once it lifts.
@@ -74,7 +74,7 @@ The floor starts buried under drifting smoke. Walk toward a patch and it thins a
 
 ## Checkpoints and leaving
 - Every fifth floor is a checkpoint floor. Its stairs let you **return to Geistburg** with everything you carry; every other staircase only goes down.
-- Clearing a checkpoint floor registers it at the dungeon entrance. Coming back to it lands you in a quiet antechamber above the next floor — no enemies, the stairs ahead and the way out both open. Going down from there is a fresh floor.
+- Reaching a checkpoint floor's open stairs registers it at the dungeon entrance (the green card is the moment). Coming back to it lands you in a quiet antechamber above the next floor — no enemies, the stairs ahead and the way out both open. Going down from there is a fresh floor.
 - The entrance opens on the **deepest checkpoint you have unlocked**, so the usual run needs no picking at all. Choose a shallower one any time you want to farm it; closing the panel forgets the choice.
 - Passing a checkpoint refills HP and SP and banks your Scrap and Ichor.
 - **If you die, you do not leave.** The stairs, the checkpoint exit and the Homeward Orb are all refused once you are down: your bag, your gear and your purse are on your body, on the floor you fell on, and the only way back to them is to go and get them.
@@ -82,7 +82,7 @@ The floor starts buried under drifting smoke. Walk toward a patch and it thins a
 
 ## Traps
 - **Stone spires** block the way and block sight. Hit one and it cracks, then bursts into a heap of rubble you can walk over; sometimes there is a little Scrap in it. Rubble and the loose rock heaps already on the floor lie flat — they never cover you, an item or a body.
-- A pressure plate is a carved stone disc set in the floor. Step on it and the carving lights red and **stays lit** for the rest of the floor — plates are one-way and never reset. The line under it reads *Pressure plate activated.* (a lever says *Lever activated.*).
+- A pressure plate is a carved stone disc set in the floor. Step on it and the carving lights red and **stays lit** for the rest of the floor — plates are one-way and never reset. The line under it reads *Pressure plate activated.* (a lever says *Lever activated.*). A lever is thrown from the cell you stand on as well as from any of the eight around it.
 - **Some plates are traps wearing a plate's face.** You cannot tell until you stand on one. When one goes off it is an ambush, and what it leaves behind is the burnt summoning circle, not a lit plate.
 - A revealed trap shows what it is: a **portal** (throws you across the floor), a **summoning circle** (an ambush — two enemies answer), or a **watching eye** (reveals every trap on the floor). A sprung trap stays on the floor, dead, and never fires again.
 - Traps play out before you can act again: a portal pulls you in and spits you out elsewhere; an ambush materialises around you.
