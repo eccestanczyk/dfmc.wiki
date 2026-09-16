@@ -38,7 +38,7 @@ The bug button and its panel stay on top of every menu, card and window, and the
 
 ## Bag and items
 - The bag is a list: icon, name, count, and a **Use** (or **Aim**) button. Gear rows are ordered best first (grade, then tier, then refinement, then slot) and show the piece's icon in its grade colour with **Equip**; hovering a piece compares it with what you wear in that slot. Everything you find is fully read on pickup — there is no appraising. A piece shows its +N only once it has been refined; the three worn slots sit beside the list.
-- Hover (or focus) any row for its details — what a consumable does, a piece's lines. Items on the floor use the same icons.
+- Hover (or focus) any row for its details — what a consumable does, a piece's lines. **Click a row to open those details as a window** in the middle of the screen: it stays until its ✕, Esc, or a click anywhere outside it. The row's buttons still do their own job. Items on the floor use the same icons.
 
 ## Reading the screen
 Bottom-left: HP, SP and an XP strip that fills toward the next level, with the mon's face just above them on the left. Tap the face for the stat sheet — level and XP, HP/SP, Attack, Defense, Speed and Utility with their grades, the creature's description, and its four abilities with what each does and when it upgrades.
