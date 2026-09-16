@@ -12,3 +12,4 @@ Player-facing rules for the DFMC games (Herumon Tower and the mystery dungeon).
 ## Reference
 
 - [[VFX-Bank]] — every visual effect by number and name, what it is used for, and a link that plays it
+- [[Move-VFX]] — which bank effects every Herumon Tower move draws, stage by stage, and how to read a composition
