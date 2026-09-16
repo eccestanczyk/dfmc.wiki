@@ -16,8 +16,8 @@ Source of the public wiki page https://github.com/eccestanczyk/dfmc/wiki/Items. 
 - Neither works in the Halls of beginning.
 
 ## Glyphs and the totem
-- **Glyph of Enfeeblement** (the old Ward Glyph, renamed) lays a 3x3 up to two cells ahead, over walls, for **five turns**: an enemy that starts an action inside it hits for 20 % less. Its squares glow **purple** while it lasts.
-- **Glyph of Warding** is its twin: same shape, same range, same five turns, and whoever stands inside takes **20 % less damage** — you included. Its squares glow **light blue**. The protection shows above your health bar as a buff, so a Panacea leaves it alone.
+- **Glyph of Enfeeblement** (the old Ward Glyph, renamed) lays a five-cell cross up to two cells ahead, over walls, for **five turns**: an enemy that starts an action inside it hits for 20 % less. Its squares glow **purple** while it lasts.
+- **Glyph of Warding** is its twin: same cross, same range, same five turns, and whoever stands inside takes **20 % less damage** — you included. Its squares glow **light blue**. The protection shows above your health bar as a buff, so a Panacea leaves it alone.
 - **Taunting Totem** is placed on a cell within three. It has 24 HP and stands for five turns; every enemy that can see it goes for it instead of you, and goes back to hunting you the moment it falls. You cannot hit it, and its breaking is not a death — no corpse, no drop, nothing lost.
 
 ## Where drops land
