@@ -37,6 +37,7 @@ Source of the public wiki page https://github.com/eccestanczyk/dfmc/wiki/Enemies
 ## Advancement
 - Every creature has three stages. Its codex entry says the level it advances at and what it becomes — a Whelp is a Dustcur at 25 and a Dusthound at 57.
 - **The moment your mon reaches that level it advances**, on the floor or in Geistburg, with Herumon Tower's own ceremony: the old form burns down to a husk, a maelstrom, and the new form stands up out of the dark. Press **Continue** when it is done — nothing else gets through until then. Everything about the mon rides through: level, XP, soul grade, gear, the moves it bred with, the starter's badge and tint. Only what it is and what it is called change.
+- The ceremony has its own sound, cut to its own beats: the old form gutters out, the maelstrom rises an octave through it, and the new form's colour arrives on a bloom an octave above the note it started on.
 - A mon that is already past its level (one levelled before advancement existed) advances the next time you arrive in town, or the next time its run resumes.
 - A dead mon waits until it is revived.
 
