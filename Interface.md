@@ -44,6 +44,10 @@ The bug button and its panel stay on top of every menu, card and window, and the
 Bottom-left: HP, SP and an XP strip that fills toward the next level, with the mon's face just above them on the left. Tap the face for the stat sheet — level and XP, HP/SP, Attack, Defense, Speed and Utility with their grades, the creature's description, and its four abilities with what each does and when it upgrades.
 - Top left: the floor and its name; under it the stairs gate and your run Scrap and Ichor. Hover it for the full rundown — the gate's rule appears there, as on the plate, only once you have stood on the sealed stairs. (The next-checkpoint figure is gone; the entrance menu is where checkpoints are read.)
 - Town panels keep their rules behind a small **?** — hover or focus it.
+- **Floors and corridors are two materials, not a grid of tiles.** Rooms alternate between the zone's two floor
+  surfaces, and corridors always carry the first one, so about half the rooms read differently from the corridor
+  that reaches them. Where they meet, the corridor's floor carries a short way into the room and fades out across
+  roughly a third of that first square, so the two surfaces run into each other instead of meeting on a line.
 
 ## Quickslots
 In the bag every item row has a square Slot button: press it to put the item on the next free quickslot; once slotted it shows the key under the word, e.g. Slot [7], and pressing it again takes the item off.
