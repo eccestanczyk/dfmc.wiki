@@ -21,6 +21,21 @@ Source of the public wiki page https://github.com/eccestanczyk/dfmc/wiki/Items. 
 - Every glyph a creature's ability lays looks the same way: one soft-edged patch over its cells, never hard squares, with a rune for what it does — **ᚲ Kenaz** (torch) on one that burns, **ᛜ Ingwaz** on one that slows (the slow trap's own rune), **ᚦ Thurisaz** (thorn) on one that strips Defence. Yours are gold, an enemy's violet.
 - **Taunting Totem** is placed on a cell within three. It has 24 HP and stands for five turns; every enemy that can see it goes for it instead of you, and goes back to hunting you the moment it falls. You cannot hit it, and its breaking is not a death — no corpse, no drop, nothing lost.
 
+## The two Effigies — a forge and a shop, on the floor you are standing on
+Both are thrown at a cell within three, like the totem, and both stand there **for the rest of that floor**. Walk up to one and press the interact button.
+
+- **Slagwright Effigy** — a squat demon smith of iron and slag. He opens the **forge**: the same grade-up ladder and the same reroll the Blacksmith runs in town, at the same prices.
+- **Chandler Effigy** — a tall demon shopkeep of candles, wax and gold. He opens the **shop**, and sells you back whatever your pack is short of, at the usual price. What you buy goes straight into your bag, not into your town store. He counts what you are actually carrying, so he fills your pack back up to what you packed and not one past it — a second Chandler two floors down sells you nothing you are already full of. (If you set no pack before you came down, he has nothing to offer you — that is worth knowing before you spend one.)
+
+What is true of both:
+- **They spend your bank, never the Scrap you are carrying.** What is on your body can still be lost on your body; a permanent upgrade is never bought with it.
+- **Opening one costs you nothing.** It is not a turn — nothing on the floor gets a free move while you shop.
+- **Nothing can attack them, and nothing walks through them.** They hold their cell against a shove, an ambush and a warp alike.
+- **One of each per floor.** Throw a second of the same kind and the smoke has already taken — you keep the item.
+- **They are gone when you take the stairs.** Where and when you spend one is the whole of the decision.
+
+They are drawn as placeholders for now; their real art is still to come.
+
 ## Where drops land
 Drops never pile up on one tile. If a kill pays more than one item, the extras land on the nearest free floor tiles around the body, so each is one step to pick up.
 
