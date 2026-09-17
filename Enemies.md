@@ -53,8 +53,10 @@ Source of the public wiki page https://github.com/eccestanczyk/dfmc/wiki/Enemies
 - The egg is always the **Stage 1** of the line you killed. Kill a Thornhide and you get a Bristle egg.
 - Its grade is rolled on the floor you are on and never passes **Legendary** — breeding is the only way to anything above that.
 - **The egg lies on the floor where the thing died.** Walk over it to pick it up — it wears its own shell, coloured by its grade, and the bag names it ("Worn Bristle Egg") rather than calling it an egg.
-- It rides in your bag like anything else you found. **Carry it out and it waits at the hatchery; die with it and it is in your satchel**, to be recovered with everything else you were holding — or lost with it.
-- You cannot do anything with an egg in the dungeon. Carrying it out is the whole job.
+- It rides in your bag like anything else you found. **Carry it out and it goes into your inventory; die with it and it is in your satchel**, to be recovered with everything else you were holding — or lost with it.
+- **You can hatch it where it sits.** Hatching is an inventory action, not a building, and it is yours from the start: tap the egg in your bag and confirm, and it cracks open right there in the dungeon — which is also how you make sure a death does not take it. In town the same eggs sit under the **Eggs** tab of your inventory, with **Hatch All** for the pile and **Dismantle** for the ones you would rather turn into Ichor.
+- Hatch All runs one egg at a time and shows you each one. **Hold to fast-forward** through the ordinary ones — but an **Abyssal or better** egg always cracks at full pace, holding or not. You get one results window at the end.
+- **The Hatchery building hatches nothing.** It is the pens, and breeding is all it does.
 
 ## The Void Apex
 - Once the Godforge on B100 falls, a second door opens in Geistburg: the Void Apex, twenty floors, V1 to V20.
