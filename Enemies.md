@@ -64,3 +64,4 @@ Source of the public wiki page https://github.com/eccestanczyk/dfmc/wiki/Enemies
 - Every creature there is a level-100 mutant, and any creature in the codex can appear. Their souls grow with depth — Worn on V1, Void by V19.
 - The ten lords return on the even floors, unmade: level 100, Void quality, each with its signature rule.
 - Checkpoints are V1, V5, V9, V13 and V17. Death, bodies and rescue work as in the main dungeon.
+- **The Undying King (floor 118) is a ring of three.** While any of Varkolan, Ashwalker or Talos is above 1 HP, a killing blow on any of them leaves it at 1 HP instead. Bring all three to exactly 1 and the ring opens; from then on one of them can fall each round, in a fixed order - Talos, then Ashwalker, then Varkolan. Out of order, or a second one in the same round, and the blow is refused again. The finish is three rounds at the least.
