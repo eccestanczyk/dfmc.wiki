@@ -101,7 +101,9 @@ Spent, the eye closes.
 
 Snares are yours, not the dungeon's — laid by your own abilities. A light blue alchemical circle marked with **ᛁ Isa** — ice, and standstill — turning slowly.
 
-Whatever walks onto one is **frozen in place**. Ice crystals close round its feet, and for **three tries** trying to walk only shakes it in place while shards crackle off the trap. The third try breaks the ice in a pale blue dust, and it walks on the fourth.
+Whatever walks onto one is **frozen in place**. Ice crystals close round its feet, and for **three tries** trying to walk only shakes it in place while shards crackle off the trap. The third try breaks the ice in a pale blue dust, and it walks on the fourth. Each failed try cracks; the one that frees you shatters — and a try that gets you nowhere makes no footstep, because you did not take one.
+
+Once sprung, a snare stays on the floor as a spent grey circle with its ᛁ still in it, like every other alchemical circle.
 
 Only walking breaks it. **Attacking, waiting or using an item costs you nothing and gets you nowhere** — and you cannot hold the key down to spend the three tries at once; each one is its own press, tap or drag.
 
@@ -111,7 +113,7 @@ That includes you. Your own snares are visible to you and read **Snare** on the 
 
 ## Spent circles all look the same
 
-Once an alchemical circle has been sprung — healing, meteor, slow or portal, and both ends of a portal — it settles into the same grey ring with a dark middle, turning very slowly, with **its own rune still in it**. So a spent plate tells you *that* you have been here and *which* trap it was, and never pretends to still be armed. While a trap is live it keeps its own colour: green, red, violet.
+Once an alchemical circle has been sprung — healing, meteor, slow, snare or portal, and both ends of a portal — it settles into the same grey ring with a dark middle, turning very slowly, with **its own rune still in it**. So a spent plate tells you *that* you have been here and *which* trap it was, and never pretends to still be armed. While a trap is live it keeps its own colour: green, red, amber, light blue, violet.
 
 ## The runes
 
