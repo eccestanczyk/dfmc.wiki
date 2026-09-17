@@ -13,7 +13,7 @@ Source of the public wiki page https://github.com/eccestanczyk/dfmc/wiki/Enemies
 - It walks like the block it is: a gap one cell wide is not a gap to it, so it comes round the corner rather than squeezing through.
 - **A lord is drawn as itself** — its own portrait from the codex, not a stand-in.
 - **Its den is an arena**: one walled room, no corridors and no side rooms, nothing on the floor but the lord and its two escorts. You come in at the south wall, it holds the middle, and the stairs are behind it — they do not open until it falls.
-- When a lord falls, **its hoard drops on the floor where it died** — there is no reward screen, and nothing is safe until you carry it out. The egg it leaves is the exception: that goes to the hatchery.
+- When a lord falls, **its hoard drops on the floor where it died** — there is no reward screen, and nothing is safe until you carry it out. The egg a LORD leaves is still the exception: it is handed to you on the conclusion screen and goes straight to the hatchery. (An egg off an ordinary kill lies on the floor like the rest of the hoard — see Eggs off kills.)
 
 ## Mutants
 - About one spawn in forty is a **mutant** — the line's off-colour form. It is named "Mutant …" and drawn in its mutant colours.
@@ -52,7 +52,9 @@ Source of the public wiki page https://github.com/eccestanczyk/dfmc/wiki/Enemies
 - Any kill can drop an **egg**, about one in eight, rolled separately from the gear drop — so a kill can pay both, one, or neither.
 - The egg is always the **Stage 1** of the line you killed. Kill a Thornhide and you get a Bristle egg.
 - Its grade is rolled on the floor you are on and never passes **Legendary** — breeding is the only way to anything above that.
-- Eggs are **not** floor items. One goes straight to the hatchery in town, so it cannot be lost with your body.
+- **The egg lies on the floor where the thing died.** Walk over it to pick it up — it wears its own shell, coloured by its grade, and the bag names it ("Worn Bristle Egg") rather than calling it an egg.
+- It rides in your bag like anything else you found. **Carry it out and it waits at the hatchery; die with it and it is in your satchel**, to be recovered with everything else you were holding — or lost with it.
+- You cannot do anything with an egg in the dungeon. Carrying it out is the whole job.
 
 ## The Void Apex
 - Once the Godforge on B100 falls, a second door opens in Geistburg: the Void Apex, twenty floors, V1 to V20.
