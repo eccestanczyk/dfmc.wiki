@@ -22,6 +22,15 @@ Source of the public wiki page https://github.com/eccestanczyk/dfmc/wiki/Items. 
 - Every glyph a creature's ability lays looks the same way: one soft-edged patch over its cells, never hard squares, with a rune for what it does — **ᚲ Kenaz** (torch) on one that burns, **ᛜ Ingwaz** on one that slows (the slow trap's own rune), **ᚦ Thurisaz** (thorn) on one that strips Defence. Yours are gold, an enemy's violet.
 - **Taunting Totem** is placed on a cell within three. It carries about as much health as a regular creature of the floor you are on — so it is still worth throwing at the bottom of the dungeon, not just at the top — and it stands for five turns; every enemy that can see it goes for it instead of you, and goes back to hunting you the moment it falls. You cannot hit it, and its breaking is not a death — no corpse, no drop, nothing lost.
 
+## Things that move bodies
+- **Rune of Pull** — aim down a straight line, up to four cells: the first body on it is yanked two cells toward you. Whatever it meets on the way — a wall, another body — stops it, and both are hurt. Pull an enemy onto a trap, or off the stairs.
+- **Ogre Knuckles** — an ogre's knuckles, wrapped in its own hide. Use them on the body beside you: it takes a blow and is shoved two cells straight away from you. A wall or another body stops it short and hurts both of them.
+- **Shackled Wisp** — a wraith's breath strapped into a ring of grave-stone. Aim any empty cell within three and you are standing on it. You land as if you had walked there, so whatever lies under that cell is yours: a hidden trap, an item.
+- **Changeling Cowl** — a cowl with nothing inside it. Aim a body within four and the two of you have exchanged places. Not a boss, and not anything too big to fit where you stood.
+- **Tusked Skull** — a beast's skull, tusks first. Aim along a straight line, up to five cells: you charge down it and stop before the first thing in your way. If that thing is a body, it is gored; a wall just stops you.
+- **What a body lands on counts.** A snare you laid, or any trap that has already shown itself, springs under an enemy that is shoved, pulled or swapped onto it. A hidden dungeon trap never fires under an enemy — only under you.
+- **Aim at nothing and you keep the item.** The Dart, the Sleep Spore, the Rune of Pull, the Knuckles and the Cowl want a body on the cell; the Wisp wants an empty one. The game says so, no turn passes, and the item stays in your bag.
+
 ## The two Effigies — a forge and a shop, on the floor you are standing on
 Both are thrown at a cell within three, like the totem, and both stand there **for the rest of that floor**. Walk up to one and press the interact button.
 
