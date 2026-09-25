@@ -7,6 +7,7 @@ Player-facing rules for the DFMC games (Herumon Tower and the mystery dungeon).
 - [[Enemies]] — the roster, monster houses and mutants
 - [[Items]] — escaping a run: Homeward Orb and Soul Anchor
 - [[Traps]] — what is in the floor, what it does to you, and what it leaves behind
+- [[Shrines]] — offering shrines: what each altar wants, and what it pays
 - [[Reporting-Bugs]] — what a report carries, and the screenshot tick-box
 
 ## Reference
