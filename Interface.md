@@ -21,7 +21,8 @@ Source of the public wiki page https://github.com/eccestanczyk/dfmc/wiki/Interfa
 - **Floor effects** sit to the left of the minimap: one badge per effect this floor carries. Hover it — or tap it, on a phone — for its name and what it does. On **B1 to B5** that is the **Diaphanous Miasma**: *Enemies have 30% less all stats.*
 
 ## Statuses and keys
-- Anything on you — a bleed, a curse, a buff — shows as an icon above your health bar with the number of your own actions it has left.
+- Anything on you shows as an icon beside your health bar with the number of your own actions it has left: **what helps you sits above the bar** (beside your mon's face), **what works against you hangs below it**. Ground you are standing in — a glyph, a ward — shows there too, with a gold ring, for as long as you stand in it; a glyph whose bite has not landed yet counts the glyph's own remaining life instead.
+- **Hover an icon — or tap it, on a phone — for its card**: what it does, how long it has left, and **what put it there** — the move, the item, the trap or the ground it came from.
 - A **Panacea** clears everything working against you and leaves what is helping. It is the rarest vial in the dungeon and never appears above the first zone's floors.
 - A **key** you are carrying sits to the right of your health bar: gold for a floor key, pale for a door key.
 - **Kinship.** Some abilities carried a "<Type> allies gain +N%" line from Herumon Tower. There are no allies here, so each of those moves has a Kinship of its own instead, shaped by what the line did. A **Rally** puts the full number on your next attack. A **Call**, **Ward** or **Aegis** is an "instead" line's second mode: fire the move at an empty cell and the buff lands on you rather than the debuff on them. **Plating** is the Defense number on you, and attackers take that share of their damage back. **Stride** is the Speed stage, and one debuff shaken off. **Mend** heals you from the damage the move deals. A snare-setter's Kinship pays out when its snare springs. The ability sheet says exactly what you get ("Kinship · Rally: your next attack within 3t deals +15% more."), and the badge above your health bar carries the kind's name.
@@ -81,6 +82,11 @@ When a scene plays, the rest of the interface hides and a dialogue box sits at t
 - The interact button is the circle centred just above your slot bar. It appears only when there is something to do, and its hotkey is on the badge. **The icon tells you what it will do**: an **eye** to inspect, a **hand** to throw a lever, a **down arrow** to take the stairs, a **key** to unlock a door.
 
 - **Pressing a slot again fires it.** That is true of an item on a quickslot exactly as it is of an ability: the first press opens the aim, the second commits it on whatever you are pointing at. With no mouse — keyboard, pad or a phone — it fires on the cursor cell, the one drawn highlighted.
+
+## Sound
+- **Settings → three sliders**: master, music and effects. They are live — drag one and you hear the change straight away — and they are remembered between runs.
+- **Every piece of music plays at the same level.** The bed under a floor, the town, the title screen and a boss room are all matched, so walking into a boss fight no longer jumps in volume and you never have to ride the slider. If you want the music louder or quieter, that is what the music slider is for, and it will hold everywhere.
+- **The floor beds are the good copies.** Each of the ten zones has its own piece of music rather than one tune played everywhere, and they loop without a click or a gap.
 
 ## Remapping the keys
 - **Settings → Controls · remap.** Click the key beside an action, press the new one. Esc keeps the old key, and **Defaults** puts the whole lot back.
