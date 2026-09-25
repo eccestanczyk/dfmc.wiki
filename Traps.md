@@ -61,6 +61,33 @@ A snare says *you are stuck here*. This one says *you are late*.
 - **Lock**: none — walk off it at once
 - **Spent**: the same grey circle as the others, with its rune still in it
 
+## Spore Vent
+
+![Spore Vent](../../play/assets/ui/rune_circle_solid.webp)
+
+A fleshy pink alchemical circle marked with **ᛏ Tiwaz** — the spear point, the wound that runs — turning clockwise. Step on it and nothing happens where you stand: the bulb under the plate lets go with a wet exhale, and over the next presses **three vents open elsewhere in the room**, one every other press, each coughing a cloud of black spore two cells across. Whatever breathes it — you or the things hunting you — coughs blood: **8 % of its max HP a turn** at first, thinner as the cloud thins, gone after four turns.
+
+The danger is where you are going, not where you stepped.
+
+- **Vents**: 3, on bare floor of the same room within 4 cells of the plate, never beside it
+- **Pace**: one opens every 2 presses; you hear each one
+- **Cloud**: bleed 8 %, a 13-cell diamond, four turns, thinning
+- **Lock**: none — the plate only starts it
+- **Spent**: the same grey circle as the others, with its rune still in it
+
+## Gnawing Rot
+
+![Gnawing Rot](../../play/assets/ui/rune_circle_solid.webp)
+
+A dull olive alchemical circle marked with **ᚲ Kenaz** — the torch, and in the old poem the ulcer, the sore — turning clockwise. Step on it and the stone under you blackens into a rot that eats **6 % of max HP** from whatever stands in it at every action started there, and with every press it **grows one more tile** onto the floor beside it. Stand still and it bites and grows; walk and it fills the room behind you, four turns' worth, and then it is gone all at once.
+
+The one trap that makes you move faster rather than more carefully.
+
+- **Bite**: 6 % of max HP on entry and at every action started inside — enemies too
+- **Growth**: one floor tile a press, edge to edge, for 4 turns; then gone
+- **Lock**: none — the plate only starts it
+- **Spent**: the same grey circle as the others, with its rune still in it
+
 ## Portal trap
 
 ![Portal trap](../../play/assets/ui/rune_circle_solid.webp)
