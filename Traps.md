@@ -88,6 +88,47 @@ The one trap that makes you move faster rather than more carefully.
 - **Lock**: none — the plate only starts it
 - **Spent**: the same grey circle as the others, with its rune still in it
 
+## Screaming Skull
+
+![Screaming Skull](../../play/assets/ui/rune_circle_solid.webp)
+
+A bone-white alchemical circle marked with **ᚨ Ansuz** — the mouth — turning clockwise. Step on it and a skull in the floor screams. It takes nothing from you. It takes everything else: **every enemy on the floor wakes**, and every one of them knows where you are for the next **6 turns** — they know where you are through walls and come round corners for you without needing to see you (a monster house that has not sprung yet sleeps on), and only lose the trail once the scream has faded and you are out of their sight again. A sleeper woken this way spends its next turn getting up, the same as one you hit.
+
+The one trap that costs you the floor's patience rather than your blood.
+
+- **Damage**: none
+- **Wakes**: everything on the floor, at once
+- **Hunt**: 6 turns — they path to where you are, no line of sight needed; they still only attack what they can see
+- **Lock**: none — the banner, the scream, and then they come
+- **Spent**: the same grey circle as the others, with its rune still in it
+
+## Bottomless Gullet
+
+![Bottomless Gullet](../../play/assets/ui/rune_circle_solid.webp)
+
+A cold verdigris alchemical circle marked with **ᛈ Perthro** — the dice cup, the lot you cannot see — turning clockwise. Step on it and the floor opens and swallows you: you land on the **next floor at once**, with what you carry and the health you had, and the rest of this floor — its loot, its stairs, its checkpoint if it had one — is gone. **Very rare**, and never where a fall could land you in a boss room: it is never laid on the floor above a boss, never on the last floor, never where the demo ends.
+
+An enemy you shove into one is simply gone — no kill, no payout, but one fewer thing standing between you and the stairs.
+
+- **Damage**: none — you lose the floor, not blood
+- **Where**: about one floor in seventeen, and never on the floor above a boss
+- **Lock**: yes — you watch yourself go under, then the next floor comes up
+- **Spent**: the same grey circle as the others, with its rune still in it
+
+## Lashing Tongue
+
+![Lashing Tongue](../../play/assets/ui/rune_circle_solid.webp)
+
+A raw-flesh orange alchemical circle marked with **ᛖ Ehwaz** — the horse: carried fast, and not by your own legs — turning clockwise, with a **chevron at its rim pointing the way it throws**. Step on it and a tongue under the plate flings you **4 cells** in that fixed direction. A wall or a body stops you short, unhurt. Whatever is where you land, you land on: an item is picked up, a glyph bites, a plate is pressed, a trap springs.
+
+A revealed one shows you where it throws. A hidden one is a gamble twice over — the throw, and the landing.
+
+- **Damage**: none from the throw itself
+- **Throw**: 4 cells, in the plate's own fixed direction — the same every time
+- **Landing**: fires whatever is there, at once
+- **Lock**: none beyond the throw
+- **Spent**: the same grey circle as the others, with its rune still in it
+
 ## Portal trap
 
 ![Portal trap](../../play/assets/ui/rune_circle_solid.webp)
@@ -158,8 +199,8 @@ Once an alchemical circle has been sprung — healing, meteor, slow, snare or po
 
 ## The runes
 
-The circle traps each carry a real Elder Futhark letter in the middle, and it never turns while the ring does: **ᛒ Berkano** (birch — renewal) on the healing circle, **ᚱ Raido** (the journey) on the portal, **ᚺ Hagalaz** (hail) on the meteor, **ᛜ Ingwaz** (gestation — the seed that waits) on the slow trap, **ᛁ Isa** (ice) on a snare. Once a portal is open it has no rune — its middle is the well. The glyphs that abilities and the two Glyph items lay on the floor carry runes of the same family in the middle of their soft patch: **ᚾ Naudiz** (Enfeeblement), **ᛉ Algiz** (Warding), **ᚲ Kenaz** (a burning glyph), **ᛜ Ingwaz** (a slowing one), **ᚦ Thurisaz** (one that strips Defence) — see [Items](Items).
+The circle traps each carry a real Elder Futhark letter in the middle, and it never turns while the ring does: **ᛒ Berkano** (birch — renewal) on the healing circle, **ᚱ Raido** (the journey) on the portal, **ᚺ Hagalaz** (hail) on the meteor, **ᛜ Ingwaz** (gestation — the seed that waits) on the slow trap, **ᛁ Isa** (ice) on a snare, **ᛏ Tiwaz** (the spear point, the wound that runs) on the Spore Vent, **ᚲ Kenaz** (the torch, the sore) on the Gnawing Rot, **ᚨ Ansuz** (the mouth) on the Screaming Skull, **ᛈ Perthro** (the dice cup) on the Bottomless Gullet, **ᛖ Ehwaz** (the horse) on the Lashing Tongue. Once a portal is open it has no rune — its middle is the well. The glyphs that abilities and the two Glyph items lay on the floor carry runes of the same family in the middle of their soft patch: **ᚾ Naudiz** (Enfeeblement), **ᛉ Algiz** (Warding), **ᚲ Kenaz** (a burning glyph), **ᛜ Ingwaz** (a slowing one), **ᚦ Thurisaz** (one that strips Defence) — see [Items](Items).
 
 ## Where traps cannot be
 
-Nothing spawns on a prop cell, on water or on lava. A Portal trap never lands you on terrain. Boss floors are arenas and carry **no traps at all**.
+Nothing spawns on a prop cell, on water or on lava. A Portal trap never lands you on terrain. Boss floors are arenas and carry **no traps at all**, and a Bottomless Gullet is never laid on the floor above one, so a fall can never drop you into a boss room.
