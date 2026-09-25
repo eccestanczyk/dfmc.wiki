@@ -47,6 +47,14 @@ Four items hit a whole shape of cells at once. The aim draws the shape before yo
 - **Bile Fang** — a wyrm's fang with the bile-sac still full. Bite it open facing a cell beside you and the bile fans out in a **cone**: that cell, three past it, five past those.
 - **Monsters have these shapes too.** Some of their moves now ring you, burst in a star, drop a block from above or breathe a cone — and a few lay the same ground as the zone items: bleeding glass, holding slime, a black mark that makes you take more, spikes that tear whoever swings inside them.
 
+## Mines, and the whistle that sounds them
+A mine is a trap you bury yourself. Aim it at a cell you can see, one or two away — bare ground, or a cell with a body standing on it — and it lies there in plain sight, a dark sac with the rune of what it will do, and **waits**. It goes off under whatever comes to rest on it: an enemy that walks onto it, one you shove, pull or swap onto it, or your own foot. When it bursts it catches **everything within one cell of it** — the thing that stepped on it, whatever stands beside it, and you, if you are standing that close. Then it lies spent, a grey circle with its rune still in it, like every sprung trap. You cannot bury one in a wall, on an effigy, or on a trap that is still armed.
+- **Corpse Bloat** — a drowned thing's belly, swollen tight with corpse-gas and tied off with gut. It bursts for **30 % of the health** of everything within a cell. Its rune is the burning **ᚲ Kenaz**, in ember orange.
+- **Black Cyst** — a cyst cut from a gloomcap-fed carcass, black and taut with spore. Everything within a cell **bleeds** 6 % of its health a turn for three turns. Blood red, **ᛏ Tiwaz**.
+- **Gall Sac** — a gall torn whole from something that died of what it ate, still tight with bile. Everything within a cell is soaked and **rots**: it takes 25 % more damage for three turns. Rot green, **ᛗ Mannaz**.
+- **Bone Whistle** — a hollow length of vertebra whittled to a mouthpiece. Blow it and **every mine you have buried that has not gone off bursts at once**, wherever it lies on the floor — each exactly as if something had stepped on it. With no mine armed the whistle is refused and stays in your bag; it is spent when it sounds.
+- **A blast does not know whose it is.** Your own ground — the spikes, the hex, the pitch, the Puffball's cloud — never bites you; a mine does. Bury it ahead of you, not under your feet, and stand back before you blow the whistle.
+
 ## The two Effigies — a forge and a shop, on the floor you are standing on
 Both are thrown at a cell within three, like the totem, and both stand there **for the rest of that floor**. Walk up to one and press the interact button.
 

@@ -115,6 +115,14 @@ Only walking breaks it. **Attacking, waiting or using an item costs you nothing 
 
 That includes you. Your own snares are visible to you and read **Snare** on the tile — and standing in one is exactly as cold as standing in anybody else's.
 
+## Mines
+
+Mines are yours too — buried by the mine items (see Items: *Mines, and the whistle that sounds them*). Each lies in plain sight as a dark sac with the rune of what it does, glowing in that effect's colour, and reads its own name on the tile: **Corpse Bloat**, **Black Cyst**, **Gall Sac**.
+
+A mine springs under whatever comes to **rest** on it — an enemy that walks onto it, one shoved, pulled or swapped onto it, or your own step — or when you blow the **Bone Whistle**, which bursts every armed mine you have buried at once. Unlike a glyph, a mine's burst catches **everything within one cell**, you included if you stand that close.
+
+Sprung, it wears the same spent grey circle as every other trap, with its rune still in it.
+
 ---
 
 ## Spent circles all look the same
