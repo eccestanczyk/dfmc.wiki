@@ -63,16 +63,17 @@ A confused creature does not choose. Whatever it tries, each of its actions is r
 - **Bile Salts** — salts boiled down from a hag's bile, knotted into a twist of gut-skin. One sharp breath **clears your head** and nothing else — and using them while confused is the one action that is never scrambled. With a clear head they are refused and kept. A Panacea clears confusion too, at Panacea prices; a Potion does not, and drinking one while confused is a stumble.
 - **Who confuses you.** The Mirenewt's coat: *Delirium Coat* muddles you for a turn, *Waking Nightmare* for two. Enemies reel the same way you do — an Eye thrown well takes a creature's next eight actions away from it.
 
-## The two Effigies — a forge and a shop, on the floor you are standing on
-Both are thrown at a cell within three, like the totem, and both stand there **for the rest of that floor** — on a block of two cells by two. Walk up to one and press the interact button.
+## The three Effigies — a forge, a shop and a cart, on the floor you are standing on
+All three are thrown at a cell within three, like the totem, and stand there **for the rest of that floor** — on a block of two cells by two. Walk up to one and press the interact button.
 
 - **Slagwright Effigy** — a squat demon smith of iron and slag. He opens the **forge**: the same grade-up ladder and the same reroll the Blacksmith runs in town, at the same prices.
 - **Chandler Effigy** — a tall demon shopkeep of candles, wax and gold. He opens the **shop**, and sells you back whatever your pack is short of, at the usual price. What you buy goes straight into your bag, not into your town store. He counts what you are actually carrying, so he fills your pack back up to what you packed and not one past it — a second Chandler two floors down sells you nothing you are already full of. (If you set no pack before you came down, he has nothing to offer you — that is worth knowing before you spend one.)
+- **Kasha Effigy** — a demon cat harnessed to a cart that burns and is never consumed. Walk up to it and press **Send up to town**: every Retrieved Corpse and Retrieved Satchel you are carrying goes up to Geistburg in the cart and opens there exactly as if you had walked it home — the corpse to the Soulweaver, so the mon can be revived; the satchel's gear into your inventory, its items into your store (the overflow into the bank), its Scrap and Ichor into the bank. Your own bag and purse stay on your back, still at risk. Sending takes a turn; an empty cart cannot be sent. The cat stays for the floor and hauls again if you shoulder another body.
 
-What is true of both:
+What is true of all three:
 - **They need room.** Two cells by two of clear floor, with the cell you aimed at somewhere inside it — aim into a corner and the demon fills the corner. No room for him, and you keep the effigy.
 - **Not in a room with an enemy in it**, asleep or awake. The smoke will not rise there, and you keep the effigy. A corridor is not a room.
-- **They spend your bank, never the Scrap you are carrying.** What is on your body can still be lost on your body; a permanent upgrade is never bought with it.
+- **The smith and the shopkeep spend your bank, never the Scrap you are carrying.** What is on your body can still be lost on your body; a permanent upgrade is never bought with it. The Kasha sells nothing and takes only the dead.
 - **Opening one costs you nothing.** It is not a turn — nothing on the floor gets a free move while you shop.
 - **Nothing walks through them.** They hold all four cells against a shove, an ambush and a warp alike.
 - **One enemy blow sends them off in a puff of smoke.** Any blow that lands on any of their four cells — and an enemy whose way they bar will strike them down rather than wait behind them. Your own blows pass through them. So clear the room first, and keep it clear.
