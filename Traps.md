@@ -6,6 +6,8 @@ Every trap in the game is one row of one table — its name, how often it rolls,
 
 Every floor rolls **1–4 traps**. Floors **B1 to B9 also carry 3 guaranteed Healing traps and 2 guaranteed Revealing traps on top of that roll** — the early floors were too hard, and this is the valve. Healing traps still roll normally at every depth below B9.
 
+**Some traps are gifts, as a rule.** Between a quarter and a third of what a floor rolls is a trap that leaves you better off — today four of the fourteen: the Healing circle, the Opened Vein, the Leech Bed and the Burrowing Grub. So an unknown tile is a gamble, not only a tax. A gift never looks like one: it has a name that reads as harm and a ring that turns the same way the harmful ones do, and it is hidden like any other until something reveals it.
+
 While a trap's theatre plays, input is locked and your walk ends at the trap. The trap's name card is hidden until a second after the theatre finishes.
 
 **Every trap is painted on the floor**, sprung or not — and so is every pressure plate, lever and glyph — so your mon always walks over the top of one and is never hidden behind it, including anything on the row below you as you walk north. The only thing that covers you is a trap's own theatre, which is meant to: the maw really does close over you.
@@ -129,6 +131,39 @@ A revealed one shows you where it throws. A hidden one is a gamble twice over �
 - **Lock**: none beyond the throw
 - **Spent**: the same grey circle as the others, with its rune still in it
 
+## Opened Vein
+
+![Opened Vein](../../play/assets/ui/rune_circle_solid.webp)
+
+A venous blue alchemical circle marked with **ᛚ Laguz** — the water, the flow — turning clockwise like any trap that means you harm. Step on it and a vein under the plate splits, and its black blood soaks up into you: **half your maximum SP back**, capped at full, the same as an Ether. The SP bar fills and the amount floats over you. At full SP it gives nothing, and the plate is spent all the same.
+
+- **SP**: `trap_vein_pct` — 50% of max SP, capped at full
+- **Lock**: none — walk off it at once
+- **Spent**: the same grey circle as the others, with its rune still in it
+
+## Leech Bed
+
+![Leech Bed](../../play/assets/ui/rune_circle_solid.webp)
+
+A leech-bruise purple alchemical circle marked with **ᚷ Gebo** — the gift, the exchange — turning clockwise. Step on it and a bed of pale leeches fastens on and drinks — and what they drink is **every affliction on you**: slows, bleeds, cuts to your stats, ice, confusion. What works for you stays — a ward, a buff — and so does anything that says it cannot be cleansed. The word over you says how many they drained; on a clean body they find **nothing to drain**.
+
+- **Drains**: every status working against you, except one that cannot be cleansed
+- **Keeps**: every buff and every ward
+- **Lock**: none — walk off it at once
+- **Spent**: the same grey circle as the others, with its rune still in it
+
+## Burrowing Grub
+
+![Burrowing Grub](../../play/assets/ui/rune_circle_solid.webp)
+
+A pus-yellow alchemical circle marked with **ᛉ Algiz** — protection, the ward's own rune — turning clockwise. Step on it and a grub bores in under your skin and the flesh crusts hard round it: you are **Crusted**, and take **25% less damage from every blow for four turns** (a bleed, a trap or the ground itself still bites in full). It is on you, not on the ground, so it goes where you go and wards nothing else. Its badge sits with your other buffs above the HP bar and names the grub as where it came from.
+
+- **Crusted**: `trap_grub_pct` — 25% less damage taken, for `trap_grub_turns` — 4 turns
+- **Lock**: none — walk off it at once
+- **Spent**: the same grey circle as the others, with its rune still in it
+
+An enemy you shove onto a gift you can see gets the gift — it drinks the vein, is drained by the leeches, is crusted by the grub. The dungeon gives to whatever lies on the plate.
+
 ## Portal trap
 
 ![Portal trap](../../play/assets/ui/rune_circle_solid.webp)
@@ -195,11 +230,11 @@ Sprung, it wears the same spent grey circle as every other trap, with its rune s
 
 ## Spent circles all look the same
 
-Once an alchemical circle has been sprung — healing, meteor, slow, snare or portal, and both ends of a portal — it settles into the same grey ring with a dark middle, turning very slowly, with **its own rune still in it**. So a spent plate tells you *that* you have been here and *which* trap it was, and never pretends to still be armed. While a trap is live it keeps its own colour: green, red, amber, light blue, violet.
+Once an alchemical circle has been sprung — healing, meteor, slow, snare or portal, and both ends of a portal — it settles into the same grey ring with a dark middle, turning very slowly, with **its own rune still in it**. So a spent plate tells you *that* you have been here and *which* trap it was, and never pretends to still be armed. While a trap is live it keeps its own colour: green, red, amber, light blue, violet, and the rest.
 
 ## The runes
 
-The circle traps each carry a real Elder Futhark letter in the middle, and it never turns while the ring does: **ᛒ Berkano** (birch — renewal) on the healing circle, **ᚱ Raido** (the journey) on the portal, **ᚺ Hagalaz** (hail) on the meteor, **ᛜ Ingwaz** (gestation — the seed that waits) on the slow trap, **ᛁ Isa** (ice) on a snare, **ᛏ Tiwaz** (the spear point, the wound that runs) on the Spore Vent, **ᚲ Kenaz** (the torch, the sore) on the Gnawing Rot, **ᚨ Ansuz** (the mouth) on the Screaming Skull, **ᛈ Perthro** (the dice cup) on the Bottomless Gullet, **ᛖ Ehwaz** (the horse) on the Lashing Tongue. Once a portal is open it has no rune — its middle is the well. The glyphs that abilities and the two Glyph items lay on the floor carry runes of the same family in the middle of their soft patch: **ᚾ Naudiz** (Enfeeblement), **ᛉ Algiz** (Warding), **ᚲ Kenaz** (a burning glyph), **ᛜ Ingwaz** (a slowing one), **ᚦ Thurisaz** (one that strips Defence) — see [Items](Items).
+The circle traps each carry a real Elder Futhark letter in the middle, and it never turns while the ring does: **ᛒ Berkano** (birch — renewal) on the healing circle, **ᚱ Raido** (the journey) on the portal, **ᚺ Hagalaz** (hail) on the meteor, **ᛜ Ingwaz** (gestation — the seed that waits) on the slow trap, **ᛁ Isa** (ice) on a snare, **ᛏ Tiwaz** (the spear point, the wound that runs) on the Spore Vent, **ᚲ Kenaz** (the torch, the sore) on the Gnawing Rot, **ᚨ Ansuz** (the mouth) on the Screaming Skull, **ᛈ Perthro** (the dice cup) on the Bottomless Gullet, **ᛖ Ehwaz** (the horse) on the Lashing Tongue, **ᛚ Laguz** (the water, the flow) on the Opened Vein, **ᚷ Gebo** (the gift, the exchange) on the Leech Bed, **ᛉ Algiz** (protection) on the Burrowing Grub. Once a portal is open it has no rune — its middle is the well. The glyphs that abilities and the two Glyph items lay on the floor carry runes of the same family in the middle of their soft patch: **ᚾ Naudiz** (Enfeeblement), **ᛉ Algiz** (Warding), **ᚲ Kenaz** (a burning glyph), **ᛜ Ingwaz** (a slowing one), **ᚦ Thurisaz** (one that strips Defence) — see [Items](Items).
 
 ## Where traps cannot be
 
