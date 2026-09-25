@@ -34,7 +34,15 @@ Source of the public wiki page https://github.com/eccestanczyk/dfmc/wiki/Items. 
 - **Changeling Cowl** — a cowl with nothing inside it. Aim a body within four and the two of you have exchanged places. Not a boss, and not anything too big to fit where you stood.
 - **Tusked Skull** — a beast's skull, tusks first. Aim along a straight line, up to five cells: you charge down it and stop before the first thing in your way. If that thing is a body, it is gored; a wall just stops you.
 - **What a body lands on counts.** A snare you laid, or any trap that has already shown itself, springs under an enemy that is shoved, pulled or swapped onto it. A hidden dungeon trap never fires under an enemy — only under you.
-- **Aim at nothing and you keep the item.** The Dart, the Sleep Spore, the Rune of Pull, the Knuckles and the Cowl want a body on the cell; the Wisp wants an empty one. The game says so, no turn passes, and the item stays in your bag.
+- **Aim at nothing and you keep the item.** The Dart, the Sleep Spore, the Rune of Pull, the Knuckles and the Cowl want a body on the cell; the Wisp wants an empty one; the Carrion Heart wants an enemy in its ring. The game says so, no turn passes, and the item stays in your bag.
+
+## Shapes you throw
+Four items hit a whole shape of cells at once. The aim draws the shape before you commit, walls are never part of it, and none of them ever touches you.
+- **Carrion Heart** — a heart still warm, bound in wire. Cast at your feet: every enemy standing exactly **two cells** from you — the ring just past arm's reach — lunges one cell toward you, all at once. Two bound for the same cell collide and both are hurt. No enemy in the ring, and you keep it.
+- **Widow's Star** — a fist of blackened iron spines. Lob it two to four cells, over whatever stands between: it bursts in **eight rays**, two cells along every axis and every diagonal, and everything in them is hit.
+- **Cairnstone** — a stone pried from a barrow-cairn. Hurled up to three cells, it splits a **3x3 block**; everything in it is hit and cracked open, taking more damage for three turns (-20% Defense).
+- **Bile Fang** — a wyrm's fang with the bile-sac still full. Bite it open facing a cell beside you and the bile fans out in a **cone**: that cell, three past it, five past those.
+- **Monsters have these shapes too.** Some of their moves now ring you, burst in a star, drop a block from above or breathe a cone — and a few lay the same ground as the zone items: bleeding glass, holding slime, a black mark that makes you take more, spikes that tear whoever swings inside them.
 
 ## The two Effigies — a forge and a shop, on the floor you are standing on
 Both are thrown at a cell within three, like the totem, and both stand there **for the rest of that floor**. Walk up to one and press the interact button.
