@@ -109,6 +109,8 @@ Whatever walks onto one is **frozen in place**. Icicles burst up round its feet 
 
 Once sprung, a snare stays on the floor as a spent grey circle with its ᛁ still in it, like every other alchemical circle.
 
+An enemy shoved, pulled or swapped onto your snare is caught the same way: it stands where it is and struggles for three tries instead of walking on — it can still swing at you from there. The same hold is what Grave Pitch pours on the ground (see Items).
+
 Only walking breaks it. **Attacking, waiting or using an item costs you nothing and gets you nowhere** — and you cannot hold the key down to spend the three tries at once; each one is its own press, tap or drag.
 
 That includes you. Your own snares are visible to you and read **Snare** on the tile — and standing in one is exactly as cold as standing in anybody else's.
