@@ -55,6 +55,12 @@ A mine is a trap you bury yourself. Aim it at a cell you can see, one or two awa
 - **Bone Whistle** — a hollow length of vertebra whittled to a mouthpiece. Blow it and **every mine you have buried that has not gone off bursts at once**, wherever it lies on the floor — each exactly as if something had stepped on it. With no mine armed the whistle is refused and stays in your bag; it is spent when it sounds.
 - **A blast does not know whose it is.** Your own ground — the spikes, the hex, the pitch, the Puffball's cloud — never bites you; a mine does. Bury it ahead of you, not under your feet, and stand back before you blow the whistle.
 
+## Confusion — when the choosing is taken from you
+A confused creature does not choose. Whatever it tries, each of its actions is replaced by a **stumble**: a step to any cell it can walk to, or a **blind cast** of any move it has ready, aimed any which way — which may still land on whoever stands that way. Walled in with nothing ready, it stands and reels. The only action that goes where it is aimed is a **cure**. It wears off on its own, counted in the creature's own actions; your chip beside the health bar counts them.
+- **Moonstruck Eye** — an eye cut from a moon-mad hermit, swollen and grey, kept wet in a fold of its own lid. Hurl it at one enemy you can see, up to three cells off; it bursts, and whatever it splashes sees what he saw — **confused for two turns**. Aimed at bare ground it is refused and kept.
+- **Bile Salts** — salts boiled down from a hag's bile, knotted into a twist of gut-skin. One sharp breath **clears your head** and nothing else — and using them while confused is the one action that is never scrambled. With a clear head they are refused and kept. A Panacea clears confusion too, at Panacea prices; a Potion does not, and drinking one while confused is a stumble.
+- **Who confuses you.** The Mirenewt's coat: *Delirium Coat* muddles you for a turn, *Waking Nightmare* for two. Enemies reel the same way you do — an Eye thrown well takes a creature's next eight actions away from it.
+
 ## The two Effigies — a forge and a shop, on the floor you are standing on
 Both are thrown at a cell within three, like the totem, and both stand there **for the rest of that floor**. Walk up to one and press the interact button.
 
