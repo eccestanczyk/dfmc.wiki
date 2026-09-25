@@ -1,6 +1,8 @@
 # Traps
 
-Traps lie hidden until something reveals them: a Magan Trap, a Revealing Beacon, or stepping on one. **Only you spring them — enemies never do.** A sprung trap stays on the floor for the rest of the run in its spent form, so you can see where you have already been caught.
+Traps the dungeon lays are **always hidden** until something reveals them: a Magan Trap, a revealing item, your gear's Trap Avoidance, or stepping on one — never visible from the start, never a mix. **Only you spring them, by walking — an enemy never walks into one, and a hidden trap never goes off under an enemy.** The one exception: an enemy you shove, pull or swap onto one of your own snares, or onto a trap you can already see, springs it — that is what snares and shoves are for. A sprung trap stays on the floor for the rest of the run in its spent form, so you can see where you have already been caught.
+
+Every trap in the game is one row of one table — its name, how often it rolls, what it does, how it looks and sounds, and its place on the test bench — so a new trap arrives whole, and the bench always shows all of them.
 
 Every floor rolls **1–4 traps**. Floors **B1 to B9 also carry 3 guaranteed Healing traps and 2 guaranteed Revealing traps on top of that roll** — the early floors were too hard, and this is the valve. Healing traps still roll normally at every depth below B9.
 
@@ -67,6 +69,8 @@ A violet alchemical circle marked with **ᚱ Raido**, the journey rune — ridin
 
 Your mon spins as it is pulled down, and it spins **inside the circle** — the turn is anchored on the middle of the trap, not on its feet.
 
+You watch the whole thing from the plate: the camera stays on the circle your mon fell into, the room you were standing in stays lit, and neither moves until your mon comes out the far side — then it cuts straight there. Nothing slides across the map on the way.
+
 **The landing cell keeps a dead exit portal for the rest of the floor**, so you can always see where a portal put you. The source plate keeps the same spent grey circle.
 
 - **Dormant**: violet, a slow turn
@@ -101,7 +105,7 @@ Spent, the eye closes.
 
 Snares are yours, not the dungeon's — laid by your own abilities. A light blue alchemical circle marked with **ᛁ Isa** — ice, and standstill — turning slowly.
 
-Whatever walks onto one is **frozen in place**. Ice crystals close round its feet, and for **three tries** trying to walk only shakes it in place while shards crackle off the trap. The third try breaks the ice in a pale blue dust, and it walks on the fourth. Each failed try cracks; the one that frees you shatters — and a try that gets you nowhere makes no footstep, because you did not take one.
+Whatever walks onto one is **frozen in place**. Icicles burst up round its feet — four in front of it and four behind, so it stands caught in the middle of them — and for **three tries** trying to walk only shakes it in place while shards crackle off the trap. The third try breaks the ice in a pale blue dust, and it walks on the fourth. Each failed try cracks; the one that frees you shatters — and a try that gets you nowhere makes no footstep, because you did not take one.
 
 Once sprung, a snare stays on the floor as a spent grey circle with its ᛁ still in it, like every other alchemical circle.
 
