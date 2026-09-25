@@ -6,6 +6,8 @@ Walk onto an item to take it; the message names it — "Potion acquired", "Worn 
 
 **A Potion at full health and an Ether at full ether will not be drunk.** The game says which one is already full and refuses; the vial stays in your bag and the turn is not spent. Nothing else is blocked this way — every other item is yours to waste as you like.
 
+**Every bottle bubbles.** The Potion, the Panacea, the Ether, the Ember Vial and the Frost Vial show bubbles rising in their liquid wherever the icon is — the bag, the quickslots, the floor, the bank — and the bubbles are the colour of what the bottle does: blood red for the Potion, ember orange, ether blue, ice, and violet for the Panacea, which now wears a plain purple vial instead of a bare gem.
+
 Source of the public wiki page https://github.com/eccestanczyk/dfmc/wiki/Items. Binding rules live in `docs/spec-consumables.md` and `docs/spec-run.md`.
 
 ## Getting out alive
@@ -62,19 +64,21 @@ A confused creature does not choose. Whatever it tries, each of its actions is r
 - **Who confuses you.** The Mirenewt's coat: *Delirium Coat* muddles you for a turn, *Waking Nightmare* for two. Enemies reel the same way you do — an Eye thrown well takes a creature's next eight actions away from it.
 
 ## The two Effigies — a forge and a shop, on the floor you are standing on
-Both are thrown at a cell within three, like the totem, and both stand there **for the rest of that floor**. Walk up to one and press the interact button.
+Both are thrown at a cell within three, like the totem, and both stand there **for the rest of that floor** — on a block of two cells by two. Walk up to one and press the interact button.
 
 - **Slagwright Effigy** — a squat demon smith of iron and slag. He opens the **forge**: the same grade-up ladder and the same reroll the Blacksmith runs in town, at the same prices.
 - **Chandler Effigy** — a tall demon shopkeep of candles, wax and gold. He opens the **shop**, and sells you back whatever your pack is short of, at the usual price. What you buy goes straight into your bag, not into your town store. He counts what you are actually carrying, so he fills your pack back up to what you packed and not one past it — a second Chandler two floors down sells you nothing you are already full of. (If you set no pack before you came down, he has nothing to offer you — that is worth knowing before you spend one.)
 
 What is true of both:
+- **They need room.** Two cells by two of clear floor, with the cell you aimed at somewhere inside it — aim into a corner and the demon fills the corner. No room for him, and you keep the effigy.
+- **Not in a room with an enemy in it**, asleep or awake. The smoke will not rise there, and you keep the effigy. A corridor is not a room.
 - **They spend your bank, never the Scrap you are carrying.** What is on your body can still be lost on your body; a permanent upgrade is never bought with it.
 - **Opening one costs you nothing.** It is not a turn — nothing on the floor gets a free move while you shop.
-- **Nothing can attack them, and nothing walks through them.** They hold their cell against a shove, an ambush and a warp alike.
+- **Nothing walks through them.** They hold all four cells against a shove, an ambush and a warp alike.
+- **One enemy blow sends them off in a puff of smoke.** Any blow that lands on any of their four cells — and an enemy whose way they bar will strike them down rather than wait behind them. Your own blows pass through them. So clear the room first, and keep it clear.
+- **Dismiss.** Their panel has a Dismiss button beside Close: the demon goes in the same smoke. It takes a turn.
 - **One of each per floor.** Throw a second of the same kind and the smoke has already taken — you keep the item.
 - **They are gone when you take the stairs.** Where and when you spend one is the whole of the decision.
-
-They are drawn as placeholders for now; their real art is still to come.
 
 ## Where drops land
 Drops never pile up on one tile. If a kill pays more than one item, the extras land on the nearest free floor tiles around the body, so each is one step to pick up.
