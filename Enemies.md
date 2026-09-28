@@ -13,7 +13,7 @@ Source of the public wiki page https://github.com/eccestanczyk/dfmc/wiki/Enemies
 - It walks like the block it is: a gap one cell wide is not a gap to it, so it comes round the corner rather than squeezing through.
 - **A lord is drawn as itself** — its own portrait from the codex, not a stand-in.
 - **Its den is an arena**: one walled room, no corridors and no side rooms, nothing on the floor but the lord and its two escorts. You come in at the south wall, it holds the middle, and the stairs are behind it — they do not open until it falls.
-- When a lord falls, **its hoard drops on the floor where it died** — there is no reward screen, and nothing is safe until you carry it out. The egg a LORD leaves is still the exception: it is handed to you on the conclusion screen and goes straight to the hatchery. (An egg off an ordinary kill lies on the floor like the rest of the hoard — see Eggs off kills.)
+- When a lord falls, **its hoard drops on the floor where it died** — its gear **and its egg** — there is no reward screen, and nothing is safe until you carry it out. The egg reaches your stores only if you walk out with it; die on the way up and it is in your satchel with the rest. (What each kind of kill pays: Items § What a kill drops.)
 
 ## Vargr, the Alpha — B10, The Alpha's Den
 - **He comes alone and calls his pack.** No escorts stand in the den: while fewer than two of his wolves are standing and a cell beside him is free, he spends his turn calling one — a **Gaunt Wolf**, a lean prairie canine at the floor's level — onto the free cell nearest you. Two is the cap; when one falls he calls another. With no free cell around him the call is skipped and he does something else.
@@ -57,7 +57,7 @@ Source of the public wiki page https://github.com/eccestanczyk/dfmc/wiki/Enemies
 - Your action resolves first. Then the enemies act, **one at a time, nearest to you first** — and that is how it is shown: one actor's numbers land, then the next.
 
 ## Eggs off kills
-- Any kill can drop an **egg**, about one in eight, rolled separately from the gear drop — so a kill can pay both, one, or neither.
+- Any kill can drop an **egg**, about one in eight, rolled separately from the gear drop — so a kill can pay both, one, or neither. A lord always drops one: an egg of a line from its zone, lying in its den with the rest of its hoard.
 - The egg is always the **Stage 1** of the line you killed. Kill a Thornhide and you get a Bristle egg.
 - Its grade is rolled on the floor you are on and never passes **Legendary** — breeding is the only way to anything above that.
 - **The egg lies on the floor where the thing died.** Walk over it to pick it up — it wears its own shell, coloured by its grade, and the bag names it ("Worn Bristle Egg") rather than calling it an egg.

@@ -90,6 +90,21 @@ What is true of all three:
 - **One of each per floor.** Throw a second of the same kind and the smoke has already taken — you keep the item.
 - **They are gone when you take the stairs.** Where and when you spend one is the whole of the decision.
 
+## What a kill drops
+Every kill rolls three separate chances — **gear**, a **consumable** and the killed line's **egg** — and what it pays depends on what you killed:
+
+| You killed | Gear | Consumable | Egg |
+|---|---|---|---|
+| an ordinary enemy | about 1 in 8 | about 2 in 5 | about 1 in 8 |
+| a lord's two companions | about 1 in 4 | about 3 in 5 | about 1 in 8 |
+| a mutant | always, one grade band better | about 2 in 5 | about 1 in 8 |
+| a lord | always, one grade band better | about 2 in 5 | always — an egg of a line from its zone |
+
+- **Sometimes more than one.** When a kill pays gear or a consumable, there is a one-in-five chance it pays another, and another after that — up to three of each.
+- **What a kill dropped is settled the moment it dies.** The drop is part of your save: quit and come back and it is still lying there, and loading the same moment again drops the same thing. There is nothing to gain by reloading.
+- **Every enemy that dies pays**, whatever killed it — your blow, a bleed you laid, a trap, the lava.
+- One line names the whole drop: *"Potion, Worn Weapon ×2 and Worn Lamia Egg drop"*.
+
 ## Where drops land
 Drops never pile up on one tile. If a kill pays more than one item, the extras land on the nearest free floor tiles around the body, so each is one step to pick up.
 
