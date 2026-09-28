@@ -5,7 +5,7 @@ Source of the public wiki page https://github.com/eccestanczyk/dfmc/wiki/Enemies
 ## Roster
 - Every floor spawns 3–8 creatures drawn from that floor's table; some start asleep and wake when you step next to them or strike them.
 - From B20, one floor in about seven hides a **monster house**: a room full of bait items where a second roster wakes the moment you step in.
-- Boss floors (every 10) hold the zone's lord and its two escorts instead of a roster.
+- Boss floors (every 10) hold the zone's lord and its two escorts instead of a roster — except B10, where the Alpha comes alone and calls his pack (see below).
 
 ## Lords are big
 - A lord stands on a **2x2 block of 4 cells**, not on one. All four are solid: you cannot walk through any of them, and you cannot see past them.
@@ -14,6 +14,12 @@ Source of the public wiki page https://github.com/eccestanczyk/dfmc/wiki/Enemies
 - **A lord is drawn as itself** — its own portrait from the codex, not a stand-in.
 - **Its den is an arena**: one walled room, no corridors and no side rooms, nothing on the floor but the lord and its two escorts. You come in at the south wall, it holds the middle, and the stairs are behind it — they do not open until it falls.
 - When a lord falls, **its hoard drops on the floor where it died** — there is no reward screen, and nothing is safe until you carry it out. The egg a LORD leaves is still the exception: it is handed to you on the conclusion screen and goes straight to the hatchery. (An egg off an ordinary kill lies on the floor like the rest of the hoard — see Eggs off kills.)
+
+## Vargr, the Alpha — B10, The Alpha's Den
+- **He comes alone and calls his pack.** No escorts stand in the den: while fewer than two of his wolves are standing and a cell beside him is free, he spends his turn calling one — a **Gaunt Wolf**, a lean prairie canine at the floor's level — onto the free cell nearest you. Two is the cap; when one falls he calls another. With no free cell around him the call is skipped and he does something else.
+- **Packleader's Aggression** and **Packleader's Resolve**: two howls that reach every wolf of his on the floor — +30% to the damage they deal, −30% to the damage they take, each for three turns and cast again once it has run out. He raises them as soon as a wolf stands without them.
+- **Savage Swipe**, his own bite: a low-damage hit at reach 1 that leaves you **Hamstrung** for three turns — every tile you move, walked or shoved, costs you 10% of your max HP on landing (a blink of three costs three shares). Standing still costs nothing. He does not Swipe again until it has worn off. A Panacea takes it off.
+- A wolf is an enemy like any other: it counts for the gate, it can be slept, snared and bleached, and killing it pays like a kill.
 
 ## Mutants
 - About one spawn in forty is a **mutant** — the line's off-colour form. It is named "Mutant …" and drawn in its mutant colours.
