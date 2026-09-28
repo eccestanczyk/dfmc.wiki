@@ -84,13 +84,26 @@ When a scene plays, the rest of the interface hides and a dialogue box sits at t
 
 - **Pressing a slot again fires it.** That is true of an item on a quickslot exactly as it is of an ability: the first press opens the aim, the second commits it on whatever you are pointing at. With no mouse — keyboard, pad or a phone — it fires on the cursor cell, the one drawn highlighted.
 
+## Settings
+- **Settings is a set of tabs**: Audio, Language, Display, Controls and System. Every setting has one line under it saying what it does, and every tab has a **Defaults** button that puts only that tab back. **System → Reset all settings** puts every tab back without touching your run, your hub or your keys. Everything is remembered between runs, even through a death.
+- More tabs (gameplay pace, combat readouts, accessibility, assists, the HUD) are on the way, one at a time.
+
 ## Sound
-- **Settings → three sliders**: master, music and effects. They are live — drag one and you hear the change straight away — and they are remembered between runs.
+- **Settings → Audio** has a slider for each layer of sound: **Master**, **Music**, **Voices** (the spoken lines of the cutscenes), and **Sound effects**, with four under it — **Attacks** (blows, casts, hits, deaths), **Effects** (steps, pickups, traps, plates, the town), **Interface** (clicks, panels, toasts) and **Alerts** (an ambush, a monster house, an alarm, a lord arriving). They are live — drag one and you hear a sound from that layer straight away.
+- **Mute when the game is hidden** (on by default) silences everything while you are in another tab or app. **Mono** plays the same mix from both speakers.
+- **Low-HP heartbeat**: after each of your actions that leaves you at or under the threshold (25 % of your max HP unless you move it), you hear a heartbeat. It is on the Alerts layer, so you can keep it loud with the music off.
+- **Sound glossary**: a list of every sound in the game by layer, with what it means and a ▶ to hear it.
 - **Every piece of music plays at the same level.** The bed under a floor, the town, the title screen and a boss room are all matched, so walking into a boss fight no longer jumps in volume and you never have to ride the slider. If you want the music louder or quieter, that is what the music slider is for, and it will hold everywhere.
 - **The floor beds are the good copies.** Each of the ten zones has its own piece of music rather than one tune played everywhere, and they loop without a click or a gap.
 
+## Language and the dialogue box
+- **Settings → Language**: **Text language** and **Voice language** are chosen separately. English is the only language so far; a line not recorded in the voice language you pick is shown instead of spoken.
+- **Subtitles** off hides the words of a line that is being spoken (a line nobody speaks always shows). **Speaker names** off hides who is talking.
+- **Subtitle size** makes the words bigger or smaller; the box keeps its size and turns the page sooner. **Subtitle background** makes the parchment behind the words more or less solid.
+- **Text speed** (Slow, Normal, Fast, Instant) is how fast a line writes itself out. **Dialogue advance** on **Manual** waits for your press after every line; on **Auto**, the **Auto-advance delay** is how long a finished line stays.
+
 ## Remapping the keys
-- **Settings → Controls · remap.** Click the key beside an action, press the new one. Esc keeps the old key, and **Defaults** puts the whole lot back.
+- **Settings → Controls.** Click the key beside an action, press the new one. Esc keeps the old key, and **Defaults** puts the whole lot back.
 - A key can only do one thing: try to take one that is already in use and it tells you what owns it, and nothing changes.
 - Three things stay put on purpose — the arrows always move, Enter always confirms, Esc always backs out — and the number row belongs to your slots.
 
