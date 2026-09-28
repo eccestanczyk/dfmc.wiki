@@ -63,6 +63,14 @@ A confused creature does not choose. Whatever it tries, each of its actions is r
 - **Bile Salts** — salts boiled down from a hag's bile, knotted into a twist of gut-skin. One sharp breath **clears your head** and nothing else — and using them while confused is the one action that is never scrambled. With a clear head they are refused and kept. A Panacea clears confusion too, at Panacea prices; a Potion does not, and drinking one while confused is a stumble.
 - **Who confuses you.** The Mirenewt's coat: *Delirium Coat* muddles you for a turn, *Waking Nightmare* for two. Enemies reel the same way you do — an Eye thrown well takes a creature's next eight actions away from it.
 
+## Bleaching Dust — the colour taken out
+Quicklime slaked in a charnel pit and ground fine with the bone it ate, kept dry in a knot of shroud-cloth. Cast it down at your feet and it settles on everything within two cells of you, you included.
+- **Every enemy in the circle loses every buff** it was carrying — a war-cry, a hardening, a quickening, whatever it had raised on itself, even the kind nothing else can strip.
+- **You lose every debuff** — the bleeds, the slows, the curses — save the rare kind marked as unshakeable. A totem of yours standing in the circle is cleaned the same way. Your own buffs stay.
+- The word **bleached** rises over every body it touched, so you see at once how much of the circle it reached.
+- With nothing to bleach in the whole circle it is refused and kept. One thing to bleach spends it.
+- Rare and deep: it turns up from B20 down, and the shop asks 40 Scrap for it.
+
 ## The three Effigies — a forge, a shop and a cart, on the floor you are standing on
 All three are thrown at a cell within three, like the totem, and stand there **for the rest of that floor** — on a block of two cells by two. Walk up to one and press the interact button.
 
