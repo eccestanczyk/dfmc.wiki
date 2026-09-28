@@ -38,7 +38,7 @@ Source of the public wiki page https://github.com/eccestanczyk/dfmc/wiki/Items. 
 - **Shackled Wisp** — a wraith's breath strapped into a ring of grave-stone. Aim any empty cell within three and you are standing on it. You land as if you had walked there, so whatever lies under that cell is yours: a hidden trap, an item.
 - **Changeling Cowl** — a cowl with nothing inside it. Aim a body within four and the two of you have exchanged places. Not a boss, and not anything too big to fit where you stood.
 - **Tusked Skull** — a beast's skull, tusks first. Aim along a straight line, up to five cells: you charge down it and stop before the first thing in your way. If that thing is a body, it is gored; a wall just stops you.
-- **What a body lands on counts.** A snare you laid, or any trap that has already shown itself, springs under an enemy that is shoved, pulled or swapped onto it. A hidden dungeon trap never fires under an enemy — only under you.
+- **What a body lands on counts.** A snare you laid, or any trap that has already shown itself, springs under an enemy that is shoved, pulled or swapped onto it — and the enemy gets all of it: the maw bites it, the Healing circle heals it, a portal throws it across the floor. An enemy that walks onto one of them on its own leaves it set. A hidden dungeon trap never fires under an enemy — only under you. Only a boss cannot be moved at all.
 - **Aim at nothing and you keep the item.** The Dart, the Sleep Spore, the Rune of Pull, the Knuckles and the Cowl want a body on the cell; the Wisp wants an empty one; the Carrion Heart wants an enemy in its ring. The game says so, no turn passes, and the item stays in your bag.
 
 ## Shapes you throw
