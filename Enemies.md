@@ -50,6 +50,7 @@ Source of the public wiki page https://github.com/eccestanczyk/dfmc/wiki/Enemies
 ## Sleeping enemies
 - Many enemies are asleep when you find them. Walking next to one is a **chance** it wakes — about one action in three — not a certainty, so creeping past is a real option and standing beside one is a real risk.
 - **Hitting a sleeper always wakes it**, and the blow does **20% more damage** for catching it asleep.
+- **One you put to sleep** (a Sleep Spore, an Orb of Stillness) carries a *Sleep* effect with a count of its own actions: walking beside it never wakes it while the count lasts, a hit still does, and when the count runs out it wakes by itself.
 - **Waking costs it its turn.** Something you woke with a hit spends its next action coming to, so you get the first move — it cannot wake and swing back in the same breath.
 
 ## The order of a turn
