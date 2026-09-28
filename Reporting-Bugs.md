@@ -27,6 +27,8 @@ Ticking it asks the browser to share this tab. That prompt is the point: the cap
 
 **It is never in the way.** If the browser cannot share a tab — most phones, for instance — the box is greyed out and says so. If you dismiss the prompt or change your mind, the label says *Screenshot not captured — sending without*, and Send still works.
 
+**Typing on a phone does not move the game.** While you type in the form, the on-screen keyboard does not resize the dungeon: the floor keeps its size behind the form, the form moves into the space above the keyboard, and nothing is redrawn when the keyboard opens or closes. (It used to redraw the whole floor at a smaller size each time, which was the black flash some phones showed.)
+
 ## Why it is not automatic any more
 
 It used to take the screenshot by itself, by redrawing the page into an image. That redraw could not handle how this game is put together: trap circles came out as flat coloured squares, the floor came out as a plain stone tile sheet instead of the zone you were standing in, and the minimap came out as a grey block.
