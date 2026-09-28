@@ -67,7 +67,7 @@ A snare says *you are stuck here*. This one says *you are late*.
 
 ![Spore Vent](../../play/assets/ui/rune_circle_solid.webp)
 
-A fleshy pink alchemical circle marked with **ᛏ Tiwaz** — the spear point, the wound that runs — turning clockwise. Step on it and nothing happens where you stand: the bulb under the plate lets go with a wet exhale, and over the next presses **three vents open elsewhere in the room**, one every other press, each coughing a cloud of black spore two cells across. Whatever breathes it — you or the things hunting you — coughs blood: **8 % of its max HP a turn** at first, thinner as the cloud thins, gone after four turns.
+A fleshy pink alchemical circle marked with **ᛏ Tiwaz** — the spear point, the wound that runs — turning clockwise. Step on it and nothing happens where you stand: the bulb under the plate lets go with a wet exhale, and over the next presses **three vents open elsewhere in the room** — the three cells glow a soft spore pink for a moment the instant the plate springs, so you see where they will come up — one every other press, each coughing a cloud of black spore two cells across. Whatever breathes it — you or the things hunting you — coughs blood: **8 % of its max HP a turn** at first, thinner as the cloud thins, gone after four turns.
 
 The danger is where you are going, not where you stepped.
 
