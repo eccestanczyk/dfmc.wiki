@@ -186,7 +186,7 @@ You watch the whole thing from the plate: the camera stays on the circle your mo
 
 A pentagram. It glows red while it is armed. Step on it and it swells, an evil laugh answers, and **two enemies materialise around you** in dark red rings — clones of something already on the floor, spawned with no energy, so you act first.
 
-They count toward a Quota gate, so an ambush lengthens the job on a floor you are clearing.
+They count toward a Quota gate — the quota is set when the floor opens, so an ambush hands you two more bodies to kill toward it.
 
 On a floor with nothing left alive there is nothing to clone: the trap still fires and is still spent, and summons nobody.
 
@@ -196,7 +196,7 @@ On a floor with nothing left alive there is nothing to clone: the trap still fir
 
 A blinking golden eye. Step on it and **every trap on the floor is revealed and armed** — including the ones you have not found. Markers only appear on cells you have actually seen, so nothing is painted into unexplored black.
 
-The eye blinks on a five-second cycle — two seconds almost shut, one second on each of the other steps.
+The eye blinks on a three-second cycle — two seconds wide open, then a third of a second each on half-shut, almost shut and half-shut again.
 
 It opens on several overlapping voices whispering something you cannot make out. That is deliberate: there are no words in it to make out.
 

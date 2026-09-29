@@ -13,7 +13,7 @@ Source of the public wiki page https://github.com/eccestanczyk/dfmc/wiki/Movemen
 ## Basics
 - Movement is 4-way (orthogonal). A diagonal neighbour is two steps away.
 - Each step is one 100-energy action; the enemy pass resolves between steps.
-- Corner rule: a route never cuts a wall corner (`spec-targeting.md § 1`).
+- No corner rule: every step is N/E/S/W, so nothing can cut a corner (`spec-targeting.md § 1`).
 - Nothing ever stands on a wall — not the player, not enemies, not displaced or summoned actors. There are no wall-walking creatures.
 
 ## Auto-walk
@@ -35,11 +35,11 @@ A pentagram burnt into the floor, glowing red. Step on it and the circle flares,
 
 The floor starts buried under drifting smoke. Walk toward a patch and it thins and pulls apart as you get close, and it never comes back — what you have opened stays open for the rest of the run, leaving a room does not re-fog it, and a save keeps it.
 3. **Floor 0 — starter chamber.** The chamber is fully lit, so every floor tile is revealed, including the stairs in the alcove. The alcove is a paint region of the chamber, not a separate room; the old same-room check that refused walking to the stairs is gone (fixed 2026-09-09).
-4. **Route.** Genuine shortest path over revealed tiles (A*, Manhattan), corner rule honoured; among equally short routes the one with the fewest changes of heading.
+4. **Route.** Genuine shortest path over revealed tiles (A*, Manhattan); among equally short routes the one with the fewest changes of heading.
 5. **Refused before it starts** when an enemy is in view ("Not while something is watching"), the target is a wall, or no revealed route exists ("No known way there").
 6. **Stops mid-walk** when the path is blocked, an enemy comes into view, you are hit, or a trap fires.
 7. **Any input ends it** — key, tap, stick, gamepad button, ability, item. That first input is spent stopping the walk and does nothing else; a stopped walk never takes another step.
-8. **Pace.** 170 ms per step in the dungeon, 150 ms in the chamber, 60 ms before the first step (`AUTOWALK_*_MS` in `play/index.html`, tunable via `hud-tuning.js`).
+8. **Pace.** 95 ms per step while 14 or more steps remain, easing to 170 ms by the last 4; 150 ms in the chamber; 60 ms before the first step (`autowalk_*` rows in `play/codex/tuning.csv`).
 
 ## Tap-to-move (one step)
 - Tapping an adjacent tile moves one step immediately, no preview.
@@ -69,7 +69,7 @@ The floor starts buried under drifting smoke. Walk toward a patch and it thins a
 - Press an ability (button, 1–4, pad face): the legal cells light up and a cursor sits on the auto-picked target.
 - **Mouse:** press the same ability again to fire on the cell under the pointer. For an area ability, the pointer anywhere inside the highlighted area counts as aiming at it — click or hotkey fires. If the pointer is on neither a legal cell nor the current area, the ability is cancelled instead. Clicking a lit cell fires; clicking anywhere else cancels. The plate under the abilities shows what the ability does while you aim.
 - **Keyboard / pad / touch:** Space, Enter, the same slot or a second tap fires **on the cell the cursor is drawn on** — what you see highlighted is what gets hit, never somewhere else; the map still refuses illegal cells.
-- **With nothing chosen, the aim opens on the nearest enemy** — on its cell when it is in range, and otherwise on the legal cell closest to it, so a second press still goes that way rather than the way you last walked.
+- **With nothing chosen, the aim opens on the nearest enemy** — on the closest cell whose area reaches it when it is in range, and otherwise on the legal cell closest to it, so a second press still goes that way rather than the way you last walked.
 - **Anything else cancels:** Esc, walking, the context action, opening an overlay. Pressing a different ability switches to it.
 
 ## Checkpoints and leaving

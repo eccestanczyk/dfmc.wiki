@@ -3,7 +3,7 @@
 Source of the public wiki page https://github.com/eccestanczyk/dfmc/wiki/Enemies. Binding rules live in `docs/spec-floors.md`.
 
 ## Roster
-- Every floor spawns 3–8 creatures drawn from that floor's table; some start asleep and wake when you step next to them or strike them.
+- Every floor spawns 4–9 creatures drawn from that floor's table; some start asleep — stepping next to one is a chance it wakes, striking it always does.
 - From B20, one floor in about seven hides a **monster house**: a room full of bait items where a second roster wakes the moment you step in.
 - Boss floors (every 10) hold the zone's lord and its two escorts instead of a roster — except B10, where the Alpha comes alone and calls his pack (see below).
 
