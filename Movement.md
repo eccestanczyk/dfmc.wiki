@@ -70,6 +70,7 @@ The floor starts buried under drifting smoke. Walk toward a patch and it thins a
 - **Mouse:** press the same ability again to fire on the cell under the pointer. For an area ability, the pointer anywhere inside the highlighted area counts as aiming at it — click or hotkey fires. If the pointer is on neither a legal cell nor the current area, the ability is cancelled instead. Clicking a lit cell fires; clicking anywhere else cancels. The plate under the abilities shows what the ability does while you aim.
 - **Keyboard / pad / touch:** Space, Enter, the same slot or a second tap fires **on the cell the cursor is drawn on** — what you see highlighted is what gets hit, never somewhere else; the map still refuses illegal cells.
 - **With nothing chosen, the aim opens on the nearest enemy** — on the closest cell whose area reaches it when it is in range, and otherwise on the legal cell closest to it, so a second press still goes that way rather than the way you last walked.
+- **An area never takes in a wall, and its blow never lands on you.** An ability that lays ground — a glyph or a cloud — is the one kind whose area keeps the tile you stand on: the ground is laid there too, whole, and it catches anything that steps in later. Your own ground never bites you; only Warding covers you as well.
 - **Anything else cancels:** Esc, walking, the context action, opening an overlay. Pressing a different ability switches to it.
 
 ## Checkpoints and leaving
@@ -114,7 +115,7 @@ The floor starts buried under drifting smoke. Walk toward a patch and it thins a
 ## Stairs
 - Stepping onto a staircase **stops you where you are** and asks what you want to do — you cannot drift off it while the prompt comes up.
 - What locks a staircase is **not shown until you stand on it**. Once you have, the condition and its progress sit in the corner, and the moment it is met the game says **Stairs unlocked.** (The All-seeing Eye can tell you without the walk.)
-- On the minimap the stairs are drawn as stairs, in gold.
+- On the minimap and the full map the stairs are drawn as stairs: red while they are sealed, green once they are open.
 
 ## Locked stairs
 - A floor key is **spent at the trapdoor**, not when you find it. Walk onto the stairs — or onto any square touching them — and the key turns, the gate opens and the key is gone.
