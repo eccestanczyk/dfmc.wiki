@@ -8,6 +8,8 @@ Press with nothing to give and it tells you what it wants, for free. Hover it to
 
 What each shrine pays is decided the moment the floor is laid, so a reload never loses it.
 
+A shrine, a stone spire or a pool of water can stand on a floor with a locked room too, but never where it would cut you off from the stairs or the room's key before you have turned it.
+
 ## The Gorged Idol
 ![shrine](../../play/assets/props/shrine.webp)
 A squat idol of stitched hide with a slack, lipless mouth. It drinks what would have saved you.

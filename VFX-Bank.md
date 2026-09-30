@@ -4,7 +4,7 @@ Every effect available to the mystery dungeon, with its number, its name and whe
 **This page is generated** by `tools/render/fx_bank.py` from `play/codex/fx_bank.csv` -- do not edit it by hand.
 
 **48 effects** - 3 wired, 45 unassigned - 2464 KB - all CC0
-(Unity Labs Paris; see `docs/assets-licences.md`).
+(Unity Labs Paris and Effekseer; see `docs/assets-licences.md`).
 
 ![VFX bank contact sheet](https://playdfmc.com/dungeon-dev/assets/fx/bank/_contact.webp)
 

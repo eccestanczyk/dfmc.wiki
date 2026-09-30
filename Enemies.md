@@ -14,6 +14,8 @@ Source of the public wiki page https://github.com/eccestanczyk/dfmc/wiki/Enemies
 - **A lord is drawn as itself** — its own portrait from the codex, not a stand-in.
 - **Its den is an arena**: one walled room, no corridors and no side rooms, nothing on the floor but the lord and its two escorts. You come in at the south wall, it holds the middle, and the stairs are behind it — they do not open until it falls.
 - When a lord falls, **its hoard drops on the floor where it died** — its gear **and its egg** — there is no reward screen, and nothing is safe until you carry it out. The egg reaches your stores only if you walk out with it; die on the way up and it is in your satchel with the rest. (What each kind of kill pays: Items § What a kill drops.)
+- **A lord's moves are the full moves** — the area, the reach and whether they need to see you all come from the move itself, exactly as when you cast that line: a Ring 2 is a Ring 2, a Star that needs no sight needs none, a Line is aimed in a line. And when a lord aims, it aims from the cell of its body nearest you and counts you as one target, not as the cells you stand on. (2026-09-30)
+- 2026-09-30 — review fix F6-10: a lord keeps all four of its moves if you reload mid-fight — closing and reopening the tab in a den used to leave it swinging nothing.
 
 ## Vargr, the Alpha — B10, The Alpha's Den
 - **He comes alone and calls his pack.** No escorts stand in the den: while fewer than two of his wolves are standing and a cell beside him is free, he spends his turn calling one — a **Gaunt Wolf**, a lean prairie canine at the floor's level — onto the free cell nearest you. Two is the cap; when one falls he calls another. With no free cell around him the call is skipped and he does something else.
@@ -26,6 +28,7 @@ Source of the public wiki page https://github.com/eccestanczyk/dfmc/wiki/Enemies
 - A mutant is one soul grade stronger than its kin: more Attack, Defense and HP, the same Speed.
 - Killing one always drops a piece of gear, rolled a grade band above the floor (the same edge boss loot gets), and pays double Ichor.
 - Bosses, boss escorts and summon-trap clones are never mutants, and none appear on B0.
+- In the Void Apex an ambush's clones are what everything else there is: level-100 mutants at the floor's soul grade, paying like one.
 
 ## Floor effects
 - A floor can carry a **floor effect**: a rule that applies to every enemy standing on it. The badges to the left of the minimap tell you which ones are in force, and hovering or tapping one names it.
@@ -54,6 +57,7 @@ Source of the public wiki page https://github.com/eccestanczyk/dfmc/wiki/Enemies
 - **Waking costs it its turn.** Something you woke with a hit spends its next action coming to, so you get the first move — it cannot wake and swing back in the same breath.
 
 ## The order of a turn
+- A creature's speed is its Speed grade read in three bands, and its codex card prints the one the game uses: **50 energy per tick** at grade 1 (acts every other turn), **100** at grades 2–8 (once per turn), **200** at grades 9–10 (twice per turn). 100 energy is one action.
 - Your action resolves first. Then the enemies act, **one at a time, nearest to you first** — and that is how it is shown: one actor's numbers land, then the next.
 
 ## Eggs off kills

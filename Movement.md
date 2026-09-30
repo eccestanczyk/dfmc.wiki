@@ -36,7 +36,7 @@ A pentagram burnt into the floor, glowing red. Step on it and the circle flares,
 The floor starts buried under drifting smoke. Walk toward a patch and it thins and pulls apart as you get close, and it never comes back — what you have opened stays open for the rest of the run, leaving a room does not re-fog it, and a save keeps it.
 3. **Floor 0 — starter chamber.** The chamber is fully lit, so every floor tile is revealed, including the stairs in the alcove. The alcove is a paint region of the chamber, not a separate room; the old same-room check that refused walking to the stairs is gone (fixed 2026-09-09).
 4. **Route.** Genuine shortest path over revealed tiles (A*, Manhattan); among equally short routes the one with the fewest changes of heading.
-5. **Refused before it starts** when an enemy is in view ("Not while something is watching"), the target is a wall, or no revealed route exists ("No known way there").
+5. **Refused before it starts** when an enemy is in view ("Not while something is watching"), the target is a wall, unexplored ("Unexplored — walk there first"), or no revealed route exists ("No known way there"). The map, the minimap and a tap on the world all refuse the same way, and say why: no route is drawn.
 6. **Stops mid-walk** when the path is blocked, an enemy comes into view, you are hit, or a trap fires.
 7. **Any input ends it** — key, tap, stick, gamepad button, ability, item. That first input is spent stopping the walk and does nothing else; a stopped walk never takes another step.
 8. **Pace.** 95 ms per step while 14 or more steps remain, easing to 170 ms by the last 4; 150 ms in the chamber; 60 ms before the first step (`autowalk_*` rows in `play/codex/tuning.csv`).
@@ -53,6 +53,7 @@ The floor starts buried under drifting smoke. Walk toward a patch and it thins a
 ## The fog and the dark
 - Smoke hides what you have never seen, and it never comes back once it lifts.
 - A room you have already walked through stays on your map but goes **dark** once you leave its light — you remember the shape, not what is in it. Step back in and it lights up again. The walls keep their own light either way.
+- Inspecting a plate or lever tells you only **live** or **not live**; long-pressing it afterwards says the same, nothing more.
 
 ## Terrain
 - **Water** — no one can stand on it; attacks and sight pass over it. Pushes stop at the edge like a wall.
@@ -102,6 +103,7 @@ The floor starts buried under drifting smoke. Walk toward a patch and it thins a
 - **Right-click a minimap square to plot a walk to it, right-click again to take it** — the same auto-walk the full map plots, without opening the map. Mouse only.
 - **Autowalk speeds up when the way is long** and slows back to its normal pace as it arrives, so the last few cells are still easy to read.
 - **Anything that hits you stops you.** Held keys, the stick and an autowalk all drop the moment you take a blow — you will not walk three more cells into it before you notice.
+- **A gamepad counts too.** Holding the stick or the d-pad through a hit stops you the same way: let go and press again to move on. A held pad steps at the same pace as a held key, waits for a turn to finish before it rounds a corner, and while ice holds your feet a held pad is worth one try — release and press again for the next.
 - **While something is in view the stick turns dark red** and its dead centre grows: a small nudge in a fight no longer becomes a step.
 
 ## The camera
@@ -114,6 +116,7 @@ The floor starts buried under drifting smoke. Walk toward a patch and it thins a
 
 ## Stairs
 - Stepping onto a staircase **stops you where you are** and asks what you want to do — you cannot drift off it while the prompt comes up.
+- **On a gamepad:** A descends, B stays, and on a checkpoint floor X walks you back to Geistburg.
 - What locks a staircase is **not shown until you stand on it**. Once you have, the condition and its progress sit in the corner, and the moment it is met the game says **Stairs unlocked.** (The All-seeing Eye can tell you without the walk.)
 - On the minimap and the full map the stairs are drawn as stairs: red while they are sealed, green once they are open.
 

@@ -112,6 +112,8 @@ A cold verdigris alchemical circle marked with **ᛈ Perthro** — the dice cup,
 
 An enemy you shove into one is simply gone — no kill, no payout, but one fewer thing standing between you and the stairs.
 
+If it was carrying a key, the key stays behind at the edge of the pit — the Gullet never swallows your way out.
+
 - **Damage**: none — you lose the floor, not blood
 - **Where**: about one floor in seventeen, and never on the floor above a boss
 - **Lock**: yes — you watch yourself go under, then the next floor comes up
@@ -188,6 +190,8 @@ A pentagram. It glows red while it is armed. Step on it and it swells, an evil l
 
 They count toward a Quota gate — the quota is set when the floor opens, so an ambush hands you two more bodies to kill toward it.
 
+On a floor that asks you to kill everything, they are part of everything: the stairs stay shut until they are dead too. A monster house works the same way.
+
 On a floor with nothing left alive there is nothing to clone: the trap still fires and is still spent, and summons nobody.
 
 ## Magan Trap
@@ -218,13 +222,21 @@ Only walking breaks it. **Attacking, waiting or using an item costs you nothing 
 
 That includes you. Your own snares are visible to you and read **Snare** on the tile — and standing in one is exactly as cold as standing in anybody else's.
 
+No creature lays one. A few of them carry a snare in their move list, and they never cast it at you — a hidden snare under your feet would be a trap the dungeon laid, and the dungeon does not lay snares. (2026-09-30)
+
 ## Mines
 
 Mines are yours too — buried by the mine items (see Items: *Mines, and the whistle that sounds them*). Each lies in plain sight as a dark sac with the rune of what it does, glowing in that effect's colour, and reads its own name on the tile: **Corpse Bloat**, **Black Cyst**, **Gall Sac**.
 
 A mine springs under whatever comes to **rest** on it — an enemy that walks onto it, one shoved, pulled or swapped onto it, or your own step — or when you blow the **Bone Whistle**, which bursts every armed mine you have buried at once. Unlike a glyph, a mine's burst catches **everything within one cell**, you included if you stand that close.
 
+A mine or a snare laid over a spent circle, or over a trap the dungeon hid there, still springs: every armed thing on a cell goes off for the body allowed to set it off. Step there yourself and all of them go; shove an enemy there and only yours does — the hidden one waits for you. (2026-09-30)
+
 Sprung, it wears the same spent grey circle as every other trap, with its rune still in it.
+
+- 2026-09-30 — review fix F6-50, R17 P4.14-03, F6-49: a damaging burst (and burning ground) wakes a sleeping enemy it hurts, as the Meteor trap always did — waking costs it its next move; a training dummy on the bench stops at 1 HP under mines and traps like under blows; and gear **Status resistance** now rolls against a mine's, a snare's, the Slow trap's and a glyph's status as well as against enemy moves.
+
+On the test bench (`/dungeon-test`) the mines lie armed on their own row, one clear cell apart and one clear line under the traps, like every other one-tile thing on the table.
 
 ---
 

@@ -9,7 +9,7 @@ Source of the public wiki page https://github.com/eccestanczyk/dfmc/wiki/Interfa
 - Your bound creature walks with you around Geistburg and the void chamber — it follows your path a step behind, taking the route you took around buildings rather than cutting corners, and turning to face the way it is going.
 - Everyone in town — you, your creature and the townsfolk — breathes gently while standing still, and passes behind a building or a prop until you are south of its base.
 - Browser zoom (Ctrl +/−) does not change the game's size; use the camera zoom instead.
-- **Bottom-right**: **Bag** (the sack) in the corner, the **Settings** wheel to its left, **Report a bug** above the Bag, and a small camera button left of the wheel that opens a zoom slider; the mouse wheel over the game zooms too, separately for the dungeon and the town, and it is remembered. Tap anywhere off the slider to put it away. In Geistburg the ground and the buildings zoom together, so pulling the camera back never leaves the town floating on the mist.
+- **Bottom-right**: **Bag** (the sack) in the corner, the **Settings** wheel to its left, **Report a bug** above the Bag, and a small camera button left of the wheel that opens a zoom slider; the mouse wheel over the game zooms too, separately for the dungeon and the town, and it is remembered. Tap anywhere off the slider to put it away; opening any panel (the bag, the map, a shop) puts it away too. In Geistburg the ground and the buildings zoom together, so pulling the camera back never leaves the town floating on the mist.
 - **Top-right**: the **minimap**, a fullscreen button under it, then the All-seeing Eye panel once an Eye has been used on the floor.
 
 ## Minimap
@@ -26,6 +26,7 @@ Source of the public wiki page https://github.com/eccestanczyk/dfmc/wiki/Interfa
 - **Hover an icon — or tap it, on a phone — for its card**: what it does, how long it has left, and **what put it there** — the move, the item, the trap or the ground it came from. The card opens to the **right** of your health and SP bars, never over them.
 - **Point at an enemy to see what is on it.** An enemy carrying a buff or a debuff — the crack your Cairnstone left, the slow of a Frost Vial, your glyph under its feet — opens a card when you hover it: its name, then one row per effect with the same icon and count as your own, what it does, how many of **its** actions it has left, and what put it there. Nothing is drawn over the enemy's own health bar; an enemy with nothing on it just shows its name.
 - **Each glyph is its own icon, titled with its own name.** Stand in a Glyph of Enfeeblement and an Exposing ground at once and you carry two icons, *Glyph of Enfeeblement* and the other by its name; the same glyph biting again only resets its count.
+- **A hold counts tries, not actions.** Frozen by a snare, a Frost Vial or pitch, the icon's number is how many **steps** it takes to break free; waiting or swinging in place does not move it.
 - **Sleep is an icon too.** Put to sleep, you carry a *Sleep* icon below the bar with how many of your actions it has left and what cast it, like any other debuff; it ends when the count runs out, when you are struck, or when a cure takes it.
 - A **Panacea** clears everything working against you and leaves what is helping. It is the rarest vial in the dungeon and never appears above the first zone's floors.
 - **Confused** hangs below the bar with the curse glyph while it lasts: each action you try becomes a stumble — a step any way, or any move you have ready fired blind — and the line says *you reel*, *you lash out blindly* or *you stagger in place*. Only a cure (Bile Salts, a Panacea, a cleansing move) goes where you aim it. See Items § Confusion.
@@ -39,7 +40,7 @@ Source of the public wiki page https://github.com/eccestanczyk/dfmc/wiki/Interfa
 
 ## Bug reports
 The bug button and its panel stay on top of every menu, card and window, and the button always works — report from wherever you are.
-- Report a bug (bottom-right, above the Bag): pick a kind, write what happened, Send. The floor, your mon and the last messages go with it automatically; a **screenshot** goes with it if you tick the box above Send. You see "Sent. Thank you." and nothing else.
+- Report a bug (bottom-right, above the Bag): pick a kind, write what happened, Send. The floor, your mon and the last messages go with it automatically; a **screenshot** goes with it if you tick the box above Send — the report panel steps out of the way for the picture, so it shows the game, not the form. You see "Sent. Thank you." and nothing else.
 - Full detail, including what the screenshot does and why it is a tick-box: **[[Reporting-Bugs]]**.
 
 ## Bag and items
@@ -68,7 +69,7 @@ In the bag every item row has a square Slot button: press it to put the item on 
 The game opens on a loading screen and shows one on every floor arrival — the gold alchemical circle turning over the floor's name — until everything on the other side has loaded. The circle keeps turning even while the game is at its busiest loading in, so a still ring means something is wrong rather than something is slow.
 
 ## Fog and memory
-What you see now is lit. What you have seen is drawn dimmed. What you have never seen is under the smoke (see Fog of war above).
+What you see now is lit. What you have seen is drawn dimmed. What you have never seen is under the smoke (see Fog of war above). Examine (long-press) tells you only what the map shows: under the smoke it says "unexplored", and in a dimmed room it names the ground and what you remember, never a creature you cannot see.
 
 ## Saves
 The game saves itself after every action you take and whenever you arrive on a floor — there is no save or load button. Close or reload the game mid-run and it comes back on the same floor, on the same tile, with the same enemies and items; the enemies' pending moves play out from the save first. Dying or returning to Geistburg ends the run save; the town then loads at its fixed spawn.
@@ -80,6 +81,8 @@ A loading screen shows the floor, its name, the zone and a tip while the floor i
 The first time you stand in Geistburg, Deca greets you — the arrival plays itself, once.
 
 When a scene plays, the rest of the interface hides and a dialogue box sits at the bottom of the screen with the speakers' portraits and name cards on its top edge; lines are voiced and the text appears as it is spoken. Click, tap, Enter or Space completes the line and then moves to the next; any input shows a Skip button bottom-right (Esc skips too). A skipped scene counts as seen. The box is always the same size, whatever the screen; a long speech is broken into pages, and a small arrow at its corner means there is more to read — tap to go on.
+
+On a gamepad, A advances a scene and B or Start skips it; the stick does nothing under a scene. Any button dismisses a card (the death card, the cleared card), and in the starter chamber A asks and then binds, B backs out.
 - Black miasma laps at the south, east and west edges of Geistburg — the city sits on it rather than on any ground you can reach.
 
 ## Traps and the interact button
@@ -109,6 +112,6 @@ When a scene plays, the rest of the interface hides and a dialogue box sits at t
 ## Remapping the keys
 - **Settings → Controls.** Click the key beside an action, press the new one. Esc keeps the old key, and **Defaults** puts the whole lot back.
 - A key can only do one thing: try to take one that is already in use and it tells you what owns it, and nothing changes.
-- Three things stay put on purpose — the arrows always move, Enter always confirms, Esc always backs out — and the number row belongs to your slots.
+- Three things stay put on purpose — the arrows always move, Enter always confirms, Esc always backs out, even when you move Settings to another key, and no other action can take Esc — and the number row belongs to your slots.
 
 - **Starting up.** The turning circle is on screen from the first frame now, and it stays until whatever you are returning to is ready — the town, or the floor you were standing on. Reloading mid-run no longer flashes the starter chamber on the way past.
