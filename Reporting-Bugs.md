@@ -38,3 +38,7 @@ Reports were arriving with pictures of something that was never on screen — wh
 ## Known: the screen may twitch
 
 While the browser is sharing a tab it shows a bar saying so, and that bar makes the page a little shorter. The game holds its layout still for the length of the capture so the world does not jump, and settles once afterwards. If you do see a twitch, say so in a report — with the box ticked.
+
+## Slow on your phone? Put the numbers in the picture
+
+Add `?stats=1` to the game's address (for example `https://playdfmc.com/dungeon/?stats=1`) and a small panel of numbers appears at the top left, under the floor name: how many times a second the world redraws, how long its slowest frames take, how much graphics memory it holds, how long the floor took to lay out, and your phone's screen size and iOS version. Play to the moment that feels slow, take an ordinary screenshot with the phone's own buttons, and attach it to a report. The panel is only there when the address asks for it; it changes nothing in the game.
