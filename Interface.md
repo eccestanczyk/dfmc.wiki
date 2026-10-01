@@ -83,7 +83,7 @@ The first time you stand in Geistburg, Deca greets you — the arrival plays its
 When a scene plays, the rest of the interface hides and a dialogue box sits at the bottom of the screen with the speakers' portraits and name cards on its top edge; lines are voiced and the text appears as it is spoken. Click, tap, Enter or Space completes the line and then moves to the next; any input shows a Skip button bottom-right (Esc skips too). A skipped scene counts as seen. The box is always the same size, whatever the screen; a long speech is broken into pages, and a small arrow at its corner means there is more to read — tap to go on.
 
 On a gamepad, A advances a scene and B or Start skips it; the stick does nothing under a scene. Any button dismisses a card (the death card, the cleared card), and in the starter chamber A asks and then binds, B backs out.
-- Black miasma laps at the south, east and west edges of Geistburg — the city sits on it rather than on any ground you can reach.
+- A bruise-violet miasma runs along Geistburg's castle edges — south, east and west, and around the west walkway — so the city floats on it rather than on any ground you can reach. The new renderer (`?render=pixi`) draws it; the classic one shows the castle without it.
 
 ## Traps and the interact button
 - A revealed trap tells you what it is: hover it with the mouse, or stand on it, and its name appears with **(active)** or **(inactive)** underneath — active means it can still spring, inactive means it is spent.
