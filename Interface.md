@@ -92,8 +92,8 @@ On a gamepad, A advances a scene and B or Start skips it; the stick does nothing
 - **Pressing a slot again fires it.** That is true of an item on a quickslot exactly as it is of an ability: the first press opens the aim, the second commits it on whatever you are pointing at. If the mouse is pointing somewhere the move cannot go, the second press cancels the aim instead. With no mouse — keyboard, pad or a phone — it fires on the cursor cell, the one drawn highlighted.
 
 ## Settings
-- **Settings is a set of tabs**: Audio, Language, Display, Gameplay, Controls and System. Every setting has one line under it saying what it does, and Audio, Language, Display and Gameplay each have a **Defaults** button that puts only that tab back; Controls has its own Defaults for the keys. **System → Reset all settings** puts every tab back without touching your run, your hub or your keys. Everything is remembered between runs, even through a death.
-- More tabs (combat readouts, accessibility, assists, the HUD) are on the way, one at a time.
+- **Settings is a set of tabs**: Audio, Language, Display, Gameplay, Combat, Controls and System. Every setting has one line under it saying what it does, and Audio, Language, Display, Gameplay and Combat each have a **Defaults** button that puts only that tab back; Controls has its own Defaults for the keys. **System → Reset all settings** puts every tab back without touching your run, your hub or your keys. Everything is remembered between runs, even through a death.
+- More tabs (accessibility, assists, the HUD) are on the way, one at a time.
 
 ## Gameplay
 None of these changes what happens — only how fast you see it, and what the game stops or asks before you act.
@@ -111,6 +111,16 @@ None of these changes what happens — only how fast you see it, and what the ga
 - **Confirm the last of a stack** — off unless you turn it on: asks before you use your last one of an item.
 - **Low-HP warning** — at or under this share of your HP your portrait bleeds and a walk to a tapped tile will not start.
 - **Mis-tap guard (touch)** — on a phone, a tap that would step or wait must be tapped twice, or held a moment.
+
+## Combat
+What the game already knows, shown or hidden. Nothing here changes a blow, and nothing shows what the dark hides — only you and the enemies in the light.
+- **Damage numbers** — Off, Simple or Detailed. Detailed adds **crit** and a multiplier like **×1.5**: there are no element types on a blow, so gear, statuses and the target's own defences fold into that one number — above 1 the target is weak to you, below 1 it resists. A hit on an immune target says **immune**. **Damage number size** makes them bigger or smaller.
+- **Intent preview** — what each enemy in sight will do with its next move if you wait: the cells it will strike are outlined in red, the cell it will step to in gold. Move, and it may change its mind. A sleeping, confused or stunned enemy shows nothing.
+- **Attack preview** — while you aim, each body your blow reaches shows the damage it would take (**5–6**: the low and high end of the roll), **KO** if even the low roll kills it, **→** if it gets moved, and the cell a push lands it on is outlined in ice. Blows never miss in this game — a body that cannot be hurt by it says **immune**.
+- **Turn-order bar** — under the floor plate, the next 5 (or 10) turns: you in gold, the enemies in sight in red, a sleeping one dimmed. A fast enemy can appear twice before your next turn.
+- **Enemy HP bars** — Always (the usual), only once an enemy is hurt, or only when you point at it.
+- **Status icons over units** — off unless you turn it on (an enemy's statuses are in its hover card): small icons above each body's health bar, with their own size slider.
+- **Threat range** — the cells an enemy can step into (gold) or strike (red) with its next move: the one you point at, or every enemy in sight with Always.
 
 ## Display
 - **Window mode** — Fullscreen hides the browser around the game; Windowed and Borderless leave fullscreen. Installed as an app, the game is already fullscreen.
