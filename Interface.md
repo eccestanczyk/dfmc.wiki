@@ -92,8 +92,25 @@ On a gamepad, A advances a scene and B or Start skips it; the stick does nothing
 - **Pressing a slot again fires it.** That is true of an item on a quickslot exactly as it is of an ability: the first press opens the aim, the second commits it on whatever you are pointing at. If the mouse is pointing somewhere the move cannot go, the second press cancels the aim instead. With no mouse — keyboard, pad or a phone — it fires on the cursor cell, the one drawn highlighted.
 
 ## Settings
-- **Settings is a set of tabs**: Audio, Language, Display, Controls and System. Every setting has one line under it saying what it does, and Audio, Language and Display each have a **Defaults** button that puts only that tab back; Controls has its own Defaults for the keys. **System → Reset all settings** puts every tab back without touching your run, your hub or your keys. Everything is remembered between runs, even through a death.
-- More tabs (gameplay pace, combat readouts, accessibility, assists, the HUD) are on the way, one at a time.
+- **Settings is a set of tabs**: Audio, Language, Display, Gameplay, Controls and System. Every setting has one line under it saying what it does, and Audio, Language, Display and Gameplay each have a **Defaults** button that puts only that tab back; Controls has its own Defaults for the keys. **System → Reset all settings** puts every tab back without touching your run, your hub or your keys. Everything is remembered between runs, even through a death.
+- More tabs (combat readouts, accessibility, assists, the HUD) are on the way, one at a time.
+
+## Gameplay
+None of these changes what happens — only how fast you see it, and what the game stops or asks before you act.
+- **Animation speed** — how fast your beast's steps, blows and throws play, from 0.5× to 3×. Walking keeps pace with the steps, so 2× also walks twice as fast.
+- **Enemy-pass speed** — how fast the enemies' turns play after yours. 2× is the usual pace; **Instant** puts every enemy down at once and the log sums up the damage they did you.
+- **Hold to fast-forward** — hold **Shift** (Settings → Controls can move it) and everything plays four times faster until you let go. Your quickslots still work while you hold it.
+- **Skip off-screen enemy moves** — an enemy out in the dark costs no time on screen when it acts.
+- **Movement step delay** — a pause on every tile when you hold a direction or walk to a tapped tile, if you like to watch each step.
+- **Interrupt travel** — a walk to a tapped tile will not start, and stops, while an enemy is in the light; a walk or a held direction stops when you are hurt. Either can be turned off.
+- **Click / tap-to-move pathing** — tap a far tile to see the route, tap it again to walk. The route never crosses a trap you know about. Off, a far tap takes one step toward it.
+- **Remember last target** — an ability opens aimed at the last enemy you used one on, while it lives and you can see it.
+- **Tutorial hints** — All shows a hint until you have done what it teaches; New only shows each one once; Off hides them. **Reset hints** shows them all again.
+- **Confirm a revealed trap / a harmful zone** — the game asks before you step onto a trap you know of, a glyph that would bite you, fire, a poisonous cloud or lava. Walking on inside a cloud you are already in does not ask again.
+- **Confirm leaving the floor** — the stairs ask before you go down and tell you how much loot is still lying where you have been. Off, you go straight down.
+- **Confirm the last of a stack** — off unless you turn it on: asks before you use your last one of an item.
+- **Low-HP warning** — at or under this share of your HP your portrait bleeds and a walk to a tapped tile will not start.
+- **Mis-tap guard (touch)** — on a phone, a tap that would step or wait must be tapped twice, or held a moment.
 
 ## Display
 - **Window mode** — Fullscreen hides the browser around the game; Windowed and Borderless leave fullscreen. Installed as an app, the game is already fullscreen.
