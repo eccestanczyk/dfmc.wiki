@@ -109,6 +109,7 @@ The floor starts buried under drifting smoke. Walk toward a patch and it thins a
 ## The camera
 - **Zooming, going fullscreen or resizing the window no longer drags the character across the screen.** The view is re-drawn at the new size rather than sliding to it.
 - **Zooming the browser no longer turns spent traps into white squares.** Every trap ring and rune is a plain picture now, so there is nothing for the browser to draw half-finished while it re-draws the page at the new size.
+- **Zooming the browser no longer pushes the dungeon off the screen.** Ctrl + and Ctrl − used to leave the dungeon drawn at its old size, so your character slid towards the bottom right and, past about 150 %, only the backdrop was left. The dungeon now re-sizes with the page at every step and stays centred on you, with no black or blank frame in between.
 - Rolling the wheel shows the zoom percentage for a moment and then it fades; open it from the camera button if you want it to stay.
 - **On a phone, pinch the dungeon with two fingers to zoom.** Putting the second finger down cancels the first one's tap or stick, so a pinch never takes a step, waits or opens a description.
 - **A corner is two steps, never a diagonal**, however fast you turn — with the keys, and on the stick. Swing the stick to a new direction while a step is still in flight and that turn waits for the step to land, so you round the corner instead of sliding across it.
