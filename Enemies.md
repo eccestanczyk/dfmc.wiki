@@ -32,7 +32,7 @@ Source of the public wiki page https://github.com/eccestanczyk/dfmc/wiki/Enemies
 
 ## Floor effects
 - A floor can carry a **floor effect**: a rule that applies to every enemy standing on it. The badges to the left of the minimap tell you which ones are in force, and hovering or tapping one names it.
-- **Diaphanous Miasma** hangs over **B0 to B5** — the Halls of beginning included: *Enemies have 30% less all stats.* Every enemy there is built with 70% of its hit points, attack, defence and speed. The first floors were harder than they were meant to be, and this is the thinning.
+- **Diaphanous Miasma** hangs over **B0 to B5** — the Halls of beginning included: *Enemies have 30% less all stats.* Every enemy there is built with 70% of its hit points, attack, defence and speed. The first floors were harder than they were meant to be, and this is the thinning. With the new world renderer (`?render=pixi` for now) you can see it: a thin bruise-violet haze drifting over the halls, which your light thins and which parts around your mon.
 - It reaches everything the floor spawns, monster houses and summoned clones included, and it lands after the mutant roll — a mutant on B3 is a mutant the miasma has thinned. It never touches you.
 
 ## Breeding passes moves down
