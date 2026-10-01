@@ -92,8 +92,21 @@ On a gamepad, A advances a scene and B or Start skips it; the stick does nothing
 - **Pressing a slot again fires it.** That is true of an item on a quickslot exactly as it is of an ability: the first press opens the aim, the second commits it on whatever you are pointing at. If the mouse is pointing somewhere the move cannot go, the second press cancels the aim instead. With no mouse — keyboard, pad or a phone — it fires on the cursor cell, the one drawn highlighted.
 
 ## Settings
-- **Settings is a set of tabs**: Audio, Language, Display, Controls and System. Every setting has one line under it saying what it does, and Audio and Language each have a **Defaults** button that puts only that tab back; Controls has its own Defaults for the keys. **System → Reset all settings** puts every tab back without touching your run, your hub or your keys. Everything is remembered between runs, even through a death.
+- **Settings is a set of tabs**: Audio, Language, Display, Controls and System. Every setting has one line under it saying what it does, and Audio, Language and Display each have a **Defaults** button that puts only that tab back; Controls has its own Defaults for the keys. **System → Reset all settings** puts every tab back without touching your run, your hub or your keys. Everything is remembered between runs, even through a death.
 - More tabs (gameplay pace, combat readouts, accessibility, assists, the HUD) are on the way, one at a time.
+
+## Display
+- **Window mode** — Fullscreen hides the browser around the game; Windowed and Borderless leave fullscreen. Installed as an app, the game is already fullscreen.
+- **Brightness** and **Contrast** change the world only — the floor, the creatures, the fog — never the HUD. Raise the brightness if a dark floor is hard to read on a dim phone.
+- **Pixel scaling** — Smooth (the default) blends the painted art as it is drawn smaller; Crisp draws it with hard pixel edges.
+- **Render resolution** — draws the world at 75 % or 50 % of your screen's pixels: softer, but lighter on a weak phone's battery and heat. It acts on the new renderer (the `?render=pixi` world); the classic view draws at your screen's own resolution either way.
+- **Particles** — the little bursts: ice shards, potion bubbles, healing motes, the embers when a beast changes. Reduced keeps half, Off none. The fog of war is never thinned away.
+- **Decoration** — Low stills the moving sky, the miasma and the lava's pulse; Full keeps them all; Auto picks Low on a touch screen.
+- **Default zoom** — every floor starts at this zoom; zoom in or out during a floor and it lasts until the stairs. **Zoom sensitivity** sets how far one wheel notch or one pinch goes.
+- **Camera follow** — *Dead-zone* (the default) lets you take a step or two before the view moves; *Always centre* keeps you in the middle; *Edge only* moves the view only when you near the edge. A teleport or a new floor always centres you again.
+- **Follow the acting enemy** — during the enemies' turn the view visits each one as it acts, then comes back to you. Acting again brings it straight back.
+- **Screen shake** — the board shakes when a big hit lands on you, when a lord strikes you and when a trap blasts. 0 % keeps it still. The HUD never shakes.
+- **Camera smoothing** — off, the view cuts to its new place instead of gliding.
 
 ## Sound
 - **Settings → Audio** has a slider for each layer of sound: **Master**, **Music**, **Voices** (the spoken lines of the cutscenes), and **Sound effects**, with four under it — **Attacks** (blows, casts, hits, deaths), **Effects** (steps, pickups, traps, plates, the town), **Interface** (clicks, panels, toasts) and **Alerts** (an ambush, a monster house, an alarm, a lord arriving). They are live — drag one and you hear a sound from that layer straight away.
