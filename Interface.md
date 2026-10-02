@@ -72,7 +72,7 @@ The game opens on a loading screen and shows one on every floor arrival — the 
 What you see now is lit. What you have seen is drawn dimmed. What you have never seen is under the smoke (see Fog of war above). Examine (long-press) tells you only what the map shows: under the smoke it says "unexplored", and in a dimmed room it names the ground and what you remember, never a creature you cannot see.
 
 ## Saves
-The game saves itself after every action you take and whenever you arrive on a floor — there is no save or load button. Close or reload the game mid-run and it comes back on the same floor, on the same tile, with the same enemies and items; the enemies' pending moves play out from the save first. Dying or returning to Geistburg ends the run save; the town then loads at its fixed spawn.
+The game saves itself after every action you take and whenever you arrive on a floor — there is no save slot and no load button. (Settings → System can copy the save to a file to carry it to another device; that copy can never take a run back to an earlier point, see below.) Close or reload the game mid-run and it comes back on the same floor, on the same tile, with the same enemies and items; the enemies' pending moves play out from the save first. Dying or returning to Geistburg ends the run save; the town then loads at its fixed spawn.
 
 ## Arriving on a floor
 A loading screen shows the floor, its name, the zone and a tip while the floor is laid out. Nothing moves under it; you get control back when it fades.
@@ -92,8 +92,15 @@ On a gamepad, A advances a scene and B or Start skips it; the stick does nothing
 - **Pressing a slot again fires it.** That is true of an item on a quickslot exactly as it is of an ability: the first press opens the aim, the second commits it on whatever you are pointing at. If the mouse is pointing somewhere the move cannot go, the second press cancels the aim instead. With no mouse — keyboard, pad or a phone — it fires on the cursor cell, the one drawn highlighted.
 
 ## Settings
-- **Settings is a set of tabs**: Audio, Language, Display, Gameplay, Combat, Controls, Accessibility, Assist, Interface and System. Every setting has one line under it saying what it does, and Audio, Language, Display, Gameplay, Combat, Controls, Accessibility, Assist and Interface each have a **Defaults** button that puts only that tab back; the keys have their own **Key defaults**. **System → Reset all settings** puts every tab back without touching your run, your hub or your keys. Everything is remembered between runs, even through a death.
-- More of the System tab (saves, frame rate, battery) is on the way.
+- **Settings is a set of tabs**: Audio, Language, Display, Gameplay, Combat, Controls, Accessibility, Assist, Interface and System. Every setting has one line under it saying what it does, and every tab with settings has a **Defaults** button that puts only that tab back; the keys have their own **Key defaults**. **System → Reset all settings** puts every tab back without touching your run, your hub or your keys. Everything is remembered between runs, even through a death.
+
+## System
+- **Export save** downloads one file holding your beasts, the bank, the run in progress, your settings and your keys. **Import save** loads such a file — on a new phone or computer, say. It checks the whole file before it writes anything, asks before it replaces a save you already have, and then restarts the game. It refuses a file from a run that has ended, or one older than where that run has already got on this device: the file moves a run, it never rewinds one. The full-game unlock is never in the file.
+- **Delete all data** erases the run, your beasts, the bank, every setting, your keys and the first-time hints on this device. Type **DELETE** to confirm; anything else deletes nothing. The unlock stays.
+- **Bug report includes screenshot / state** — on, a report you send from the game carries its screenshots, where you are and the last lines of the log. Off, it sends only what you write and any errors the browser caught.
+- **Frame-rate cap** — 30, 60 (the default), 120 or Uncapped: the most frames a second the world is drawn. Lower saves a phone's battery.
+- **Battery saver** — one switch for 30 frames a second, no particles, low decoration, no idle animation and a lower render resolution. Turn it off and every one of those settings is back as you left it.
+- **Pause rendering when idle** (on by default) — after 10 seconds with no key, click or touch and nothing on the board moving, the game stops redrawing it. Any input starts it again at once; a scene or a turn never pauses.
 
 ## Gameplay
 None of these changes what happens — only how fast you see it, and what the game stops or asks before you act.
