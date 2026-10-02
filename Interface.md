@@ -58,7 +58,7 @@ The bug button and its panel stay on top of every menu, card and window, and the
 - Full detail, including what the screenshot does and why it is a tick-box: **[[Reporting-Bugs]]**.
 
 ## Bag and items
-- The bag is a list: icon, name, count, and a **Use** (or **Aim**) button. Gear rows are ordered best first (grade, then tier, then refinement, then slot) and show the piece's icon in its grade colour with **Equip**; hovering a piece compares it with what you wear in that slot. Everything you find is fully read on pickup — there is no appraising. A piece shows its +N only once it has been refined; the three worn slots sit beside the list.
+- The bag is a grid of tiles, the same tile as everywhere else items are shown: the art, the name, and one badge in the corner (how many you hold, or a piece's tier). **Tap a tile, or press Enter on it, to open its window**: what it does, and its buttons: **Use** (or **Aim**, or **Hatch**), **Slot**, and for gear **Equip**, compared with what you wear in that slot. Using from the bag is two taps; the quickslots are the one-tap way. Gear tiles are ordered best first (grade, then tier, then refinement, then slot) and edged in their grade colour; hovering one compares it with what you wear. Everything you find is fully read on pickup — there is no appraising. A piece shows its +N only once it has been refined; the three worn slots sit beside the grid, and an empty one is a dark socket named by its slot.
 - Hover (or focus) any row for its details — what a consumable does, a piece's lines. **Click a row to open those details as a window** in the middle of the screen: it stays until its ✕, Esc, or a click anywhere outside it. The row's buttons still do their own job. Items on the floor use the same icons.
 
 ## Reading the screen
@@ -75,7 +75,7 @@ Bottom-left: HP, SP and an XP strip that fills toward the next level, with the m
   roughly a third of that first square, so the two surfaces run into each other instead of meeting on a line.
 
 ## Quickslots
-In the bag every item row has a square Slot button: press it to put the item on the next free quickslot; once slotted it shows the key under the word, e.g. Slot [7], and pressing it again takes the item off.
+In the bag, open an item's window and press **Slot** to put it on a quickslot; once slotted its tile shows the key in its top-left corner, and the window's button reads **Unslot [7]** to take it off.
 - Slots 5–12 on the action bar hold items. In the bag, press **Slot** on an item and a window shows all twelve slots — pick where it goes (a taken slot is swapped out). Press the key that then shows on the button to take it off. Keys 5 and 6 are the first row; 7 8 9 0 - = add a second, smaller row of six.
 - A slot keeps its item's icon greyed when you run out.
 

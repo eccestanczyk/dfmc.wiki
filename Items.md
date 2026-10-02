@@ -113,10 +113,10 @@ Drops never pile up on one tile. If a kill pays more than one item, the extras l
 ## Coming back to Geistburg
 - You keep **up to five of each item** on you. Anything over five goes into the bank on arrival, and **all** your Scrap and Ichor is banked whatever the amount.
 - What was banked floats up the screen as you arrive — one line per thing, with its icon, so you can see what went in without opening anything.
-- The bank lists its stored items beside the Scrap and Ichor. **Take** pulls a class back out, but only as far as five: it can never overfill you.
+- The bank shows its stored items as tiles under the Scrap and Ichor. **Tap a tile to take that item out**, but only as far as five: it can never overfill you. A tile you already carry five of is dimmed, and tapping it tells you so.
 
 ## Your inventory in town
-- Press **I** in Geistburg to open it. It is a grid of tiles: the art, the name, and one badge in the corner — how many you hold for an item, the tier in roman numerals for a piece of gear.
+- Press **I** in Geistburg to open it. It is a grid of tiles: the art, the name, and one badge in the corner — how many you hold for an item, the tier in roman numerals for a piece of gear. Tap an item to open its window: what it does and how many you carry. On a phone, a long press on any tile opens its window without doing anything else.
 - **Identical gear stacks.** Two pieces only stack if you could not tell them apart: same type, tier, grade, refinement and the same lines at the same values. Anything rolled differently keeps its own tile.
 - **Grade is how many lines a piece carries**, up to nine at Void, and **no piece ever rolls the same line twice**. There are nine possible lines for each of the three types, so a Void piece really can carry one of each.
   - **Weapon** — Attack, Crit chance, Damage vs a creature type, Armour pierce, Life steal, Finisher (more damage to something nearly dead), Opener (more damage to something at full health), Crit damage, Bleed on hit.
@@ -126,7 +126,8 @@ Drops never pile up on one tile. If a kill pays more than one item, the extras l
   - **Crit damage does nothing on its own.** It raises what a critical hit is worth, so without a Crit chance line somewhere on you, it never pays. That is the trade, not a bug.
   - 2026-09-30 — review fix F6-49, F6-36: **Status resistance** is a chance for any incoming affliction not to land — enemy moves, their counters, glyphs and clouds, traps and mines alike. A **healing-received** debuff (Cauterized, Ashen, Bled Dry) cuts every heal you get, the Potion, Life steal, Heal on kill, Heal on descend and the Healing circle included, and the green number shows what you actually got.
 - The **Bank** tab sits beside Carried, with your Scrap and Ichor above both. Tap a stored item to take it out — up to five, never more.
-- Clicking a piece of gear takes you to the crafting table, where it is upgraded and equipped.
+- Clicking a piece of gear takes you to the crafting table, where it is upgraded and equipped. There your gear is the same grid: tap a piece to put it on the bench. To feed one piece to another, pick the food from the small tiles under **Feed**.
+- 2026-10-02 — C81: the bag, the worn slots, the town inventory, the bank and the crafting table now share one tile and one item window.
 
 - **Fusing keeps the same rule.** When two pieces are fused and you pick which lines to keep, the table refuses a pick with two lines of the same kind — two Attack lines, or two “Damage vs …” lines whatever creatures they name.
 - **Identical means identical line by line.** A piece with Attack 3 and one with Crit chance 3, or Damage vs Beast and Damage vs Undead, or the same line at a different tier, each keep their own tile.
