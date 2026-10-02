@@ -191,7 +191,7 @@ Where the pieces of the screen sit and how much of each shows. None of it change
 - **Camera smoothing** — off, the view cuts to its new place instead of gliding.
 
 ## Sound
-- **Settings → Audio** has a slider for each layer of sound: **Master**, **Music**, **Voices** (the spoken lines of the cutscenes), and **Sound effects**, with four under it — **Attacks** (blows, casts, hits, deaths), **Effects** (steps, pickups, traps, plates, the town), **Interface** (clicks, panels, toasts) and **Alerts** (an ambush, a monster house, an alarm, a lord arriving). They are live — drag one and you hear a sound from that layer straight away.
+- **Settings → Audio** has a slider for each layer of sound: **Master**, **Music**, **Voices** (the spoken lines of the cutscenes and every creature's cry — drag it and you hear your mon's), and **Sound effects**, with four under it — **Attacks** (blows, casts, hits, deaths), **Effects** (steps, pickups, traps, plates, the town), **Interface** (clicks, panels, toasts) and **Alerts** (an ambush, a monster house, an alarm, a lord arriving). They are live — drag one and you hear a sound from that layer straight away.
 - **Mute when the game is hidden** (on by default) silences everything while you are in another tab or app. **Mono** plays the same mix from both speakers.
 - **Low-HP heartbeat**: after each of your actions that leaves you at or under the threshold (25 % of your max HP unless you move it), you hear a heartbeat. It is on the Alerts layer, so you can keep it loud with the music off.
 - **Sound glossary**: a list of every sound in the game by layer, with what it means and a ▶ to hear it.

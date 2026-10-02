@@ -25,6 +25,16 @@ layers to it. The basic attack keeps its own sound. You hear an enemy's ability 
 clip is levelled to the same loudness and never peaks loud, and the **Sound effects** slider (with its **Attacks**
 row) turns them down like any other effect.
 
+## Creature cries
+
+Every creature has a cry of its own — synthesised, not recorded, the way the old monster games did it: one base cry
+per evolution line, and each stage of the line lower, longer and rougher than the last. An enemy cries when it
+wakes, the first time on a floor it lands a blow on you, and when it dies; your mon cries as each floor's loading
+screen lifts on it, and when it dies. A death cry is the creature's own cry, a step lower and cut short. You hear a
+creature only when you can see it, and only one cry at a time — two inside 0.4 s and the second is dropped. Cries are
+on the **Voices** slider, not on Sound effects; dragging Voices plays your mon's cry. No cry has meaningful energy above
+4 kHz.
+
 ## The gate
 
 One shared check, `tools/audio/gate.mjs`, measures every sound a build tool writes — harshness, a silent gap, and
