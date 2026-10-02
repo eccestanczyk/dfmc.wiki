@@ -92,8 +92,8 @@ On a gamepad, A advances a scene and B or Start skips it; the stick does nothing
 - **Pressing a slot again fires it.** That is true of an item on a quickslot exactly as it is of an ability: the first press opens the aim, the second commits it on whatever you are pointing at. If the mouse is pointing somewhere the move cannot go, the second press cancels the aim instead. With no mouse — keyboard, pad or a phone — it fires on the cursor cell, the one drawn highlighted.
 
 ## Settings
-- **Settings is a set of tabs**: Audio, Language, Display, Gameplay, Combat, Controls, Accessibility and System. Every setting has one line under it saying what it does, and Audio, Language, Display, Gameplay, Combat, Controls and Accessibility each have a **Defaults** button that puts only that tab back; the keys have their own **Key defaults**. **System → Reset all settings** puts every tab back without touching your run, your hub or your keys. Everything is remembered between runs, even through a death.
-- More tabs (accessibility, assists, the HUD) are on the way, one at a time.
+- **Settings is a set of tabs**: Audio, Language, Display, Gameplay, Combat, Controls, Accessibility, Assist and System. Every setting has one line under it saying what it does, and Audio, Language, Display, Gameplay, Combat, Controls, Accessibility and Assist each have a **Defaults** button that puts only that tab back; the keys have their own **Key defaults**. **System → Reset all settings** puts every tab back without touching your run, your hub or your keys. Everything is remembered between runs, even through a death.
+- More tabs (the HUD) are on the way, one at a time.
 
 ## Gameplay
 None of these changes what happens — only how fast you see it, and what the game stops or asks before you act.
@@ -148,6 +148,14 @@ Four **presets** at the top — **Vision**, **Hearing**, **Motion**, **Motor** �
 - **Reduced log noise** — hides the toasts that only confirm what you just did; damage, loot and danger always show.
 - **Flash reduction** — every flash becomes a dim pulse, never more than three a second. **Reduce motion** stops the shake, the camera's glide, the idle bobbing, the backdrop's drift and the warp's spin at once; it starts on if your device asks for reduced motion.
 - Nothing in the game is timed: every turn waits for you.
+
+## Assist
+Unlike every other tab, these change what happens, so each row is marked **Run modifier · recorded**. A run is played under the assists it left town with: they are saved with it, a change here waits for your next descent from town, and the tab tells you what the run you are in began under. When a run under any assist ends in death, the death screen names them.
+- **Difficulty preset** — **Story** (you take half damage, enemies have three quarters of their health, traps do half, hidden traps shimmer), **Standard** (the game as made) or **Hard** (you take half again as much, enemies have a quarter more health, traps hit half again as hard). Move any row below and it says **Custom**.
+- **Damage taken** — every wound your beast and its totems take, 25 to 200 %, except from traps.
+- **Enemy HP** — the health every enemy, lord and spire is born with, 50 to 200 %. Your totems keep theirs.
+- **Trap damage** — what traps, snares, mines and the rot a trap lets loose do to you, 0 to 200 %.
+- **Hidden traps** — **Hidden** (the dungeon's way), **Hinted** (the ground shimmers over a hidden trap one step from your beast — it does not say which trap) or **Revealed** (every trap is drawn). This only changes what you see, never what a trap does: a trap shown this way is not one the dungeon has revealed, so shoving an enemy onto it does not spring it.
 
 ## Display
 - **Window mode** — Fullscreen hides the browser around the game; Windowed and Borderless leave fullscreen. Installed as an app, the game is already fullscreen.
