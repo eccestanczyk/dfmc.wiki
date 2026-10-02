@@ -12,6 +12,13 @@ Source of the public wiki page https://github.com/eccestanczyk/dfmc/wiki/Interfa
 - **Bottom-right**: **Bag** (the sack) in the corner, the **Settings** wheel to its left, **Report a bug** above the Bag, and a small camera button left of the wheel that opens a zoom slider; the mouse wheel over the game zooms too, and so does pinching it with two fingers on a phone, separately for the dungeon and the town, and it is remembered. Tap anywhere off the slider to put it away; opening any panel (the bag, the map, a shop) puts it away too. In Geistburg the ground and the buildings zoom together, so pulling the camera back never leaves the town floating on the mist.
 - **Top-right**: the **minimap**, a fullscreen button under it, then the All-seeing Eye panel once an Eye has been used on the floor.
 
+## The look of panels
+- Every panel — the map, the bag, the log, the mon sheet, the boss card, the town's shops, the bank, the hatchery and the settings — sits in one iron-and-bone frame whose edge smoulders faintly, over a dark veil where a slow miasma breathes.
+- One kind of button everywhere: iron for ordinary actions, blood for the one action a panel exists for, plain text for row actions. A button darkens and sinks when pressed, fades when it cannot be used, and shows a thin gold ring when the keyboard or a pad is on it.
+- Tabs are dimmed iron plates; the open one lifts and is underlined in gold. An empty place (a free slot, an empty list) is a socket carved into the panel, never a dashed box.
+- Nothing on a panel is white: bone is the brightest colour, and the item grade colours are muted — spent grey, verdigris, slate, bruise, ember, blood, bone, storm and void, in the familiar order.
+- With reduced motion on (your system's setting), the smoulder and the breath stand still.
+
 ## Minimap
 - Shows only what you have explored: every explored floor cell as a pale square, brighter where your light reaches; water (blue), lava (orange), rubble (grey).
 - **One colour code on the minimap and the full map, and red means shut, green means open.** The stairs once you have seen them (treads: red while sealed, green once open); levers are rings, red until thrown and green after; a pressure plate is a disc with a mark on it — dark red carrying a light down arrow until it is pressed, dark green carrying a light check once it is; a locked door is a red keyhole; satchels and corpses are a light-purple satchel; an effigy is a small standing figure; an offering shrine is an altar with a flame, green until you have spent it and red after; other items you have seen are green dots and keys are gold; revealed traps are red blocks and sprung ones red rings.
