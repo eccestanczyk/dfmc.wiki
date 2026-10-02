@@ -17,6 +17,14 @@ under **Settings → Audio** (see [Interface](Interface)).
   recording already contained — no click, and no stretch of silence at the loop point.
 - **One bed per zone.** Each of the eleven zones has its own ambience, from its own recording.
 
+## Ability sounds
+
+Every ability has a sound of its own, composed from one to four clips of the [AFX Bank](AFX-Bank) and timed so the
+hit you hear lands with the hit you see. It grows with the move: stage 2 and stage 3 keep the first sound and add
+layers to it. The basic attack keeps its own sound. You hear an enemy's ability only when you can see it happen. Every
+clip is levelled to the same loudness and never peaks loud, and the **Sound effects** slider (with its **Attacks**
+row) turns them down like any other effect.
+
 ## The gate
 
 One shared check, `tools/audio/gate.mjs`, measures every sound a build tool writes — harshness, a silent gap, and

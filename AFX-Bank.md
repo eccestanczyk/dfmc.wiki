@@ -6,14 +6,17 @@ whether it can ship. **This page is generated** by `tools/audio/afx_bank.py` fro
 
 ## Ability sounds and creature cries
 
-**They have arrived in the data, and you hear them in an upcoming update.** Until then every ability plays the one
-shared ability sound and creatures are silent. The rules: `docs/spec-audio.md` § Ability compositions and § Creature cries.
+**Ability sounds play now; creature cries arrive in an upcoming update.** The rules: `docs/spec-audio.md`
+§ Ability compositions and § Creature cries.
 
-- **Ability sounds.** Every ability gets a sound of its own, composed from the clips on this page: one to four of
+- **Ability sounds.** Every ability plays a sound of its own, composed from the clips on this page: one to four of
   them, each with its own loudness, pitch, delay and repeats, timed so the hit you hear lands with the hit you see.
   Like the picture ([Move VFX](Move-VFX)), a move keeps its first sound at every stage and adds to it as it grows -
-  up to 0.9 s at stage 1, 1.2 s at stage 2, 1.6 s at stage 3. Interface, coin, fanfare and door clips never go on an ability.
-- **Creature cries.** Every creature gets a cry, made by a synthesiser rather than recorded: 100 lines, three stages
+  up to 0.9 s at stage 1, 1.2 s at stage 2, 1.6 s at stage 3. Every clip is levelled to one loudness and never
+  peaks loud. The basic attack keeps its own sound, and an enemy's ability is heard only when you can see it. The
+  **Sound effects** slider (and its **Attacks** row) turns them down with every other effect. Interface, coin,
+  fanfare and door clips never go on an ability.
+- **Creature cries.** Every creature will get a cry, made by a synthesiser rather than recorded: 100 lines, three stages
   each, 300 cries. A line shares one voice - a grunt, a caw, a croak, a hiss, a moan - chosen from what the creature
   is, and each stage sounds lower, longer and rougher than the last. No screeches: nothing in a cry sits above a low
   pitch ceiling, and every cry is levelled to the same loudness.
