@@ -92,14 +92,14 @@ On a gamepad, A advances a scene and B or Start skips it; the stick does nothing
 - **Pressing a slot again fires it.** That is true of an item on a quickslot exactly as it is of an ability: the first press opens the aim, the second commits it on whatever you are pointing at. If the mouse is pointing somewhere the move cannot go, the second press cancels the aim instead. With no mouse — keyboard, pad or a phone — it fires on the cursor cell, the one drawn highlighted.
 
 ## Settings
-- **Settings is a set of tabs**: Audio, Language, Display, Gameplay, Combat, Controls and System. Every setting has one line under it saying what it does, and Audio, Language, Display, Gameplay and Combat each have a **Defaults** button that puts only that tab back; Controls has its own Defaults for the keys. **System → Reset all settings** puts every tab back without touching your run, your hub or your keys. Everything is remembered between runs, even through a death.
+- **Settings is a set of tabs**: Audio, Language, Display, Gameplay, Combat, Controls and System. Every setting has one line under it saying what it does, and Audio, Language, Display, Gameplay, Combat and Controls each have a **Defaults** button that puts only that tab back; the keys have their own **Key defaults**. **System → Reset all settings** puts every tab back without touching your run, your hub or your keys. Everything is remembered between runs, even through a death.
 - More tabs (accessibility, assists, the HUD) are on the way, one at a time.
 
 ## Gameplay
 None of these changes what happens — only how fast you see it, and what the game stops or asks before you act.
 - **Animation speed** — how fast your beast's steps, blows and throws play, from 0.5× to 3×. Walking keeps pace with the steps, so 2× also walks twice as fast.
 - **Enemy-pass speed** — how fast the enemies' turns play after yours. 2× is the usual pace; **Instant** puts every enemy down at once and the log sums up the damage they did you.
-- **Hold to fast-forward** — hold **Shift** (Settings → Controls can move it) and everything plays four times faster until you let go. Your quickslots still work while you hold it.
+- **Fast-forward** — hold **Shift** (Settings → Controls can move it) and everything plays four times faster until you let go. Your quickslots still work while you hold it. On the Controls tab you can make it a toggle instead: one press on, the next off.
 - **Skip off-screen enemy moves** — an enemy out in the dark costs no time on screen when it acts.
 - **Movement step delay** — a pause on every tile when you hold a direction or walk to a tapped tile, if you like to watch each step.
 - **Interrupt travel** — a walk to a tapped tile will not start, and stops, while an enemy is in the light; a walk or a held direction stops when you are hurt. Either can be turned off.
@@ -121,6 +121,17 @@ What the game already knows, shown or hidden. Nothing here changes a blow, and n
 - **Enemy HP bars** — Always (the usual), only once an enemy is hurt, or only when you point at it.
 - **Status icons over units** — off unless you turn it on (an enemy's statuses are in its hover card): small icons above each body's health bar, with their own size slider.
 - **Threat range** — the cells an enemy can step into (gold) or strike (red) with its next move: the one you point at, or every enemy in sight with Always.
+
+## Controls
+The keys first (see **Remapping the keys** below), then how a key, a finger and your phone reach the game. None of it changes what an action does.
+- **Key repeat delay** and **rate** — hold a direction and your beast takes one step, waits the delay (300 ms), then walks on at the rate (8 steps a second). A step is never cut short, so to walk faster than your beast's stride, raise **Animation speed** on the Gameplay tab.
+- **Input buffer** — keys you press while a trap or a summoning plays out are kept (2 of them, or 1, or all, or none with Off) and taken in order once it is over.
+- **Fast-forward key** — Hold (fast while the key is down) or Toggle (one press on, the next off).
+- **Long-press duration** — how long you hold a finger on a tile before it tells you what is there, or on an ability before its details open (400 ms).
+- **Touch target size** — makes the ability and item slots and the D-pad bigger, up to 150 %, as far as the screen has room for six slots in a row.
+- **On-screen D-pad** — four arrows in the halls, on the left (above your health) or the right (above the settings wheel). Tap for one step; hold to keep walking.
+- **Handedness** — Left mirrors the slot bar: your items come first and your abilities sit at the far end.
+- **Haptics** — your phone buzzes when your beast is hit, when a trap springs under it and when it levels up; **Haptic strength** makes the buzz shorter. iPhones' browsers cannot buzz, so the two rows are not shown there.
 
 ## Display
 - **Window mode** — Fullscreen hides the browser around the game; Windowed and Borderless leave fullscreen. Installed as an app, the game is already fullscreen.
@@ -150,7 +161,9 @@ What the game already knows, shown or hidden. Nothing here changes a blow, and n
 - **Text speed** (Slow, Normal, Fast, Instant) is how fast a line writes itself out. **Dialogue advance** on **Manual** waits for your press after every line; on **Auto**, the **Auto-advance delay** is how long a finished line stays.
 
 ## Remapping the keys
-- **Settings → Controls.** Click the key beside an action, press the new one. Esc keeps the old key, and **Defaults** puts the whole lot back.
+- **Settings → Controls.** Click the key beside an action, press the new one. Esc keeps the old key, and **Key defaults** puts the whole lot back.
+- **Every action has a second key**, in the Alternate column: click it and press a key, or press Backspace to clear it. The numpad works here — bind Num 8 and it is its own key, separate from the 8 on the number row.
+- **Movement keys** sets all four moves at once: **WASD** (the default), **Numpad** (8 4 6 2), **vi-keys** (K H L J), or **Arrows**, which frees the letters and leaves the arrows to move you. There are four because everything in the dungeon steps up, down, left or right.
 - A key can only do one thing: try to take one that is already in use and it tells you what owns it, and nothing changes.
 - Three things stay put on purpose — the arrows always move, Enter always confirms, Esc always backs out, even when you move Settings to another key, and no other action can take Esc — and the number row belongs to your slots.
 
