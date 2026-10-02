@@ -170,7 +170,7 @@ An enemy you shove onto a gift you can see gets the gift — it drinks the vein,
 
 ![Portal trap](../../play/assets/ui/rune_circle_solid.webp)
 
-A violet alchemical circle marked with **ᚱ Raido**, the journey rune — riding, being carried somewhere. Step on it and the floor opens: the plate becomes a live portal, your mon is pulled in, and it comes out somewhere else on the same floor. Roughly two and a half seconds, and you cannot act through it.
+A violet alchemical circle marked with **ᚱ Raido**, the journey rune — riding, being carried somewhere. Inside the circle is a dark well of slow violet waves drifting across each other, under a faint halo that breathes. Step on it and the floor opens: the plate becomes a live portal, your mon is pulled in, and it comes out somewhere else on the same floor. Roughly two and a half seconds, and you cannot act through it.
 
 Your mon spins as it is pulled down, and it spins **inside the circle** — the turn is anchored on the middle of the trap, not on its feet.
 
