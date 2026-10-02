@@ -6,7 +6,9 @@ Every trap in the game is one row of one table — its name, how often it rolls,
 
 Every floor rolls **1–4 traps**. Floors **B1 to B9 also carry 3 guaranteed Healing traps and 2 guaranteed Revealing traps on top of that roll** — the early floors were too hard, and this is the valve. Healing traps still roll normally at every depth below B9.
 
-**Some traps are gifts, as a rule.** Between a quarter and a third of what a floor rolls is a trap that leaves you better off — today four of the fourteen: the Healing circle, the Opened Vein, the Leech Bed and the Burrowing Grub. So an unknown tile is a gamble, not only a tax. A gift never looks like one: it has a name that reads as harm and a ring that turns the same way the harmful ones do, and it is hidden like any other until something reveals it.
+**Some traps are gifts, as a rule.** Between a quarter and a third of what a floor rolls is a trap that leaves you better off — today four of the fourteen: the Healing circle, the Opened Vein, the Leech Bed and the Burrowing Grub. So an unknown tile is a gamble, not only a tax. A gift never looks like one: it has a name that reads as harm and a plate that is something that harms — an opened vein, a bed of leeches, a grub in the stone — and it is hidden like any other until something reveals it.
+
+**Every trap looks like what it is.** The ones that are things — a skull, a gullet, a tongue, a vent, a rot, a vein, leeches, a grub — are grown into the floor. The ones that are rites — the healing circle, the meteor, the slow trap, your snares, the portal — keep a rune in an alchemical circle. Nothing on the floor glows bright; it is all ash, tar, blood and old bone.
 
 While a trap's theatre plays, input is locked and your walk ends at the trap. The trap's name card is hidden until a second after the theatre finishes.
 
@@ -34,7 +36,7 @@ It is drawn as a floor decal, always under your mon, so you can see yourself bei
 
 ![Healing trap](../../play/assets/ui/rune_circle_solid.webp)
 
-A green alchemical circle, turning slowly, with the rune **ᛒ Berkano** standing still in the middle of it — birch: growth and renewal. A trap that is good for you: step on it and it **restores 50% of your maximum HP**, capped at full. Nothing else happens.
+A verdigris alchemical circle, the green of old copper, turning slowly, with the rune **ᛒ Berkano** standing still in the middle of it — birch: growth and renewal. A trap that is good for you: step on it and it **restores 50% of your maximum HP**, capped at full. Nothing else happens.
 
 Walking into one **stops you on it**, whether you tapped the key or were holding it down. It announces itself, light comes up out of the circle, the amount shows, and then you are free to step off.
 
@@ -45,7 +47,7 @@ Walking into one **stops you on it**, whether you tapped the key or were holding
 
 ![Meteor trap](../../play/assets/ui/rune_circle_solid.webp)
 
-A red alchemical circle marked with **ᚺ Hagalaz** — hail, destruction out of the sky — turning clockwise, the other way from the green healing one, so you can tell them apart at a glance. Step on it and the ceiling splits: the circle marks the ground it is about to hit, a burning rock falls, and everything inside the blast loses **half of its maximum HP**. You included.
+An ember-red alchemical circle marked with **ᚺ Hagalaz** — hail, destruction out of the sky — turning clockwise, the other way from the healing one, so you can tell them apart at a glance. Step on it and the ceiling splits: the circle marks the ground it is about to hit, a burning rock falls, and everything inside the blast loses **half of its maximum HP**. You included.
 
 - **Blast**: a **13-cell diamond** — the trap's cell and every cell within **2 steps** of it. The far corners of the 5x5 block around it are outside. Walls stop it.
 - **Damage**: 50% of each victim's **own** maximum HP. Nothing at full health dies to one meteor — but anything already below half does.
@@ -55,7 +57,7 @@ A red alchemical circle marked with **ᚺ Hagalaz** — hail, destruction out of
 
 ![Slow trap](../../play/assets/ui/rune_circle_solid.webp)
 
-A dull amber alchemical circle marked with **ᛜ Ingwaz** — gestation, the seed that waits — turning clockwise and **slower than any of the others**, which is how you tell it from across the room. Step on it and you are **Slowed for four turns**: your speed drops one band, so everything on the floor gets its turn before you get yours. It does not stop you. There is no lock and nothing to break out of — the plate dims, one amber ripple crosses the cell, the **Slow** badge appears beside your bars, and your very next press walks you off it.
+A tar-black alchemical circle marked with **ᛜ Ingwaz** — gestation, the seed that waits — oozing where it lies, turning clockwise and **slower than any of the others**, which is how you tell it from across the room. Step on it and you are **Slowed for four turns**: your speed drops one band, so everything on the floor gets its turn before you get yours. It does not stop you. There is no lock and nothing to break out of — the plate dims, one slow ripple of tar crosses the cell, the **Slow** badge appears beside your bars, and your very next press walks you off it.
 
 A snare says *you are stuck here*. This one says *you are late*.
 
@@ -65,9 +67,9 @@ A snare says *you are stuck here*. This one says *you are late*.
 
 ## Spore Vent
 
-![Spore Vent](../../play/assets/ui/rune_circle_solid.webp)
+![Spore Vent](../../play/assets/ui/trap/vent.webp)
 
-A fleshy pink alchemical circle marked with **ᛏ Tiwaz** — the spear point, the wound that runs — turning clockwise. Step on it and nothing happens where you stand: the bulb under the plate lets go with a wet exhale, and over the next presses **three vents open elsewhere in the room** — the three cells glow a soft spore pink for a moment the instant the plate springs, so you see where they will come up — one every other press, each coughing a cloud of black spore two cells across — a mauve spore cloud that rises and drifts on the floor, fading as it thins. Whatever breathes it — you or the things hunting you — coughs blood: **8 % of its max HP a turn** at first, thinner as the cloud thins, gone after four turns.
+A fissure in the stone, crusted with spore growth, a faint mauve breath rising off it and sinking back. Step on it and nothing happens where you stand: the growth under the crack lets go with a wet exhale, and over the next presses **three vents open elsewhere in the room** — the three cells glow a soft spore pink for a moment the instant the plate springs, so you see where they will come up — one every other press, each coughing a cloud of black spore two cells across — a mauve spore cloud that rises and drifts on the floor, fading as it thins. Whatever breathes it — you or the things hunting you — coughs blood: **8 % of its max HP a turn** at first, thinner as the cloud thins, gone after four turns.
 
 The danger is where you are going, not where you stepped.
 
@@ -75,26 +77,26 @@ The danger is where you are going, not where you stepped.
 - **Pace**: one opens every 2 presses; you hear each one
 - **Cloud**: bleed 8 %, a 13-cell diamond, four turns, thinning
 - **Lock**: none — the plate only starts it
-- **Spent**: the same grey circle as the others, with its rune still in it
+- **Spent**: the fissure, grey and dead, no breath over it
 
 ## Gnawing Rot
 
-![Gnawing Rot](../../play/assets/ui/rune_circle_solid.webp)
+![Gnawing Rot](../../play/assets/ui/trap/creep.webp)
 
-A dull olive alchemical circle marked with **ᚲ Kenaz** — the torch, and in the old poem the ulcer, the sore — turning clockwise. Step on it and the stone under you blackens into a churning void-black rot, each new tile eaten in at its edge as it spreads, that eats **6 % of max HP** from whatever stands in it at every action started there, and with every press it **grows one more tile** onto the floor beside it. Stand still and it bites and grows; walk and it fills the room behind you, four turns' worth, and then it is gone all at once.
+A plate of stone gone black and pitted, as if something has been eating it from underneath. It does not move. Step on it and the stone under you blackens into a churning void-black rot, each new tile eaten in at its edge as it spreads, that eats **6 % of max HP** from whatever stands in it at every action started there, and with every press it **grows one more tile** onto the floor beside it. Stand still and it bites and grows; walk and it fills the room behind you, four turns' worth, and then it is gone all at once.
 
 The one trap that makes you move faster rather than more carefully.
 
 - **Bite**: 6 % of max HP on entry and at every action started inside — enemies too
 - **Growth**: one floor tile a press, edge to edge, for 4 turns; then gone
 - **Lock**: none — the plate only starts it
-- **Spent**: the same grey circle as the others, with its rune still in it
+- **Spent**: the black plate, greyed
 
 ## Screaming Skull
 
-![Screaming Skull](../../play/assets/ui/rune_circle_solid.webp)
+![Screaming Skull](../../play/assets/ui/trap/alarm_1.webp)
 
-A bone-white alchemical circle marked with **ᚨ Ansuz** — the mouth — turning clockwise. Step on it and a skull in the floor screams. It takes nothing from you. It takes everything else: **every enemy on the floor wakes**, and every one of them knows where you are for the next **6 turns** — they know where you are through walls and come round corners for you without needing to see you (a monster house that has not sprung yet sleeps on), and only lose the trail once the scream has faded and you are out of their sight again. A sleeper woken this way spends its next turn getting up, the same as one you hit.
+A skull sunk face-up in the floor, jaw shut. Step on it and the jaw drops and it screams — and it never closes again. It takes nothing from you. It takes everything else: **every enemy on the floor wakes**, and every one of them knows where you are for the next **6 turns** — they know where you are through walls and come round corners for you without needing to see you (a monster house that has not sprung yet sleeps on), and only lose the trail once the scream has faded and you are out of their sight again. A sleeper woken this way spends its next turn getting up, the same as one you hit.
 
 The one trap that costs you the floor's patience rather than your blood.
 
@@ -102,13 +104,13 @@ The one trap that costs you the floor's patience rather than your blood.
 - **Wakes**: everything on the floor, at once
 - **Hunt**: 6 turns — they path to where you are, no line of sight needed; they still only attack what they can see
 - **Lock**: none — the banner, the scream, and then they come
-- **Spent**: the same grey circle as the others, with its rune still in it
+- **Spent**: the skull, grey, its jaw still hanging open
 
 ## Bottomless Gullet
 
-![Bottomless Gullet](../../play/assets/ui/rune_circle_solid.webp)
+![Bottomless Gullet](../../play/assets/ui/trap/shaft.webp)
 
-A cold verdigris alchemical circle marked with **ᛈ Perthro** — the dice cup, the lot you cannot see — turning clockwise. Step on it and the floor opens and swallows you: you land on the **next floor at once**, with what you carry and the health you had, and the rest of this floor — its loot, its stairs, its checkpoint if it had one — is gone. **Very rare**, and never where a fall could land you in a boss room: it is never laid on the floor above a boss, never on the last floor, never where the demo ends.
+A ribbed throat going down into a round black well, a rim of shadow round its lip. Nothing comes up out of it. Step on it and the floor opens and swallows you: you land on the **next floor at once**, with what you carry and the health you had, and the rest of this floor — its loot, its stairs, its checkpoint if it had one — is gone. **Very rare**, and never where a fall could land you in a boss room: it is never laid on the floor above a boss, never on the last floor, never where the demo ends.
 
 An enemy you shove into one is simply gone — no kill, no payout, but one fewer thing standing between you and the stairs.
 
@@ -117,13 +119,13 @@ If it was carrying a key, the key stays behind at the edge of the pit — the Gu
 - **Damage**: none — you lose the floor, not blood
 - **Where**: about one floor in seventeen, and never on the floor above a boss
 - **Lock**: yes — you watch yourself go under, then the next floor comes up
-- **Spent**: the same grey circle as the others, with its rune still in it
+- **Spent**: the throat, greyed
 
 ## Lashing Tongue
 
-![Lashing Tongue](../../play/assets/ui/rune_circle_solid.webp)
+![Lashing Tongue](../../play/assets/ui/trap/spring.webp)
 
-A raw-flesh orange alchemical circle marked with **ᛖ Ehwaz** — the horse: carried fast, and not by your own legs — turning clockwise, with a **chevron at its rim pointing the way it throws**. Step on it and a tongue under the plate flings you **4 cells** in that fixed direction. A wall or a body stops you short, unhurt. Whatever is where you land, you land on: an item is picked up, a glyph bites, a plate is pressed, a trap springs.
+A barbed tongue lying coiled in the floor, **its tip pointing the way it throws**. Step on it and it lashes out and flings you **4 cells** in that fixed direction. A wall or a body stops you short, unhurt. Whatever is where you land, you land on: an item is picked up, a glyph bites, a plate is pressed, a trap springs.
 
 A revealed one shows you where it throws. A hidden one is a gamble twice over — the throw, and the landing.
 
@@ -131,38 +133,38 @@ A revealed one shows you where it throws. A hidden one is a gamble twice over �
 - **Throw**: 4 cells, in the plate's own fixed direction — the same every time
 - **Landing**: fires whatever is there, at once
 - **Lock**: none beyond the throw
-- **Spent**: the same grey circle as the others, with its rune still in it
+- **Spent**: the tongue, grey and slack
 
 ## Opened Vein
 
-![Opened Vein](../../play/assets/ui/rune_circle_solid.webp)
+![Opened Vein](../../play/assets/ui/trap/vein.webp)
 
-A venous blue alchemical circle marked with **ᛚ Laguz** — the water, the flow — turning clockwise like any trap that means you harm. Step on it and a vein under the plate splits, and its black blood soaks up into you: **half your maximum SP back**, capped at full, the same as an Ether. The SP bar fills and the amount floats over you. At full SP it gives nothing, and the plate is spent all the same.
+A fat vein split open in the floor, dark blood seeping round it and drawing back, like a wound that means you harm. Step on it and the vein splits wide, and its black blood soaks up into you: **half your maximum SP back**, capped at full, the same as an Ether. The SP bar fills and the amount floats over you. At full SP it gives nothing, and the plate is spent all the same.
 
 - **SP**: `trap_vein_pct` — 50% of max SP, capped at full
 - **Lock**: none — walk off it at once
-- **Spent**: the same grey circle as the others, with its rune still in it
+- **Spent**: the vein, grey and dry
 
 ## Leech Bed
 
-![Leech Bed](../../play/assets/ui/rune_circle_solid.webp)
+![Leech Bed](../../play/assets/ui/trap/leech.webp)
 
-A leech-bruise purple alchemical circle marked with **ᚷ Gebo** — the gift, the exchange — turning clockwise. Step on it and a bed of pale leeches fastens on and drinks — and what they drink is **every affliction on you**: slows, bleeds, cuts to your stats, ice, confusion. What works for you stays — a ward, a buff — and so does anything that says it cannot be cleansed. The word over you says how many they drained; on a clean body they find **nothing to drain**.
+A bed of pale leeches knotted together in the floor, slowly writhing. Step on it and they fasten on and drink — and what they drink is **every affliction on you**: slows, bleeds, cuts to your stats, ice, confusion. What works for you stays — a ward, a buff — and so does anything that says it cannot be cleansed. The word over you says how many they drained; on a clean body they find **nothing to drain**.
 
 - **Drains**: every status working against you, except one that cannot be cleansed
 - **Keeps**: every buff and every ward
 - **Lock**: none — walk off it at once
-- **Spent**: the same grey circle as the others, with its rune still in it
+- **Spent**: the bed, grey and still
 
 ## Burrowing Grub
 
-![Burrowing Grub](../../play/assets/ui/rune_circle_solid.webp)
+![Burrowing Grub](../../play/assets/ui/trap/grub.webp)
 
-A pus-yellow alchemical circle marked with **ᛉ Algiz** — protection, the ward's own rune — turning clockwise. Step on it and a grub bores in under your skin and the flesh crusts hard round it: you are **Crusted**, and take **25% less damage from every blow for four turns** (a bleed, a trap or the ground itself still bites in full). It is on you, not on the ground, so it goes where you go and wards nothing else. Its badge sits with your other buffs above the HP bar and names the grub as where it came from.
+A swollen grub half-sunk in the stone, heaving slowly as it breathes. Step on it and it bores in under your skin and the flesh crusts hard round it: you are **Crusted**, and take **25% less damage from every blow for four turns** (a bleed, a trap or the ground itself still bites in full). It is on you, not on the ground, so it goes where you go and wards nothing else. Its badge sits with your other buffs above the HP bar and names the grub as where it came from.
 
 - **Crusted**: `trap_grub_pct` — 25% less damage taken, for `trap_grub_turns` — 4 turns
 - **Lock**: none — walk off it at once
-- **Spent**: the same grey circle as the others, with its rune still in it
+- **Spent**: the grub, grey and still
 
 An enemy you shove onto a gift you can see gets the gift — it drinks the vein, is drained by the leeches, is crusted by the grub. The dungeon gives to whatever lies on the plate.
 
@@ -198,7 +200,7 @@ On a floor with nothing left alive there is nothing to clone: the trap still fir
 
 ![Magan Trap](../../play/assets/ui/trap/eye_1.webp)
 
-A blinking golden eye. Step on it and **every trap on the floor is revealed and armed** — including the ones you have not found. Markers only appear on cells you have actually seen, so nothing is painted into unexplored black.
+A blinking eye set in the floor, a faint blood glow round it. Step on it and **every trap on the floor is revealed and armed** — including the ones you have not found. Markers only appear on cells you have actually seen, so nothing is painted into unexplored black.
 
 The eye blinks on a three-second cycle — two seconds wide open, then a third of a second each on half-shut, almost shut and half-shut again.
 
@@ -210,7 +212,7 @@ Spent, the eye closes.
 
 ![Snare](../../play/assets/ui/rune_circle_solid.webp)
 
-Snares are yours, not the dungeon's — laid by your own abilities. A light blue alchemical circle marked with **ᛁ Isa** — ice, and standstill — turning slowly.
+Snares are yours, not the dungeon's — laid by your own abilities. A cold slate-grey alchemical circle marked with **ᛁ Isa** — ice, and standstill — turning slowly.
 
 Whatever walks onto one is **frozen in place**. Icicles burst up round its feet — four in front of it and four behind, so it stands caught in the middle of them — and for **three tries** trying to walk only shakes it in place while shards crackle off the trap. The third try breaks the ice in a pale blue dust, and it walks on the fourth. Each failed try cracks; the one that frees you shatters — and a try that gets you nowhere makes no footstep, because you did not take one.
 
@@ -242,11 +244,13 @@ On the test bench (`/dungeon-test`) the mines lie armed on their own row, one cl
 
 ## Spent circles all look the same
 
-Once an alchemical circle has been sprung — healing, meteor, slow, snare or portal, and both ends of a portal — it settles into the same grey ring with a dark middle, turning very slowly, with **its own rune still in it**. So a spent plate tells you *that* you have been here and *which* trap it was, and never pretends to still be armed. While a trap is live it keeps its own colour: green, red, amber, light blue, violet, and the rest.
+Once an alchemical circle has been sprung — healing, meteor, slow, snare or portal, and both ends of a portal — it settles into the same ash-grey ring with a dark middle, turning very slowly, with **its own rune still in it**. So a spent plate tells you *that* you have been here and *which* trap it was, and never pretends to still be armed. While a circle is live it keeps its own colour: verdigris, ember, tar, slate, violet.
+
+The traps that are things do not become circles. A spent skull, gullet, tongue, vent, rot, vein, leech bed or grub stays what it was — greyed, dimmed and still — the way the maw, the eye and the pentagram always have.
 
 ## The runes
 
-The circle traps each carry a real Elder Futhark letter in the middle, and it never turns while the ring does: **ᛒ Berkano** (birch — renewal) on the healing circle, **ᚱ Raido** (the journey) on the portal, **ᚺ Hagalaz** (hail) on the meteor, **ᛜ Ingwaz** (gestation — the seed that waits) on the slow trap, **ᛁ Isa** (ice) on a snare, **ᛏ Tiwaz** (the spear point, the wound that runs) on the Spore Vent, **ᚲ Kenaz** (the torch, the sore) on the Gnawing Rot, **ᚨ Ansuz** (the mouth) on the Screaming Skull, **ᛈ Perthro** (the dice cup) on the Bottomless Gullet, **ᛖ Ehwaz** (the horse) on the Lashing Tongue, **ᛚ Laguz** (the water, the flow) on the Opened Vein, **ᚷ Gebo** (the gift, the exchange) on the Leech Bed, **ᛉ Algiz** (protection) on the Burrowing Grub. Once a portal is open it has no rune — its middle is the well. The glyphs that abilities and the two Glyph items lay on the floor carry runes of the same family in the middle of their soft patch: **ᚾ Naudiz** (Enfeeblement), **ᛉ Algiz** (Warding), **ᚲ Kenaz** (a burning glyph), **ᛜ Ingwaz** (a slowing one), **ᚦ Thurisaz** (one that strips Defence) — see [Items](Items).
+The circle traps each carry a real Elder Futhark letter in the middle, and it never turns while the ring does: **ᛒ Berkano** (birch — renewal) on the healing circle, **ᚱ Raido** (the journey) on the portal, **ᚺ Hagalaz** (hail) on the meteor, **ᛜ Ingwaz** (gestation — the seed that waits) on the slow trap, **ᛁ Isa** (ice) on a snare. Once a portal is open it has no rune — its middle is the well. The traps that are things carry no rune at all: the skull, the throat and the tongue say what they are. The glyphs that abilities and the two Glyph items lay on the floor carry runes of the same family in the middle of their soft patch: **ᚾ Naudiz** (Enfeeblement), **ᛉ Algiz** (Warding), **ᚲ Kenaz** (a burning glyph), **ᛜ Ingwaz** (a slowing one), **ᚦ Thurisaz** (one that strips Defence) — see [Items](Items).
 
 ## Where traps cannot be
 
