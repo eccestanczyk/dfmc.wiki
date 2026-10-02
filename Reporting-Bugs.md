@@ -1,6 +1,6 @@
 # Reporting bugs
 
-The **Report a bug** button sits bottom-right, above the Bag. It stays on top of every menu, card and window and it always works — report from wherever you are, without losing what you were doing.
+The **Report a bug** button sits bottom-right, above the Bag. It stays on top of every menu, card and window and it always works — report from wherever you are, without losing what you were doing. While a panel is open it sits in the panel's header, beside Close.
 
 Pick a kind, write what happened, press **Send**. You see "Sent. Thank you." and nothing else.
 
