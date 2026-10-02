@@ -67,7 +67,7 @@ A snare says *you are stuck here*. This one says *you are late*.
 
 ![Spore Vent](../../play/assets/ui/rune_circle_solid.webp)
 
-A fleshy pink alchemical circle marked with **ᛏ Tiwaz** — the spear point, the wound that runs — turning clockwise. Step on it and nothing happens where you stand: the bulb under the plate lets go with a wet exhale, and over the next presses **three vents open elsewhere in the room** — the three cells glow a soft spore pink for a moment the instant the plate springs, so you see where they will come up — one every other press, each coughing a cloud of black spore two cells across. Whatever breathes it — you or the things hunting you — coughs blood: **8 % of its max HP a turn** at first, thinner as the cloud thins, gone after four turns.
+A fleshy pink alchemical circle marked with **ᛏ Tiwaz** — the spear point, the wound that runs — turning clockwise. Step on it and nothing happens where you stand: the bulb under the plate lets go with a wet exhale, and over the next presses **three vents open elsewhere in the room** — the three cells glow a soft spore pink for a moment the instant the plate springs, so you see where they will come up — one every other press, each coughing a cloud of black spore two cells across — a mauve spore cloud that rises and drifts on the floor, fading as it thins. Whatever breathes it — you or the things hunting you — coughs blood: **8 % of its max HP a turn** at first, thinner as the cloud thins, gone after four turns.
 
 The danger is where you are going, not where you stepped.
 
@@ -81,7 +81,7 @@ The danger is where you are going, not where you stepped.
 
 ![Gnawing Rot](../../play/assets/ui/rune_circle_solid.webp)
 
-A dull olive alchemical circle marked with **ᚲ Kenaz** — the torch, and in the old poem the ulcer, the sore — turning clockwise. Step on it and the stone under you blackens into a rot that eats **6 % of max HP** from whatever stands in it at every action started there, and with every press it **grows one more tile** onto the floor beside it. Stand still and it bites and grows; walk and it fills the room behind you, four turns' worth, and then it is gone all at once.
+A dull olive alchemical circle marked with **ᚲ Kenaz** — the torch, and in the old poem the ulcer, the sore — turning clockwise. Step on it and the stone under you blackens into a churning void-black rot, each new tile eaten in at its edge as it spreads, that eats **6 % of max HP** from whatever stands in it at every action started there, and with every press it **grows one more tile** onto the floor beside it. Stand still and it bites and grows; walk and it fills the room behind you, four turns' worth, and then it is gone all at once.
 
 The one trap that makes you move faster rather than more carefully.
 
