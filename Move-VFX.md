@@ -2,9 +2,9 @@
 
 Source of the public wiki page https://github.com/eccestanczyk/dfmc/wiki/Move-VFX. Binding rules live in `docs/spec-vfx.md` § 8.
 
-Every ability has its own visual effect, composed from the effects of the [[VFX-Bank]]. **The compositions have
-arrived in the mystery dungeon's data, and abilities start showing them in an upcoming update** — until then an
-ability looks the way it always has. They come from the DFMC codex, so a move looks the same here as in Herumon Tower.
+Every ability has its own visual effect, composed from the effects of the [[VFX-Bank]]. **Every ability now plays
+its own composition** when you use it (see *In the dungeon* below). They come from the DFMC codex, so a move looks
+the same here as in Herumon Tower.
 
 ## What a composition is
 
@@ -18,9 +18,10 @@ A few bank effects played together, each one a **layer** placed on part of the f
 Each layer can be sized, sped up, delayed, looped, recoloured to the ability's element, turned, flipped to face the
 way the blow travels, or drawn behind the creature. Three touches go on top:
 
-- a **hit tint** — the target darkens into the element's colour for a moment as it is struck, never a white flash;
-- a **shake** — stage 3 only;
-- a **hit-stop** — the target freezes for a beat at the impact. Only the picture pauses; the game never waits for it.
+- a **hit tint** — every creature caught in the blow flashes the same hurt tint a hit gives it;
+- a **shake** — a short, small shake of the board, stage 3 only;
+- a **hit-stop** — the effect holds its frame for a beat at the impact (longer at each stage). Only the effect
+  pauses; the creatures and the game never wait for it.
 
 ## Three stages, one family
 
@@ -38,7 +39,18 @@ a stage **adds** a layer and **grows**, it never swaps the effect for another, s
 - The impact lands within a fifth of a second, together with the damage number.
 - An attack plays on its target, not on its user — unless it also does something to the user. A drain hits the target
   first and answers on the user a moment later; a self buff plays on the user alone.
-- The settings that calm the screen (Reduce motion, Screen shake, Battery saver) will trim the effect down.
+- The settings that calm the screen trim the effect down (see below); Screen shake scales the shake.
+
+## In the dungeon
+
+- **Every ability plays its own composition**, at the stage your mon has reached with it — learn the move's next
+  stage and its effect grows the next time you use it.
+- An ability that covers an area (a line, a cone, a ring) plays its target effect on **every tile it reaches**.
+- Effects at the feet (a ring, a pool) are drawn **behind** the creatures, the rest in front of them.
+- The **basic attack keeps its gold ring**, as do items and the few boss moves with no composition yet. Buffs and
+  debuffs still show their rising rune beside the new effect.
+- With **Decoration set to Low**, **Battery saver** on, or **Reduce motion** on, an ability plays the short form: its
+  first layer only, a little quicker, with no hit tint, shake or hit-stop.
 
 ## Reading one
 
