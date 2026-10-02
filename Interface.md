@@ -92,8 +92,8 @@ On a gamepad, A advances a scene and B or Start skips it; the stick does nothing
 - **Pressing a slot again fires it.** That is true of an item on a quickslot exactly as it is of an ability: the first press opens the aim, the second commits it on whatever you are pointing at. If the mouse is pointing somewhere the move cannot go, the second press cancels the aim instead. With no mouse — keyboard, pad or a phone — it fires on the cursor cell, the one drawn highlighted.
 
 ## Settings
-- **Settings is a set of tabs**: Audio, Language, Display, Gameplay, Combat, Controls, Accessibility, Assist and System. Every setting has one line under it saying what it does, and Audio, Language, Display, Gameplay, Combat, Controls, Accessibility and Assist each have a **Defaults** button that puts only that tab back; the keys have their own **Key defaults**. **System → Reset all settings** puts every tab back without touching your run, your hub or your keys. Everything is remembered between runs, even through a death.
-- More tabs (the HUD) are on the way, one at a time.
+- **Settings is a set of tabs**: Audio, Language, Display, Gameplay, Combat, Controls, Accessibility, Assist, Interface and System. Every setting has one line under it saying what it does, and Audio, Language, Display, Gameplay, Combat, Controls, Accessibility, Assist and Interface each have a **Defaults** button that puts only that tab back; the keys have their own **Key defaults**. **System → Reset all settings** puts every tab back without touching your run, your hub or your keys. Everything is remembered between runs, even through a death.
+- More of the System tab (saves, frame rate, battery) is on the way.
 
 ## Gameplay
 None of these changes what happens — only how fast you see it, and what the game stops or asks before you act.
@@ -156,6 +156,19 @@ Unlike every other tab, these change what happens, so each row is marked **Run m
 - **Enemy HP** — the health every enemy, lord and spire is born with, 50 to 200 %. Your totems keep theirs.
 - **Trap damage** — what traps, snares, mines and the rot a trap lets loose do to you, 0 to 200 %.
 - **Hidden traps** — **Hidden** (the dungeon's way), **Hinted** (the ground shimmers over a hidden trap one step from your beast — it does not say which trap) or **Revealed** (every trap is drawn). This only changes what you see, never what a trap does: a trap shown this way is not one the dungeon has revealed, so shoving an enemy onto it does not spring it.
+
+## Interface
+Where the pieces of the screen sit and how much of each shows. None of it changes what happens.
+- **Minimap** — **Corner** (the usual), **Large** (half again as big where your screen has room; a phone held upright keeps it at Corner's size) or **Off** (a small folded-map button stays in its place and still opens the full map).
+- **Message log position** and **Message log lines** — the game's lines stack up at the **Top** (where they always were), the **Bottom**, down the left **Side**, or nowhere with **Hidden**; up to 4 stand at once (2 to 12), each fading a moment after it arrives, so two things that happen together are two lines. In the dungeon, **M** opens the last 60 lines — under Hidden that is the only place to read them.
+- **Ability bar layout** — **Full** writes each ability's name on its slot (the name gives way to the countdown while the ability cools down); **Compact** (the usual) keeps the icons alone.
+- **Cooldown display** — on a slot cooling down: the dark **Radial** sweep, the **Number** of your actions left, or **Both**.
+- **Tooltip delay** — how long the mouse rests on something before its card opens (300 ms; 0 opens it at once). A tap, a long press, a click or the keyboard never waits. It is on the Accessibility tab too.
+- **Party panel** — your beast's portrait and bars, bottom left. **HP bars only** hides the portrait (click the bars for the stat sheet); **Hidden** hides the bars too, while its statuses still show — on a phone the portrait stays, as your way into the sheet. In the dungeon **C** opens the stat sheet whatever this is set to (Settings → Controls can move it, and the log's M too).
+- **Safe-area padding** — keeps the HUD clear of a notch or rounded corners. **Device** uses what your screen reports; a number puts that much room on every side instead.
+- **Keyword glossary links** (on) — a status or a kind of ground named in a card or an ability's sheet is underlined (Bleed, Sleep, Held fast, Lava, Mire…): tap it, click it or rest the mouse on it to read what it does. It works in a card you have pinned or a sheet you are holding open; a card that only shows while you point at something closes as you move onto the word.
+- **Pickup toasts** — the line when you pick something up: **Compact** (the usual) names it, **Full** adds what it does, **Off** says nothing.
+- **Level-up / evolution popups** — **Popup** plays the scene of your beast taking its next form; **Log only** changes it with a sound and a line. A level gained is always just a line.
 
 ## Display
 - **Window mode** — Fullscreen hides the browser around the game; Windowed and Borderless leave fullscreen. Installed as an app, the game is already fullscreen.
