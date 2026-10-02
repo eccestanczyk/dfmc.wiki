@@ -92,7 +92,7 @@ On a gamepad, A advances a scene and B or Start skips it; the stick does nothing
 - **Pressing a slot again fires it.** That is true of an item on a quickslot exactly as it is of an ability: the first press opens the aim, the second commits it on whatever you are pointing at. If the mouse is pointing somewhere the move cannot go, the second press cancels the aim instead. With no mouse — keyboard, pad or a phone — it fires on the cursor cell, the one drawn highlighted.
 
 ## Settings
-- **Settings is a set of tabs**: Audio, Language, Display, Gameplay, Combat, Controls and System. Every setting has one line under it saying what it does, and Audio, Language, Display, Gameplay, Combat and Controls each have a **Defaults** button that puts only that tab back; the keys have their own **Key defaults**. **System → Reset all settings** puts every tab back without touching your run, your hub or your keys. Everything is remembered between runs, even through a death.
+- **Settings is a set of tabs**: Audio, Language, Display, Gameplay, Combat, Controls, Accessibility and System. Every setting has one line under it saying what it does, and Audio, Language, Display, Gameplay, Combat, Controls and Accessibility each have a **Defaults** button that puts only that tab back; the keys have their own **Key defaults**. **System → Reset all settings** puts every tab back without touching your run, your hub or your keys. Everything is remembered between runs, even through a death.
 - More tabs (accessibility, assists, the HUD) are on the way, one at a time.
 
 ## Gameplay
@@ -132,6 +132,22 @@ The keys first (see **Remapping the keys** below), then how a key, a finger and 
 - **On-screen D-pad** — four arrows in the halls, on the left (above your health) or the right (above the settings wheel). Tap for one step; hold to keep walking.
 - **Handedness** — Left mirrors the slot bar: your items come first and your abilities sit at the far end.
 - **Haptics** — your phone buzzes when your beast is hit, when a trap springs under it and when it levels up; **Haptic strength** makes the buzz shorter. iPhones' browsers cannot buzz, so the two rows are not shown there.
+
+## Accessibility
+Four **presets** at the top — **Vision**, **Hearing**, **Motion**, **Motor** — each switch a handful of the rows below, which you can then change one by one. Below the tab's own rows, **Also on other tabs** repeats the settings from other tabs that help the same people (mono, subtitles, shake, animation speed, key repeat…): change one here and it changes there too.
+- **UI scale** — the whole HUD, the slot bar and the menus, 75 to 200 %; it never grows past what fits your screen, so it grows most on a landscape phone, a tablet or a computer — a phone held upright is already full at 100 %. **Text size** grows the words you read (toasts, tips, item and ability cards, the dialogue) without growing the HUD.
+- **Font** — Atkinson Hyperlegible, OpenDyslexic or your system's font for every text except the logo.
+- **Colour-blind palette** — Protanopia, Deuteranopia or Tritanopia recolour the board: you and the cells an enemy will step to turn blue (green under Tritanopia), enemies and the cells they will strike vermillion, and every other colour on the board — glyphs, clouds, trap rings, item grades, the minimap — is shifted so the difference survives.
+- **Shapes, not colour alone** (on) — cells an enemy will strike are hatched, a plate you know shows a solid ring when it is live, a double one when it is a trap and a dotted one when it is dead, a lever's base is dashed until you know it, a spent plate is slashed, a good floor item shows its grade's letter, and the minimap crosses out sealed stairs.
+- **High-contrast outlines** — a ring round every body (light for your beast, red for enemies), and with **Units + hazards + items** round items, traps, glyphs and plates too. **Background dimming** darkens the floor under them.
+- **Always highlight stairs** — a gold ring and arrow on any stairs you have seen, even in the dark. **Grid lines** draws the tile borders, faint or strong.
+- **Screen reader for menus** — a screen reader reads every toast, every caption and each panel or card as it opens.
+- **Visual cue for every sound** (on) — a sound you cannot see the cause of (an alarm, an ambush, a lord arriving, the heartbeat, something in the dark) shows as a small icon under the top line. **Sound captions** (on the Language tab) writes every sound out — *[a trap clicks, left]*. **Directional sound indicators** points an arrow at the screen's edge toward a sound you cannot see.
+- **Single-pointer mode** — **−** and **+** for zoom, and a **Read** button: tap it, then tap a tile or a slot to read it instead of holding your finger down.
+- **Objective reminder** (on) — one line under the minimap saying what the floor wants: find the stairs, open them, beat the lord, or go down.
+- **Reduced log noise** — hides the toasts that only confirm what you just did; damage, loot and danger always show.
+- **Flash reduction** — every flash becomes a dim pulse, never more than three a second. **Reduce motion** stops the shake, the camera's glide, the idle bobbing, the backdrop's drift and the warp's spin at once; it starts on if your device asks for reduced motion.
+- Nothing in the game is timed: every turn waits for you.
 
 ## Display
 - **Window mode** — Fullscreen hides the browser around the game; Windowed and Borderless leave fullscreen. Installed as an app, the game is already fullscreen.
