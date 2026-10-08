@@ -16,6 +16,9 @@ under **Settings → Audio** (see [Interface](Interface)).
 - **Every track loops without a seam.** Music loops end to start; each file is cut so that join is a moment the
   recording already contained — no click, and no stretch of silence at the loop point.
 - **One bed per zone.** Each of the eleven zones has its own ambience, from its own recording.
+- **A blow sounds by who it lands on.** A blow on your beast plays the "you are hit" sound; a blow on anything else —
+  a mine or a glyph biting an enemy, an enemy shoved onto a trap — plays the "your blow lands" sound; a bleed's tick
+  has its own.
 
 ## Ability sounds
 
@@ -47,4 +50,8 @@ the loop checks, and 24 older sourced effects are still brighter than the rule a
 ## Where the sounds come from
 
 Sourced sounds are CC0 (Kenney, OpenGameArt); the whole library the game can draw on is the [AFX Bank](AFX-Bank).
+Every recorded sound is Ogg Vorbis, which Apple's browsers play from iOS / iPadOS 18.4 and macOS 15.4. On an older
+iPhone or Mac the game still makes sound — each effect falls back to its synthesised stand-in, an ability plays the
+shared ability sound, the music its stand-in tone, and the creature cries are synthesised anyway — only the recordings themselves are missing.
+A bug report sent from such a device says so on its own.
 Generated sounds are built by seeded scripts under `tools/audio/`, so a rebuild sounds and measures the same.

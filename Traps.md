@@ -69,7 +69,7 @@ A snare says *you are stuck here*. This one says *you are late*.
 
 ![Spore Vent](../../play/assets/ui/trap/vent.webp)
 
-A fissure in the stone, crusted with spore growth, a faint mauve breath rising off it and sinking back. Step on it and nothing happens where you stand: the growth under the crack lets go with a wet exhale, and over the next presses **three vents open elsewhere in the room** — the three cells glow a soft spore pink for a moment the instant the plate springs, so you see where they will come up — one every other press, each coughing a cloud of black spore two cells across — a mauve spore cloud that rises and drifts on the floor, fading as it thins. Whatever breathes it — you or the things hunting you — coughs blood: **8 % of its max HP a turn** at first, thinner as the cloud thins, gone after four turns.
+A fissure in the stone, crusted with spore growth, a faint mauve breath rising off it and sinking back. Step on it and nothing happens where you stand: the growth under the crack lets go with a wet exhale, and over the next presses **three vents open elsewhere in the room** — the three cells glow a soft spore pink for a moment the instant the plate springs, so you see where they will come up, and each of those cells keeps a small mauve fissure, the vent's own crack in a spore stain, until its own vent coughs — one every other press, each coughing a cloud of black spore two cells across — a mauve spore cloud that rises and drifts on the floor, fading as it thins. Whatever breathes it — you or the things hunting you — coughs blood: **8 % of its max HP a turn** at first, thinner as the cloud thins, gone after four turns.
 
 The danger is where you are going, not where you stepped.
 
@@ -110,11 +110,13 @@ The one trap that costs you the floor's patience rather than your blood.
 
 ![Bottomless Gullet](../../play/assets/ui/trap/shaft.webp)
 
-A ribbed throat going down into a round black well, a rim of shadow round its lip. Nothing comes up out of it. Step on it and the floor opens and swallows you: you land on the **next floor at once**, with what you carry and the health you had, and the rest of this floor — its loot, its stairs, its checkpoint if it had one — is gone. **Very rare**, and never where a fall could land you in a boss room: it is never laid on the floor above a boss, never on the last floor, never where the demo ends.
+A ribbed throat going down into a round black well, a rim of shadow round its lip. Nothing comes up out of it. Step on it and the throat swallows you — your mon shrinks and turns down into the dark of the well — and you land on the **next floor at once**, with what you carry and the health you had, and the rest of this floor — its loot, its stairs, its checkpoint if it had one — is gone. **Very rare**, and never where a fall could land you in a boss room: it is never laid on the floor above a boss, never on the last floor, never where the demo ends.
 
 An enemy you shove into one is simply gone — no kill, no payout, but one fewer thing standing between you and the stairs.
 
 If it was carrying a key, the key stays behind at the edge of the pit — the Gullet never swallows your way out.
+
+A **Gullet Worm** (see Items) opens the same throat under you on purpose — the same fall, the same next floor — and only where a Gullet could ever be laid.
 
 - **Damage**: none — you lose the floor, not blood
 - **Where**: about one floor in seventeen, and never on the floor above a boss
@@ -125,7 +127,7 @@ If it was carrying a key, the key stays behind at the edge of the pit — the Gu
 
 ![Lashing Tongue](../../play/assets/ui/trap/spring.webp)
 
-A barbed tongue lying coiled in the floor, **its tip pointing the way it throws**. Step on it and it lashes out and flings you **4 cells** in that fixed direction. A wall or a body stops you short, unhurt. Whatever is where you land, you land on: an item is picked up, a glyph bites, a plate is pressed, a trap springs.
+A barbed tongue lying coiled in the floor, **its tip pointing the way it throws**. Step on it and it lashes out and flings you **4 cells** in that fixed direction. A wall or a body stops you short, unhurt. Whatever is where you land, you land on: an item is picked up, a glyph bites, a plate is pressed, a trap springs. What you land on shows itself when you land, not while you are still in the air.
 
 A revealed one shows you where it throws. A hidden one is a gamble twice over — the throw, and the landing.
 
@@ -188,7 +190,7 @@ You watch the whole thing from the plate: the camera stays on the circle your mo
 
 ![Ambush trap](../../play/assets/ui/trap/pentagram.webp)
 
-A pentagram. It glows red while it is armed. Step on it and it swells, an evil laugh answers, and **two enemies materialise around you** in dark red rings — clones of something already on the floor, spawned with no energy, so you act first.
+A pentagram. It glows red while it is armed. Step on it and it swells, an evil laugh answers, and **two enemies materialise around you** in dark red rings — clones of something already on the floor, spawned with no energy, so you act first. Their health bars arrive with them: nothing hangs over an empty cell while the circle is still flaring.
 
 They count toward a Quota gate — the quota is set when the floor opens, so an ambush hands you two more bodies to kill toward it.
 
@@ -214,7 +216,7 @@ Spent, the eye closes.
 
 Snares are yours, not the dungeon's — laid by your own abilities. A cold slate-grey alchemical circle marked with **ᛁ Isa** — ice, and standstill — turning slowly.
 
-Whatever walks onto one is **frozen in place**. Icicles burst up round its feet — four in front of it and four behind, so it stands caught in the middle of them — and for **three tries** trying to walk only shakes it in place while shards crackle off the trap. The third try breaks the ice in a pale blue dust, and it walks on the fourth. Each failed try cracks; the one that frees you shatters — and a try that gets you nowhere makes no footstep, because you did not take one.
+You, if you walk onto one, and any body pushed, pulled, flung or swapped onto one, are **frozen in place**. Icicles burst up round its feet — four in front of it and four behind, so it stands caught in the middle of them — and for **three tries** trying to walk only shakes it in place while shards crackle off the trap. The third try breaks the ice in a pale blue dust, and it walks on the fourth. Each failed try cracks; the one that frees you shatters — and a try that gets you nowhere makes no footstep, because you did not take one.
 
 Once sprung, a snare stays on the floor as a spent grey circle with its ᛁ still in it, like every other alchemical circle.
 

@@ -48,7 +48,7 @@ a stage **adds** a layer and **grows**, it never swaps the effect for another, s
   stage and its effect grows the next time you use it.
 - An ability that covers an area (a line, a cone, a ring) plays its target effect on **every tile it reaches**.
 - Effects at the feet (a ring, a pool) are drawn **behind** the creatures, the rest in front of them.
-- The **basic attack keeps its gold ring**, as do items and the few boss moves with no composition yet. Buffs and
+- The **basic attack keeps its gold ring**, as do items and Vargr's pack call (his call keeps its own summoning ring). Vargr's other three moves borrow the composition of a codex move with the same effect: his Savage Swipe is Saltjaw's Thrash (a blood slash), Packleader's Aggression is Herne's Wild Command cast on himself with his own howl (an ember burst), and Packleader's Resolve is Golgoth's Calcify (a bone ward). Buffs and
   debuffs still show their rising rune beside the new effect.
 - With **Decoration set to Low**, **Battery saver** on, or **Reduce motion** on, an ability plays the short form: its
   first layer only, a little quicker, with no hit tint, shake or hit-stop.

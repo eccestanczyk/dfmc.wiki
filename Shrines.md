@@ -8,6 +8,8 @@ Press with nothing to give and it tells you what it wants, for free. Hover it to
 
 What each shrine pays is decided the moment the floor is laid, so a reload never loses it.
 
+Each shrine has its own voice when it takes: the Gorged Idol swallows, the Marrow Gate's ribs grind shut, the Worm Font's black water sloshes.
+
 A shrine, a stone spire or a pool of water can stand on a floor with a locked room too, but never where it would cut you off from the stairs or the room's key before you have turned it.
 
 ## The Gorged Idol

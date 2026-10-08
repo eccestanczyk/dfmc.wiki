@@ -44,7 +44,7 @@ The floor starts buried under drifting smoke. Walk toward a patch and it thins a
 ## Tap-to-move (one step)
 - Tapping an adjacent tile moves one step immediately, no preview.
 - Tapping your own tile: touch = Wait; mouse click does nothing (Space waits).
-- Walking into a wall does nothing: no step, no turn spent, no step sound — one dull thud per press.
+- Walking into a wall does nothing: no step, no turn spent, no step sound — one dull thud per press. It does turn you, though: there is no separate turn key, and a blink that names no cell (the six Self blinks) goes the way you last tried to move.
 
 ## Stairs and leaving
 - Stepping on the stairs asks: Descend or Stay — and, on a checkpoint floor, Return to Geistburg. **Each option has a number**: press 1, 2 or 3, or E for the first one. Enter also descends, Esc stays. Landing on any stairs stops you where you stand, quietly; only a sealed staircase says anything, and what it says is what would open it.
@@ -72,6 +72,7 @@ The floor starts buried under drifting smoke. Walk toward a patch and it thins a
 - **Keyboard / pad / touch:** Space, Enter, the same slot or a second tap fires **on the cell the cursor is drawn on** — what you see highlighted is what gets hit, never somewhere else; the map still refuses illegal cells.
 - **With nothing chosen, the aim opens on the nearest enemy** — on the closest cell whose area reaches it when it is in range, and otherwise on the legal cell closest to it, so a second press still goes that way rather than the way you last walked.
 - **An area never takes in a wall, and its blow never lands on you.** An ability that lays ground — a glyph or a cloud — is the one kind whose area keeps the tile you stand on: the ground is laid there too, whole, and it catches anything that steps in later. Your own ground never bites you; only Warding covers you as well.
+- **A blink with no target** goes along the way you last tried to move — a bump into a wall or a body counts and costs nothing — or, straight after a load, the way you last stepped.
 - **Anything else cancels:** Esc, walking, the context action, opening an overlay. Pressing a different ability switches to it.
 
 ## Checkpoints and leaving
