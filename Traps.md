@@ -6,9 +6,9 @@ Every trap in the game is one row of one table — its name, how often it rolls,
 
 Every floor rolls **1–4 traps**. Floors **B1 to B9 also carry 3 guaranteed Healing traps and 2 guaranteed Revealing traps on top of that roll** — the early floors were too hard, and this is the valve. Healing traps still roll normally at every depth below B9.
 
-**Some traps are gifts, as a rule.** Between a quarter and a third of what a floor rolls is a trap that leaves you better off — today five draws of nineteen: the Healing circle, the Opened Vein (which rolls twice as often as any other plate), the Leech Bed and the Burrowing Grub. So an unknown tile is a gamble, not only a tax. A gift never looks like one: it has a name that reads as harm and a plate that is something that harms — an opened vein, a bed of leeches, a grub in the stone — and it is hidden like any other until something reveals it.
+**Some traps are gifts, as a rule.** Between a quarter and a third of what a floor rolls is a trap that leaves you better off — today seven draws of twenty-two: the Healing circle, the Opened Vein (which rolls twice as often as any other plate), the Leech Bed, the Burrowing Grub, the Clotted Heart and the Gorged Cocoon. So an unknown tile is a gamble, not only a tax. A gift never looks like one: it has a name that reads as harm and a plate that is something that harms — an opened vein, a bed of leeches, a grub in the stone — and it is hidden like any other until something reveals it.
 
-**Every trap looks like what it is.** The ones that are things — a skull, a gullet, a tongue, a vent, a rot, a vein, leeches, a grub, a sewn mouth, a wheel of skulls, a clutch of sacs — are grown into the floor. The ones that are rites — the healing circle, the meteor, the slow trap, the Maddening Spiral, your snares, the portal — keep a rune in an alchemical circle. Nothing on the floor glows bright; it is all ash, tar, blood and old bone.
+**Every trap looks like what it is.** The ones that are things — a skull, a gullet, a tongue, a vent, a rot, a vein, leeches, a grub, a sewn mouth, a wheel of skulls, a clutch of sacs, a blind eye, a clotted heart, a gorged cocoon — are grown into the floor. The ones that are rites — the healing circle, the meteor, the slow trap, the Maddening Spiral, your snares, the portal — keep a rune in an alchemical circle. Nothing on the floor glows bright; it is all ash, tar, blood and old bone.
 
 While a trap's theatre plays, input is locked and your walk ends at the trap. The trap's name card is hidden until a second after the theatre finishes.
 
@@ -113,6 +113,43 @@ Bosses do not move. Input is locked for the shriek, under a second, and everyone
 - **Scatter**: every body in the plate's room, to distinct free cells
 - **Lock**: ~0.9 s, the shriek
 - **Spent**: the clutch, grey and burst
+
+## Rheumy Eye
+
+![Rheumy Eye](../../play/assets/ui/trap/film.webp)
+
+One huge blind eye sunk in the stone, a dull milky film over the whole of it — no iris, no pupil, nothing looking back — its lids swollen and raw, yellow rheum weeping onto the floor. Step on it and the film is over **your** eyes: for six turns **you see only the cells beside you**. The room you stand in stays on the map as a memory, but nothing standing in it is drawn, nothing in it counts as watching you, and a planned walk is refused — *your eyes are filmed*. Beacons you have laid keep their light. It does not hurt you and it does not hold you.
+
+A Panacea clears it; gear with Status resistance can shrug it off. An enemy you shove onto an eye you can see is filmed the same way, and then it sees only what stands beside it.
+
+- **Status**: Filmed, `trap_film_turns` — 6 turns
+- **Light**: `trap_film_radius` — 1 cell, the eight beside you
+- **Lock**: none
+- **Spent**: the eye, grey and dull
+
+## Clotted Heart
+
+![Clotted Heart](../../play/assets/ui/trap/clot.webp)
+
+A real heart of meat half-sunk in the stone, swollen with dark clotted blood, black scabs over it, fat veins reaching into the cracks. A gift that looks like a threat: step on it and a second heart beats once into you. **The next blow a move or an item lands on you is taken whole** — no damage, and nothing that feeds on a blow (no life stolen from you, no thorns off you) — and then the clot is spent. The blow's riders and its push still land; a bleed tick, burning ground, a trap's bite or a slam into a wall do not spend it. It has no clock: it waits for the blow, and the stairs drop it.
+
+An enemy you shove onto a heart you can see gets the same clot, and takes your next blow on it.
+
+- **Status**: Clotted — one blow, whole
+- **Lock**: none
+- **Spent**: the heart, grey and still
+
+## Gorged Cocoon
+
+![Gorged Cocoon](../../play/assets/ui/trap/cocoon.webp)
+
+One fat cocoon of dirty grey silk, gorged and bound to the floor by thick webbing, its seam split and weeping bile. A gift — the only one that pays an **item**: step on it and it splits, and **one consumable of this floor's pool** slides out onto the cell beside you. Step onto that and it is yours, like anything lying on the floor. An unknown tile is a treasure gamble as well as a tax now.
+
+An enemy you shove onto a cocoon you can see splits it too, and the item lies beside it for whoever reaches it first; one that walks onto it leaves it whole.
+
+- **Pays**: one consumable of the floor's pool, beside the plate
+- **Lock**: none
+- **Spent**: the cocoon, grey and slack
 
 ## Spore Vent
 
