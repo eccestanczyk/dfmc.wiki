@@ -29,6 +29,7 @@ Source of the public wiki page https://github.com/eccestanczyk/dfmc/wiki/Enemies
 - A mutant is one soul grade stronger than its kin: more Attack, Defense and HP, the same Speed.
 - Killing one always drops a piece of gear, rolled a grade band above the floor (the same edge boss loot gets), and pays double Ichor.
 - Bosses, boss escorts and summon-trap clones are never mutants, and none appear on B0.
+- **One more may be lying in wait as a heap of stones**: the Barrow Cairn (see Sleeping enemies) is always a mutant, so a floor from B3 down carries about one extra mutant in five.
 - In the Void Apex an ambush's clones are what everything else there is: level-100 mutants at the floor's soul grade, paying like one.
 
 ## Floor effects
@@ -57,6 +58,11 @@ Source of the public wiki page https://github.com/eccestanczyk/dfmc/wiki/Enemies
 - **One you put to sleep** (a Sleep Spore, an Orb of Stillness) carries a *Sleep* effect with a count of its own actions: walking beside it never wakes it while the count lasts, a hit still does, and when the count runs out it wakes by itself.
 - **You hear it wake.** A creature you can see cries as it wakes, again the first time on a floor it lands a blow on you, and once more as it dies (see [Audio](Audio)).
 - **Waking costs it its turn.** Something you woke with a hit spends its next action coming to, so you get the first move — it cannot wake and swing back in the same breath.
+
+## Barrow cairns
+- From B3 down, about one floor in five hides a **Barrow Cairn**: a grey heap of stones in a room that is really a sleeping **mutant**. It looks like any pile — no "z", no health bar, "Barrow Cairn" on the label, nothing on the minimap or the turn bar, and Inspect only says it is quiet.
+- It wakes exactly as any sleeper does: stand beside it and it may stir, hit it and it always does, a Gasping Lung's breath wakes it too. When it stands up the stones burst in a puff, the log says *The cairn stands.*, and the creature is what it was all along — a mutant, one soul grade above its kin, dropping gear and double Ichor when it falls.
+- It never holds a floor's key, never lies in the start room, the monster house or on a room's edge, and never on a floor where the stairs wait for every kill.
 
 ## The order of a turn
 - A creature's speed is its Speed grade read in three bands, and its codex card prints the one the game uses: **50 energy per tick** at grade 1 (acts every other turn), **100** at grades 2–8 (once per turn), **200** at grades 9–10 (twice per turn). 100 energy is one action.

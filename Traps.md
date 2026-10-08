@@ -330,6 +330,20 @@ On the test bench (`/dungeon-test`) the mines lie armed on their own row, one cl
 
 ---
 
+## Gasping Lung
+
+![Gasping Lung](../../play/assets/props/hell/lung.webp)
+
+Not a trap you step on but a thing that stands in the room: a wet bellows of flesh held open by a cage of bone ribs, a slack red throat gaping at the top. You can see over it but not walk through it. Watch it — it swells, swells deeper, and then **exhales** on the eight cells round it, and everything standing there, you or them, loses **6 % of its full health**. The swell is the clock: a faint breath at rest, a swell, a heave, and the breath comes on the beat after the heave. Then it starts again.
+
+Break it like a stone spire — hit it, it darkens as it weakens, and it bursts into rubble (sometimes with a little Scrap in it). Only you can break one; enemies walk round it and get breathed on like anyone else. The planned walk (click a far cell) will not cross a ring you have seen; walk onto one by hand if you mean to. A rare sight from B2 down, at most one on a floor, never beside the way through — the floor stays one piece even with its ring shut.
+
+- **Damage**: 6 % of full health, every 3rd tick, on the eight cells round it
+- **Health**: a spire's; no bar — it darkens
+- **Blocks**: the way, not the sight
+- **Breaks into**: rubble, with the spire's Scrap chance
+- **Bench**: the Hazards row, with a dummy standing in its breath
+
 ## Spent circles all look the same
 
 Once an alchemical circle has been sprung — healing, meteor, slow, snare or portal, and both ends of a portal — it settles into the same ash-grey ring with a dark middle, turning very slowly, with **its own rune still in it**. So a spent plate tells you *that* you have been here and *which* trap it was, and never pretends to still be armed. While a circle is live it keeps its own colour: verdigris, ember, tar, slate, violet.

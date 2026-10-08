@@ -26,6 +26,8 @@ Heaps of blasted stone lie about the floor. You can walk over them and anything 
 
 **Stone spires** are different: tall rocks you cannot walk through and cannot see past. Hit one and it cracks, and the cracks deepen as it weakens — there is no health bar, the stone itself is the readout. Break it and it collapses in a cloud of dust, leaving rubble you can walk straight over. A spire takes about as much work as one of the floor's monsters, and nothing ever spawns on top of one.
 
+**A Gasping Lung** stands in the way like a spire but you can see over it, and it breathes on the eight cells round it every third tick — see [Traps](Traps) § Gasping Lung. Break it the way you break a spire.
+
 ### The ambush trap
 
 A pentagram burnt into the floor, glowing red. Step on it and the circle flares, something laughs, and whatever was waiting warps in around you. Nothing spins: the circle swells and falls back. Once it has sprung the pentagram stays where it is, grey and dead, under your feet for the rest of the floor, and it will not catch you twice.
