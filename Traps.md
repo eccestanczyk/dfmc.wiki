@@ -6,9 +6,9 @@ Every trap in the game is one row of one table — its name, how often it rolls,
 
 Every floor rolls **1–4 traps**. Floors **B1 to B9 also carry 3 guaranteed Healing traps and 2 guaranteed Revealing traps on top of that roll** — the early floors were too hard, and this is the valve. Healing traps still roll normally at every depth below B9.
 
-**Some traps are gifts, as a rule.** Between a quarter and a third of what a floor rolls is a trap that leaves you better off — today four of the fourteen: the Healing circle, the Opened Vein, the Leech Bed and the Burrowing Grub. So an unknown tile is a gamble, not only a tax. A gift never looks like one: it has a name that reads as harm and a plate that is something that harms — an opened vein, a bed of leeches, a grub in the stone — and it is hidden like any other until something reveals it.
+**Some traps are gifts, as a rule.** Between a quarter and a third of what a floor rolls is a trap that leaves you better off — today four of the fifteen: the Healing circle, the Opened Vein, the Leech Bed and the Burrowing Grub. So an unknown tile is a gamble, not only a tax. A gift never looks like one: it has a name that reads as harm and a plate that is something that harms — an opened vein, a bed of leeches, a grub in the stone — and it is hidden like any other until something reveals it.
 
-**Every trap looks like what it is.** The ones that are things — a skull, a gullet, a tongue, a vent, a rot, a vein, leeches, a grub — are grown into the floor. The ones that are rites — the healing circle, the meteor, the slow trap, your snares, the portal — keep a rune in an alchemical circle. Nothing on the floor glows bright; it is all ash, tar, blood and old bone.
+**Every trap looks like what it is.** The ones that are things — a skull, a gullet, a tongue, a vent, a rot, a vein, leeches, a grub — are grown into the floor. The ones that are rites — the healing circle, the meteor, the slow trap, the Maddening Spiral, your snares, the portal — keep a rune in an alchemical circle. Nothing on the floor glows bright; it is all ash, tar, blood and old bone.
 
 While a trap's theatre plays, input is locked and your walk ends at the trap. The trap's name card is hidden until a second after the theatre finishes.
 
@@ -63,6 +63,18 @@ A snare says *you are stuck here*. This one says *you are late*.
 
 - **Slow**: `trap_slow_turns` — 4 turns, one speed stage down
 - **Lock**: none — walk off it at once
+- **Spent**: the same grey circle as the others, with its rune still in it
+
+## Maddening Spiral
+
+![Maddening Spiral](../../play/assets/ui/rune_circle_solid.webp)
+
+A ring of ritual violet marked with **ᛃ Jera** — the year, the wheel that turns — and it turns **faster than any other circle on the floor**, which is how you tell it: the others crawl, this one spins. Step on it and you are **Confused for two turns** — eight of your own actions: whatever you try, you stumble a step any way or lash out with any move you have, and only a cure goes where you aim it. It does not hurt you and it does not hold you: the plate dims, one violet ripple crosses the cell, the **Confused** chip appears under your bars, and your very next press goes somewhere you did not choose.
+
+Bile Salts or a Panacea clear your head; gear with Status resistance can shrug it off. An enemy you shove onto a spiral you can see reels the same way.
+
+- **Confused**: `trap_confuse_turns` — 2 turns, your actions scrambled
+- **Lock**: none — but the next press is a stumble
 - **Spent**: the same grey circle as the others, with its rune still in it
 
 ## Spore Vent
@@ -252,7 +264,7 @@ The traps that are things do not become circles. A spent skull, gullet, tongue, 
 
 ## The runes
 
-The circle traps each carry a real Elder Futhark letter in the middle, and it never turns while the ring does: **ᛒ Berkano** (birch — renewal) on the healing circle, **ᚱ Raido** (the journey) on the portal, **ᚺ Hagalaz** (hail) on the meteor, **ᛜ Ingwaz** (gestation — the seed that waits) on the slow trap, **ᛁ Isa** (ice) on a snare. Once a portal is open it has no rune — its middle is the well. The traps that are things carry no rune at all: the skull, the throat and the tongue say what they are. The glyphs that abilities and the two Glyph items lay on the floor carry runes of the same family in the middle of their soft patch: **ᚾ Naudiz** (Enfeeblement), **ᛉ Algiz** (Warding), **ᚲ Kenaz** (a burning glyph), **ᛜ Ingwaz** (a slowing one), **ᚦ Thurisaz** (one that strips Defence) — see [Items](Items).
+The circle traps each carry a real Elder Futhark letter in the middle, and it never turns while the ring does: **ᛒ Berkano** (birch — renewal) on the healing circle, **ᚱ Raido** (the journey) on the portal, **ᚺ Hagalaz** (hail) on the meteor, **ᛜ Ingwaz** (gestation — the seed that waits) on the slow trap, **ᛃ Jera** (the year — the wheel that turns) on the Maddening Spiral, **ᛁ Isa** (ice) on a snare. Once a portal is open it has no rune — its middle is the well. The traps that are things carry no rune at all: the skull, the throat and the tongue say what they are. The glyphs that abilities and the two Glyph items lay on the floor carry runes of the same family in the middle of their soft patch: **ᚾ Naudiz** (Enfeeblement), **ᛉ Algiz** (Warding), **ᚲ Kenaz** (a burning glyph), **ᛜ Ingwaz** (a slowing one), **ᚦ Thurisaz** (one that strips Defence) — see [Items](Items).
 
 ## Where traps cannot be
 
