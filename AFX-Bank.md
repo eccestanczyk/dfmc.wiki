@@ -16,6 +16,10 @@ whether it can ship. **This page is generated** by `tools/audio/afx_bank.py` fro
   peaks loud. The basic attack keeps its own sound, and an enemy's ability is heard only when you can see it. The
   **Sound effects** slider (and its **Attacks** row) turns them down with every other effect. Interface, coin,
   fanfare and door clips never go on an ability.
+- **The mix is gated.** An ability's sound is also measured as a whole - its clips mixed, pitched and timed the way
+  they play - and must keep under a fifth of its energy above 3 kHz, the same line that tags a clip *shrill* on this
+  page. A shrill clip can still serve, pitched down or under a deeper layer; a sound over the line fails the build
+  (`docs/spec-audio.md` § The gate).
 - **Creature cries.** Every creature will get a cry, made by a synthesiser rather than recorded: 100 lines, three stages
   each, 300 cries. A line shares one voice - a grunt, a caw, a croak, a hiss, a moan - chosen from what the creature
   is, and each stage sounds lower, longer and rougher than the last. No screeches: nothing in a cry sits above a low

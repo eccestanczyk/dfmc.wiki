@@ -47,6 +47,11 @@ way a hole in the Void bed was first seen.
 As of 2026-09-28, nothing in the table peaks above −3 dBFS once its gain is applied, all sixteen music tracks pass
 the loop checks, and 24 older sourced effects are still brighter than the rule and wait on a rebuild.
 
+Since 2026-10-08 every ability's sound is checked as a whole, the way it plays — its clips mixed, pitched and timed —
+and must keep under a fifth of its energy above 3 kHz. The codex's own sound table had 32 ability sounds over that
+line; the Dungeon's build quiets or deepens the layers responsible in 34 cells (three moves trade an ice-shatter or a
+gravel clip for a deeper one of the same kind), and a build with any sound over the line does not ship.
+
 ## Where the sounds come from
 
 Sourced sounds are CC0 (Kenney, OpenGameArt); the whole library the game can draw on is the [AFX Bank](AFX-Bank).
