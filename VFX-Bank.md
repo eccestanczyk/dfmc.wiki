@@ -101,7 +101,7 @@ alpha to cut. That is right for fire and wrong for smoke, which is why the FX la
 
 | # | Name | Blend | Frames | Size | Used in | Candidate | |
 | --- | --- | --- | ---: | ---: | --- | --- | --- |
-| **FX-031** | Arc Strike | `lighter` | 24 | 128x126 | _unassigned_ | [P] thunder ability impact | [Play](https://playdfmc.com/dungeon-dev/vfx.html#FX-031) |
+| **FX-031** | Arc Strike | `lighter` | 24 | 128x126 | Blood-Tick chain | [P] thunder ability impact | [Play](https://playdfmc.com/dungeon-dev/vfx.html#FX-031) |
 | **FX-032** | Thunder Ring | `lighter` | 24 | 128x121 | _unassigned_ | [P] shock burst, stun applied | [Play](https://playdfmc.com/dungeon-dev/vfx.html#FX-032) |
 | **FX-033** | Storm Descent | `lighter` | 32 | 80x128 | _unassigned_ | [P] charged thunder, boss cast | [Play](https://playdfmc.com/dungeon-dev/vfx.html#FX-033) |
 
