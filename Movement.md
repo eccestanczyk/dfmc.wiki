@@ -15,6 +15,7 @@ Source of the public wiki page https://github.com/eccestanczyk/dfmc/wiki/Movemen
 - Each step is one 100-energy action; the enemy pass resolves between steps.
 - No corner rule: every step is N/E/S/W, so nothing can cut a corner (`spec-targeting.md § 1`).
 - Nothing ever stands on a wall — not the player, not enemies, not displaced or summoned actors. There are no wall-walking creatures.
+- And nothing is ever drawn over one: the walls lie flat and every creature stands in front of them, but a head, a crest or a lunge that reaches into a wall stops at the wall's edge. Health bars and status icons are not cut.
 
 ## Auto-walk
 1. **Trigger.** Tap or click a floor tile more than one step away. The route is previewed — an arrow on every tile crossed, the destination outlined. Tap the same tile again to walk. From the map overlay: pick a tile, then tap it again (or press Walk).
