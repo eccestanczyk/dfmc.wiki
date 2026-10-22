@@ -18,7 +18,7 @@ Source of the public wiki page https://github.com/eccestanczyk/dfmc/wiki/Movemen
 - And nothing is ever drawn over one: the walls lie flat and every creature stands in front of them, but a head, a crest or a lunge that reaches into a wall stops at the wall's edge. Health bars and status icons are not cut.
 
 ## Auto-walk
-1. **Trigger.** Tap or click a floor tile more than one step away. The route is previewed — an arrow on every tile crossed, the destination outlined. Tap the same tile again to walk. From the map overlay: pick a tile, then tap it again (or press Walk).
+1. **Trigger.** **With a mouse, click a floor tile more than one step away and you walk there at once** — one click, in the dungeon, the starter chamber and town alike. The arrows stay on every tile still to cross, the destination outlined, until you arrive. **On touch**, the first tap previews the route and a second tap on the same tile walks it — a finger mis-taps, and the preview is the check. From the map overlay: pick a tile, then tap it again (or press Walk).
 2. **Where you can go.** Any *revealed* tile, in any room. Destination and every tile on the route must have been seen; unrevealed tiles refuse ("Unexplored — walk there first"). There is no same-room restriction (dropped 2026-09-09). The fog is the only limit.
 
 ### Stone and rubble

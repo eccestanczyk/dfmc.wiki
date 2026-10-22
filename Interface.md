@@ -8,6 +8,7 @@ Source of the public wiki page https://github.com/eccestanczyk/dfmc/wiki/Interfa
 - **Bottom-middle**: the four ability slots (1–4 / pad face buttons), the item quickslots beside them, and the context action just above them when there is something to do.
 - Your bound creature walks with you around Geistburg and the void chamber — it follows your path a step behind, taking the route you took around buildings rather than cutting corners, and turning to face the way it is going.
 - Everyone in town — you, your creature and the townsfolk — breathes gently while standing still, and passes behind a building or a prop until you are south of its base.
+- The buildings in Geistburg are solid across their whole base: you cannot walk into one or stand on its picture, you walk round it, and you are only ever drawn behind a building when you are north of it.
 - Browser zoom (Ctrl +/−) does not change the game's size; use the camera zoom instead.
 - **Bottom-right**: **Bag** (the sack) in the corner, the **Settings** wheel to its left, **Report a bug** above the Bag, and a small camera button left of the wheel that opens a zoom slider; the mouse wheel over the game zooms too, and so does pinching it with two fingers on a phone, separately for the dungeon and the town, and it is remembered. Tap anywhere off the slider to put it away; opening any panel (the bag, the map, a shop) puts it away too. In Geistburg the ground and the buildings zoom together, so pulling the camera back never leaves the town floating on the mist.
 - **Top-right**: the **minimap**, a fullscreen button under it, then the All-seeing Eye panel once an Eye has been used on the floor.
@@ -153,7 +154,7 @@ None of these changes what happens — only how fast you see it, and what the ga
 - **Skip off-screen enemy moves** — an enemy out in the dark costs no time on screen when it acts.
 - **Movement step delay** — a pause on every tile when you hold a direction or walk to a tapped tile, if you like to watch each step.
 - **Interrupt travel** — a walk to a tapped tile will not start, and stops, while an enemy is in the light; a walk or a held direction stops when you are hurt. Either can be turned off.
-- **Click / tap-to-move pathing** — tap a far tile to see the route, tap it again to walk. The route never crosses a trap you know about. Off, a far tap takes one step toward it.
+- **Click / tap-to-move pathing** — click a far tile and you walk there at once; on touch, tap it to see the route and tap it again to walk. The route never crosses a trap you know about. Off, a far tap takes one step toward it.
 - **Remember last target** — an ability opens aimed at the last enemy you used one on, while it lives and you can see it.
 - **Tutorial hints** — All shows a hint until you have done what it teaches; New only shows each one once; Off hides them. **Reset hints** shows them all again.
 - **Confirm a revealed trap / a harmful zone** — the game asks before you step onto a trap you know of, a glyph that would bite you, fire, a harmful cloud or lava. A gift you know of asks too, because stepping on spends it, and the question says so. Walking on inside a cloud you are already in does not ask again.
