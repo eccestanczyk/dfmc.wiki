@@ -102,6 +102,7 @@ The floor starts buried under drifting smoke. Walk toward a patch and it thins a
 ## Your creature in town
 - Your bound creature walks Geistburg behind you, a step or so back, along the route you actually took rather than cutting across props. It walks with the same gait it uses in the dungeon and faces the way it is walking — never backwards. When it stops it keeps facing the way it last walked; revived, it comes back behind you facing the way you face.
 - Revive it at the Soulweaver and it falls in behind you straight away — it no longer has to shake itself loose of the shrine first.
+- **Tap a building and you walk right up to it, and it opens** — from any side. Walking up from the south used to stop you a step short, and nothing opened.
 
 ## Walking, and being interrupted
 - **Right-click a minimap square to plot a walk to it, right-click again to take it** — the same auto-walk the full map plots, without opening the map. Mouse only.
