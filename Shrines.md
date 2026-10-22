@@ -14,20 +14,24 @@ A shrine, a stone spire or a pool of water can stand on a floor with a locked ro
 
 **Pact altars.** Some altars do not want an item — they want something of yours. About one floor in four from B2 a pact altar stands on the floor, with the offering shrine or without it — never on B1, a checkpoint floor or a lord's floor, never in the room you arrive in, and never within two cells of another altar. It is offered to the same way, and each wears its own colour; once given it goes grey and cold like any shrine. The pact altars themselves arrive with their own entries below as they are built; the first are the Bleeding Altar and the Usurer's Casket, and the Cradling Ribs wait on the test bench.
 
+Each of the three offering shrines is its own idol, and it looks like what it takes: the Gorged Idol a bloated thing of stitched hide with its mouth hanging open over the phials it has already drunk, the Worm Font a cracked stone font brimming with worms and stuck with the iron it was fed, the Marrow Gate a giant's ribcage stood up as a doorway onto the dark, an ether vial left on its threshold.
+
 ## The Gorged Idol
-![shrine](../../play/assets/props/shrine.webp)
+![The Gorged Idol](../../play/assets/props/shrine/gorged.webp)
 A squat idol of stitched hide with a slack, lipless mouth. It drinks what would have saved you.
 - **Wants**: a Potion
 - **Pays**: 30 Scrap on B1–B10, 60 on B11–B20, 90 on B21–B30 and so on — the same depth rule as a broken spire
 - **Where**: from B1
 
 ## The Worm Font
+![The Worm Font](../../play/assets/props/shrine/wormfont.webp)
 A stone basin where pale worms turn in black water. Feed it iron and it gives up what it swallowed.
 - **Wants**: a Dart
 - **Pays**: one consumable drawn from the pool of the floor five deeper than this one — things this floor would not drop yet
 - **Where**: from B2
 
 ## The Marrow Gate
+![The Marrow Gate](../../play/assets/props/shrine/marrowgate.webp)
 A doorway of fused ribs. The dark between them is not dark; it is deep.
 - **Wants**: an Ether
 - **Pays**: one piece of gear rolled one grade band ahead of the floor, the way a mutant's drop is
