@@ -100,7 +100,7 @@ The floor starts buried under drifting smoke. Walk toward a patch and it thins a
 - The map only ever shows what you have explored. A revealed trap appears on it once you have seen the ground it sits on — knowing a trap exists is not the same as knowing the room it is in.
 
 ## Your creature in town
-- Your bound creature walks Geistburg behind you, a step or so back, along the route you actually took rather than cutting across props. It walks with the same gait it uses in the dungeon and turns to face the way it is going.
+- Your bound creature walks Geistburg behind you, a step or so back, along the route you actually took rather than cutting across props. It walks with the same gait it uses in the dungeon and faces the way it is walking — never backwards. When it stops it keeps facing the way it last walked; revived, it comes back behind you facing the way you face.
 - Revive it at the Soulweaver and it falls in behind you straight away — it no longer has to shake itself loose of the shrine first.
 
 ## Walking, and being interrupted
