@@ -14,7 +14,7 @@ Source of the public wiki page https://github.com/eccestanczyk/dfmc/wiki/Enemies
 - It walks like the block it is: a gap one cell wide is not a gap to it, so it comes round the corner rather than squeezing through.
 - **A lord is drawn as itself** — its own portrait from the codex, not a stand-in.
 - **Its den is an arena**: one walled room, no corridors and no side rooms, nothing on the floor but the lord and its two escorts. You come in at the south wall, it holds the middle, and the stairs are behind it — they do not open until it falls.
-- When a lord falls, **its hoard drops on the floor where it died** — its gear, **its egg** and its Ichor — there is no reward screen, and nothing is safe until you carry it out. The egg reaches your stores only if you walk out with it; die on the way up and it is in your satchel with the rest. (What each kind of kill pays: Items § What a kill drops.)
+- When a lord falls, **its hoard drops on the floor where it died** — its gear, **its egg** and its Ichor — there is no reward screen. Pick it up: the gear and the egg are yours from then on — walk out and they go into your stores, and die on the way up and the Kasha drags them home with you. Its Ichor is safe only once it is banked (at a checkpoint or on the walk out); die before that and the Kasha keeps it as its fare. (What each kind of kill pays: Items § What a kill drops.)
 - **A lord's moves are the full moves** — the area, the reach and whether they need to see you all come from the move itself, exactly as when you cast that line: a Ring 2 is a Ring 2, a Star that needs no sight needs none, a Line is aimed in a line. And when a lord aims, it aims from the cell of its body nearest you and counts you as one target, not as the cells you stand on. (2026-09-30)
 - 2026-09-30 — review fix F6-10: a lord keeps all four of its moves if you reload mid-fight — closing and reopening the tab in a den used to leave it swinging nothing.
 
@@ -74,8 +74,8 @@ Source of the public wiki page https://github.com/eccestanczyk/dfmc/wiki/Enemies
 - The egg is always the **Stage 1** of the line you killed. Kill a Thornhide and you get a Bristle egg.
 - Its grade is rolled on the floor you are on and never passes **Legendary** — breeding is the only way to anything above that.
 - **The egg lies on the floor where the thing died.** Walk over it to pick it up — it wears its own shell, coloured by its grade, and the bag names it ("Worn Bristle Egg") rather than calling it an egg.
-- It rides in your bag like anything else you found. **Carry it out and it goes into your inventory; die with it and it is in your satchel**, to be recovered with everything else you were holding — or lost with it.
-- **You hatch it in Geistburg: carry it out first.** Hatching is an inventory action, not a building, and it is yours from the start — but an egg in your bag cannot be hatched or broken down in the dungeon; until you walk out (a checkpoint's Return or the Homeward Orb), a death puts it in your satchel with everything else. In town the eggs you carried out sit under the **Eggs** tab of your inventory, with **Hatch All** for the pile and **Dismantle** for the ones you would rather turn into Ichor.
+- It rides in your bag like anything else you found. **Carry it out and it goes into your inventory; die with it and the Kasha drags it home with you**, into your stores with everything else in your bag.
+- **You hatch it in Geistburg: carry it out first.** Hatching is an inventory action, not a building, and it is yours from the start — but an egg in your bag cannot be hatched or broken down in the dungeon; it waits in your bag until you walk out (a checkpoint's Return or the Homeward Orb) or until a death, when the Kasha brings it home with everything else. In town the eggs you carried out sit under the **Eggs** tab of your inventory, with **Hatch All** for the pile and **Dismantle** for the ones you would rather turn into Ichor.
 - Hatch All runs one egg at a time and shows you each one. **Hold to fast-forward** through the ordinary ones — but an **Abyssal or better** egg always cracks at full pace, holding or not. You get one results window at the end.
 - **The Breeding Pens hatch nothing.** The building is the pens, and breeding is all it does — once the B40 lord has fallen and the Beastwarden is home.
 
@@ -83,4 +83,4 @@ Source of the public wiki page https://github.com/eccestanczyk/dfmc/wiki/Enemies
 - Once the Godforge on B100 falls, a second door opens in Geistburg: the Void Apex, twenty floors, V1 to V20.
 - Every creature there is a level-100 mutant, and any creature in the codex can appear. Their souls grow with depth — Worn on V1, Void by V19.
 - The ten lords return on the even floors, unmade: level 100, Void quality, each with its signature rule.
-- Checkpoints are V1, V5, V9, V13 and V17. Death, bodies and rescue work as in the main dungeon.
+- Checkpoints are V1, V5, V9, V13 and V17. Death works as in the main dungeon: the Kasha drags the fallen home and keeps the unbanked purse.
