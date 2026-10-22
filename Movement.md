@@ -80,6 +80,7 @@ The floor starts buried under drifting smoke. Walk toward a patch and it thins a
 
 ## Checkpoints and leaving
 - Every fifth floor is a checkpoint floor. Its stairs let you **return to Geistburg** with everything you carry; every other staircase only goes down.
+- **The floor above every lord's den is a checkpoint too** — B9, B19 and so on, and in the Void Apex every odd floor. Arriving there tells you which lord waits below, its stairs card names it again and offers the walk home, and going down refills your HP and SP before the fight. No lord is met without warning.
 - Reaching a checkpoint floor's open stairs registers it at the dungeon entrance (the green card is the moment). Coming back to it lands you in a quiet antechamber above the next floor — no enemies, the stairs ahead and the way out both open. Going down from there is a fresh floor.
 - The entrance opens on the **deepest checkpoint you have unlocked**, so the usual run needs no picking at all. Choose a shallower one any time you want to farm it; closing the panel forgets the choice.
 - Passing a checkpoint refills HP and SP and banks your Scrap and Ichor.
