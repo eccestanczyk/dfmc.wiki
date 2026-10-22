@@ -12,6 +12,8 @@ Every floor rolls **1–4 traps**. Floors **B1 to B9 also carry 3 guaranteed Hea
 
 While a trap's theatre plays, input is locked and your walk ends at the trap. The trap's name card is hidden until a second after the theatre finishes.
 
+**No trap asks before you step on it** — not one you can see, not a gift. Step on and it springs. Its banner names it and, under the name, says what it did — *Biting trap: the maw bites off 25% of max HP*, *Healing circle: gives back 50% of max HP* — and the combat log says the same. The numbers in that line are the game's own, so it never says what the trap does not do. Harmful ground — a glyph that would bite you, a harmful cloud, lava — still asks, under Settings › Confirm a harmful zone.
+
 **Every trap is painted on the floor**, sprung or not — and so is every pressure plate, lever and glyph — so your mon always walks over the top of one and is never hidden behind it, including anything on the row below you as you walk north. The only thing that covers you is a trap's own theatre, which is meant to: the maw really does close over you.
 
 ---
@@ -169,7 +171,7 @@ The danger is where you are going, not where you stepped.
 
 ![Gnawing Rot](../../play/assets/ui/trap/creep.webp)
 
-A plate of stone gone black and pitted, as if something has been eating it from underneath. It does not move. Step on it and the stone under you blackens into a churning void-black rot, each new tile eaten in at its edge as it spreads, that eats **6 % of max HP** from whatever stands in it at every action started there, and with every press it **grows one more tile** onto the floor beside it. Stand still and it bites and grows; walk and it fills the room behind you, four turns' worth, and then it is gone all at once.
+A plate of stone gone black and pitted, as if something has been eating it from underneath. It does not move. Step on it and the stone under you blackens into a churning void-black rot that eats **6 % of max HP** from whatever stands in it at every action started there, and with every press it **grows one more tile** onto the floor beside it. Stand still and it bites and grows; walk and it fills the room behind you, four turns' worth. Each new tile is eaten in at its edge over half a second or so, and tiles that come in the same press come one after another, never all at once. When its four turns run out it stops biting at once, and what is left on the floor rots away from the edge in, ring by ring, over a second and a half — it never just vanishes.
 
 The one trap that makes you move faster rather than more carefully.
 
@@ -288,7 +290,7 @@ On a floor with nothing left alive there is nothing to clone: the trap still fir
 
 ![Magan Trap](../../play/assets/ui/trap/eye_1.webp)
 
-A blinking eye set in the floor, a faint blood glow round it. Step on it and **every trap on the floor is revealed and armed** — including the ones you have not found. Markers only appear on cells you have actually seen, so nothing is painted into unexplored black.
+A blinking eye set in the floor, a faint blood glow round it. Step on it and **every trap on the floor is revealed and armed** — including the ones you have not found. They appear the moment the eye opens over you, not before: while it rises they stay hidden, as they were. Markers only appear on cells you have actually seen, so nothing is painted into unexplored black.
 
 The eye blinks on a three-second cycle — two seconds wide open, then a third of a second each on half-shut, almost shut and half-shut again.
 

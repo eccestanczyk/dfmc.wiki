@@ -157,7 +157,7 @@ None of these changes what happens — only how fast you see it, and what the ga
 - **Click / tap-to-move pathing** — click a far tile and you walk there at once; on touch, tap it to see the route and tap it again to walk. The route never crosses a trap you know about. Off, a far tap takes one step toward it.
 - **Remember last target** — an ability opens aimed at the last enemy you used one on, while it lives and you can see it.
 - **Tutorial hints** — All shows a hint until you have done what it teaches; New only shows each one once; Off hides them. **Reset hints** shows them all again.
-- **Confirm a revealed trap / a harmful zone** — the game asks before you step onto a trap you know of, a glyph that would bite you, fire, a harmful cloud or lava. A gift you know of asks too, because stepping on spends it, and the question says so. Walking on inside a cloud you are already in does not ask again.
+- **Confirm a harmful zone** — the game asks before you step into a glyph that would bite you, fire, a harmful cloud or lava. Walking on inside a cloud you are already in does not ask again. A trap never asks, not even one you can see: step on and it springs, and its banner says what it did (the old *Confirm a revealed trap* setting is gone).
 - **Confirm leaving the floor** — the stairs ask before you go down and tell you how much loot is still lying where you have been. Off, you go straight down.
 - **Confirm the last of a stack** — off unless you turn it on: asks before you use your last one of an item.
 - **Low-HP warning** — at or under this share of your HP your portrait bleeds and a walk to a tapped tile will not start.
