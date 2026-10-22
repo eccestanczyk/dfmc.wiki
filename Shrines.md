@@ -2,9 +2,9 @@
 
 An altar that wants something. About one floor in two, somewhere inside a room, a shrine stands on the floor. It blocks the way like a spire, nothing can attack it, and it asks for **one specific item**.
 
-Walk up to it — any of the eight cells round it — and the context button reads **Offer Potion** (or whatever it wants). Press it and the altar takes one of that item out of your bag and drops its hoard at its foot; walk onto the hoard to pick it up like any drop. Offering costs your action, so the enemies move after it.
+Walk up to it — any of the eight cells round it — and the context button reads **Offer Potion** (or whatever it wants). Press it and the altar's window opens: its picture and its words, what it asks (and how many you carry), what it pays, and two buttons, **Offer** and **Leave**. Opening the window is free. **Offer** — or the same key again — gives it the thing: the altar takes one of that item out of your bag and drops its hoard at its foot; walk onto the hoard to pick it up like any drop. Offering costs your action, so the enemies move after it. **Leave** (or Esc) walks away and costs nothing. Every altar opens the same window, the pact altars and each of the Cradling Ribs included.
 
-Press with nothing to give and it tells you what it wants, for free. Hover it to read what it wants and what it says. Once it has been given it goes cold and dark, keeps nothing more for you, and still stands in the way.
+With nothing to give, the window says so — what it wants, and that you carry none — and its Offer stays dark. Hover it to read what it wants and what it says. Once it has been given it goes cold and dark, keeps nothing more for you, and still stands in the way.
 
 What each shrine pays is decided the moment the floor is laid, so a reload never loses it.
 
