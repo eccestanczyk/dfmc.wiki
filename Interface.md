@@ -151,6 +151,7 @@ On a gamepad, A advances a scene and B or Start skips it; the stick does nothing
 - **Frame-rate cap** — 30, 60 (the default), 120 or Uncapped: the most frames a second the world is drawn. Lower saves a phone's battery.
 - **Battery saver** — one switch for 30 frames a second, no particles, low decoration, no idle animation and a lower render resolution. Turn it off and every one of those settings is back as you left it.
 - **Pause rendering when idle** (on by default) — after 10 seconds with no key, click or touch and nothing on the board moving, the game stops redrawing it. Any input starts it again at once; a scene or a turn never pauses.
+- **Credits** — the last row: *Open* lists every music track or sound used under a credit licence (Creative Commons Attribution 4.0), one line each, with its title, author and source. Close or Esc goes back to Settings. Today every sound is public domain or made for the game, so it says no credit is needed yet ([Audio](Audio)).
 
 ## Gameplay
 None of these changes what happens — only how fast you see it, and what the game stops or asks before you act.

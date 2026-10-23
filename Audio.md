@@ -55,6 +55,11 @@ gravel clip for a deeper one of the same kind), and a build with any sound over 
 ## Where the sounds come from
 
 Sourced sounds are CC0 (Kenney, OpenGameArt); the whole library the game can draw on is the [AFX Bank](AFX-Bank).
+Every file the game plays must be free to use commercially and ask at most a credit: public domain (CC0), or
+Creative Commons Attribution 4.0 with its credit line. Anything not for commercial use, no-edits, share-alike or paid
+is refused by the build, and so is a CC BY track with no credit. The credit lines are listed under
+**Settings › System › Credits**, built from the same table, so a credited song can never ship without its line. Today
+every sourced sound is CC0, so the screen says no credit is needed yet; the effect library stays CC0 only.
 Every recorded sound is Ogg Vorbis, which Apple's browsers play from iOS / iPadOS 18.4 and macOS 15.4. On an older
 iPhone or Mac the game still makes sound — each effect falls back to its synthesised stand-in, an ability plays the
 shared ability sound, the music its stand-in tone, and the creature cries are synthesised anyway — only the recordings themselves are missing.
