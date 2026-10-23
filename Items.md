@@ -2,7 +2,7 @@
 
 A thrown Dart flies as itself, point first, to whatever it hits: pick a target, the dart flies, the hit lands, then the enemies take their turn. Aiming at an empty cell cancels the throw and keeps the Dart.
 
-Walk onto an item to take it; the message names it — "Potion acquired", "Worn Weapon acquired", "7 Ichor acquired".
+Walk onto an item to take it; a line right above your ability buttons names it, with its picture — "Potion acquired", "Worn Weapon acquired", "7 Ichor acquired".
 
 **A Potion at full health and an Ether at full ether will not be drunk.** The game says which one is already full and refuses; the vial stays in your bag and the turn is not spent. The same goes for a Panacea with nothing afflicting you, Bile Salts with a clear head, a Bone Whistle with no mine buried, and any aimed item with nothing to act on.
 
@@ -50,7 +50,7 @@ Source of the public wiki page https://github.com/eccestanczyk/dfmc/wiki/Items. 
 
 ## Shapes you throw
 Four items hit a whole shape of cells at once. The aim draws the shape before you commit, walls are never part of it, and none of them ever touches you.
-- **Carrion Heart** — a heart still warm, bound in wire. Cast at your feet: every enemy standing exactly **two cells** from you — the ring just past arm's reach — lunges one cell toward you, all at once. Two bound for the same cell collide and both are hurt. No enemy in the ring, and you keep it.
+- **Carrion Heart** — a heart still warm, bound in wire. Cast at your feet: every enemy standing exactly **two cells** from you — the ring just past arm's reach — lunges one cell toward you, all at once. Two bound for the same cell collide and both are hurt. No enemy in the ring, and you keep it. Its icon still beats, slow, wherever you see it.
 - **Widow's Star** — a fist of blackened iron spines. Lob it two to four cells, over whatever stands between: it bursts in **eight rays**, two cells along every axis and every diagonal, and everything in them is hit.
 - **Cairnstone** — a stone pried from a barrow-cairn. Hurled up to three cells, it splits a **3x3 block**; everything in it is hit and cracked open, taking more damage for three turns (-20% Defense).
 - **Bile Fang** — a wyrm's fang with the bile-sac still full. Bite it open facing a cell beside you and the bile fans out in a **cone**: that cell, three past it, five past those.

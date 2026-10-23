@@ -92,7 +92,11 @@ Bottom-left: HP, SP and an XP strip that fills toward the next level, with the m
 ## Quickslots
 In the bag, open an item's window and press **Slot** to put it on a quickslot; once slotted its tile shows the key in its top-left corner, and the window's button reads **Unslot [7]** to take it off.
 - Slots 5–12 on the action bar hold items. In the bag, press **Slot** on an item and a window shows all twelve slots — pick where it goes (a taken slot is swapped out). Press the key that then shows on the button to take it off. Keys 5 and 6 are the first row; 7 8 9 0 - = add a second, smaller row of six.
-- A slot keeps its item's icon greyed when you run out.
+- A slot keeps its item's icon when you run out — wholly grey and still (a potion stops bubbling) until you carry one again.
+- The item fills its slot; the key sits in the top-left corner and the count in the bottom-right, small, clear of the item itself.
+
+## Picking things up
+When you walk onto something and take it, a short line names it — with its picture — right above your ability buttons, and fades after a couple of seconds. What a beaten enemy drops is not announced: the pieces lie on the floor where it fell (the Message log key still lists them).
 
 ## Loading
 The game opens on a loading screen and shows one on every floor arrival — the gold alchemical circle turning over the floor's name — until everything on the other side has loaded. The circle keeps turning even while the game is at its busiest loading in, so a still ring means something is wrong rather than something is slow.
@@ -218,7 +222,7 @@ Where the pieces of the screen sit and how much of each shows. None of it change
 - **Party panel** — your beast's portrait and bars, bottom left. **HP bars only** hides the portrait (click the bars for the stat sheet); **Hidden** hides the bars too, while its statuses still show — on a phone the portrait stays, as your way into the sheet. In the dungeon **C** opens the stat sheet whatever this is set to (Settings → Controls can move it, and the log's M too).
 - **Safe-area padding** — keeps the HUD clear of a notch or rounded corners. **Device** uses what your screen reports; a number puts that much room on every side instead.
 - **Keyword glossary links** (on) — a status or a kind of ground named in a card or an ability's sheet is underlined (Bleed, Sleep, Held fast, Lava, Mire…): tap it, click it or rest the mouse on it to read what it does. It works in a card you have pinned or a sheet you are holding open; a card that only shows while you point at something closes as you move onto the word.
-- **Pickup toasts** — the line when you pick something up: **Compact** (the usual) names it, **Full** adds what it does, **Off** says nothing. A Full line is never cut short however long it runs, and it sits below the top of the screen, never over the map or its buttons.
+- **Pickup toasts** — the line when you pick something up, right above your ability buttons with the thing's picture: **Compact** (the usual) names it, **Full** adds what it does, **Off** says nothing. A Full line is never cut short however long it runs, and it never covers a button.
 - **Level-up / evolution popups** — **Popup** plays the scene of your beast taking its next form; **Log only** changes it with a sound and a line. A level gained is always just a line.
 
 ## Display
