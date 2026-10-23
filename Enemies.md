@@ -35,7 +35,8 @@ Source of the public wiki page https://github.com/eccestanczyk/dfmc/wiki/Enemies
 
 ## Floor effects
 - A floor can carry a **floor effect**: a rule that applies to every enemy standing on it. The badges to the left of the minimap tell you which ones are in force, and hovering or tapping one names it.
-- **Diaphanous Miasma** hangs over **B0 to B5** — the Halls of beginning included: *Enemies have 30% less all stats.* Every enemy there is built with 70% of its hit points, attack, defence and speed. The first floors were harder than they were meant to be, and this is the thinning. You can see it: a thin bruise-violet haze drifting over the halls, which your light thins and which parts around your mon.
+- **Diaphanous Miasma** hangs over **B0 to B9** — from the Halls of beginning to the door of the first lord's den: *Enemies have 30% less all stats.* Every enemy there is built with 70% of its hit points, attack, defence and speed. The first floors were harder than they were meant to be, and this is the thinning. You can see it: a thin bruise-violet haze drifting over the halls, which your light thins and which parts around your mon.
+- It used to end at B5, and B6 was a wall: measured over 200 fights a floor, a mon on its first trip down with no gear died in 2–3 of every 100 fights on B5 and in more than half of them on B6 and B7. With the miasma down to B9 it dies in about 1 fight in 10 there. B10, the Alpha's Den, is the first floor whose enemies keep everything.
 - It reaches everything the floor spawns, monster houses and summoned clones included, and it lands after the mutant roll — a mutant on B3 is a mutant the miasma has thinned. It never touches you.
 
 ## Breeding passes moves down
