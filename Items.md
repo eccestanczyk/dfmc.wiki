@@ -65,6 +65,25 @@ A mine is a trap you bury yourself. Aim it at a cell you can see, one or two awa
 - **In your bag** each looks like what it is: the Bloat a mottled grey-green belly tied off at both ends with gut, the Cyst a black ball webbed with red veins, the Sac a torn, dripping gall bladder, and the Whistle a hollow bone tube with a mouthpiece, three finger holes and a gut cord — not to be mistaken for the stairs key.
 - **A blast does not know whose it is.** Your own ground — the spikes, the hex, the pitch, the Puffball's cloud — never bites you; a mine does. Bury it ahead of you, not under your feet, and stand back before you blow the whistle.
 
+## Fire, and grounds that react
+Lay one ground over another and some pairs **react** — the moment the second one lands, on the cells they share, once. Whoever laid the second ground owns what it makes; a burst is a blast and catches everyone in it, you included.
+- **Gallows Tallow** — fat rendered from a hanged man, packed round a wick of gut and lit before it is cast. Thrown up to two cells ahead, over walls, it sets the five-cell cross **burning: 8 % of the health a turn** of whatever stands in it, for **four turns**. It never burns you.
+- **Burning Pebble** — a pebble of pyre-slag that never cooled. Thrown at a cell you can see up to three away, that one cell **burns for three turns, 10 % of the health a turn**. Cheap, and the spark for everything below.
+- **What reacts:**
+  - Spore cloud + fire — **the spore flashes**: everyone anywhere in the cloud takes a burst of up to 15 % of their health (less as the cloud thins). The cloud is gone; the fire burns on.
+  - Grave Pitch + fire — **the pitch takes fire**: the whole pitch becomes burning ground, 10 % a turn for **four turns**, and lets go of whoever it held.
+  - Spined Carapace + fire — **the briar flares**: everyone on the briar takes 12 % at once; the briar is gone.
+  - A buried mine + fire — **the sac cooks**: it bursts at once, as if stepped on. A kill is still yours.
+  - Marrow Spikes + rot (Hex of Rot) — **Gangrene**: the shared cells bleed 10 % a turn for four turns, a bleed no cleanse lifts — only a Panacea.
+  - Grave Pitch + Marrow Spikes — **the impaling mire**: it holds for four turns, and every struggle to get free costs 8 % of the health. Standing still costs nothing.
+  - Glyph of Warding + rot — they cancel: the shared cells go bare.
+  - Spore cloud + rot — **the spore blooms**: the cloud is thick again and lasts five more turns.
+  - Glyph of Warding + fire — the ward smothers the fire under it.
+- **The Gnawing Rot is rot, not fire** — it reacts with nothing.
+- **Fires stack.** Two fires on one cell burn hotter: the strongest bites in full, every other at half, and each keeps its own clock. A cell two fires deep glows with a ring of embers, three or more with a fuller, faster one.
+- **Against a lord, an item's share of health is a quarter.** Every item that burns, bleeds or bursts for a share of health — these two, the glyphs, the clouds, the mines, the Ember Vial, a reaction — does a quarter of its number to a lord.
+- **In your bag** the Tallow is a lump of gallows fat bound in a noose with its wick alight, the Pebble a black lump of slag split by glowing cracks.
+
 ## Confusion — when the choosing is taken from you
 A confused creature does not choose. Whatever it tries, each of its actions is replaced by a **stumble**: a step to any cell it can walk to, or a **blind cast** of any move it has ready, aimed any which way — which may still land on whoever stands that way. Walled in with nothing ready, it stands and reels. The only action that goes where it is aimed is a **cure**. It wears off on its own, counted in the creature's own actions; your chip beside the health bar counts them.
 - **Moonstruck Eye** — an eye cut from a moon-mad hermit, swollen and grey, kept wet in a fold of its own lid. Hurl it at one enemy you can see, up to three cells off; it bursts, and whatever it splashes sees what he saw — **confused for two turns**. Aimed at bare ground it is refused and kept.
