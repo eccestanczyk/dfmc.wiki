@@ -326,6 +326,10 @@ A mine or a snare laid over a spent circle, or over a trap the dungeon hid there
 
 Sprung, it wears the same spent grey circle as every other trap, with its rune still in it.
 
+## Fuses
+
+A fuse is a mine with a clock (see Items: *Fuses: mines with a clock*): the same dark sac with its rune, named on the tile — **Swollen Tick**, **Spoiled Liver**, **Grave-gas Caul**, **Mandrake Root** — and the turns it has left drawn small beside it. It is **not** a plate: nothing that walks onto it, or is shoved, pulled or swapped onto it, sets it off, and whatever stands on it when it reaches zero is simply caught in the burst. Only its clock, the **Bone Whistle** and **fire** set it off. (2026-10-22)
+
 - 2026-09-30 — review fix F6-50, R17 P4.14-03, F6-49: a damaging burst (and burning ground) wakes a sleeping enemy it hurts, as the Meteor trap always did — waking costs it its next move; a training dummy on the bench stops at 1 HP under mines and traps like under blows; and gear **Status resistance** now rolls against a mine's, a snare's, the Slow trap's and a glyph's status as well as against enemy moves.
 
 On the test bench (`/dungeon-test`) the mines lie armed on their own row, one clear cell apart and one clear line under the traps, like every other one-tile thing on the table.

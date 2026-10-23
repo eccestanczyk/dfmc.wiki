@@ -4,7 +4,7 @@ A thrown Dart flies as itself, point first, to whatever it hits: pick a target, 
 
 Walk onto an item to take it; a line right above your ability buttons names it, with its picture — "Potion acquired", "Worn Weapon acquired", "7 Ichor acquired".
 
-**A Potion at full health and an Ether at full ether will not be drunk.** The game says which one is already full and refuses; the vial stays in your bag and the turn is not spent. The same goes for a Panacea with nothing afflicting you, Bile Salts with a clear head, a Bone Whistle with no mine buried, and any aimed item with nothing to act on.
+**A Potion at full health and an Ether at full ether will not be drunk.** The game says which one is already full and refuses; the vial stays in your bag and the turn is not spent. The same goes for a Panacea with nothing afflicting you, Bile Salts with a clear head, a Bone Whistle with no mine or fuse buried, and any aimed item with nothing to act on.
 
 **Every bottle bubbles.** The Potion, the Panacea, the Ether, the Ember Vial and the Frost Vial show bubbles rising in their liquid wherever the icon is — the bag, the quickslots, the floor, the bank — and the bubbles are the colour of what the bottle does: blood red for the Potion, ember orange, ether blue, ice, and violet for the Panacea, which now wears a plain purple vial instead of a bare gem.
 
@@ -61,9 +61,16 @@ A mine is a trap you bury yourself. Aim it at a cell you can see, one or two awa
 - **Corpse Bloat** — a drowned thing's belly, swollen tight with corpse-gas and tied off with gut. It bursts for **30 % of the health** of everything within a cell. Its rune is the burning **ᚲ Kenaz**, in ember orange.
 - **Black Cyst** — a cyst cut from a gloomcap-fed carcass, black and taut with spore. Everything within a cell **bleeds** 6 % of its health a turn for three turns. Blood red, **ᛏ Tiwaz**.
 - **Gall Sac** — a gall torn whole from something that died of what it ate, still tight with bile. Everything within a cell is soaked and **rots**: it takes 25 % more damage for three turns. Rot green, **ᛗ Mannaz**.
-- **Bone Whistle** — a hollow length of vertebra whittled to a mouthpiece. Blow it and **every mine you have buried that has not gone off bursts at once**, wherever it lies on the floor — each exactly as if something had stepped on it. With no mine armed the whistle is refused and stays in your bag; it is spent when it sounds.
+- **Bone Whistle** — a hollow length of vertebra whittled to a mouthpiece. Blow it and **every mine you have buried that has not gone off bursts at once**, wherever it lies on the floor — each exactly as if something had stepped on it. Every fuse still burning bursts with them, early (below). With no mine or fuse armed the whistle is refused and stays in your bag; it is spent when it sounds.
 - **In your bag** each looks like what it is: the Bloat a mottled grey-green belly tied off at both ends with gut, the Cyst a black ball webbed with red veins, the Sac a torn, dripping gall bladder, and the Whistle a hollow bone tube with a mouthpiece, three finger holes and a gut cord — not to be mistaken for the stairs key.
 - **A blast does not know whose it is.** Your own ground — the spikes, the hex, the pitch, the Puffball's cloud — never bites you; a mine does. Bury it ahead of you, not under your feet, and stand back before you blow the whistle.
+
+## Fuses: mines with a clock
+A fuse is buried like a mine — aimed at a cell you can see, one or two away, the same dark sac with the rune of what it will do — but **nothing that walks onto it, or is shoved, pulled or swapped onto it, sets it off**. It burns for a number of turns, drawn small beside the sac and counting down whatever you do, and at zero it bursts on **everything within its reach**, you included if you are still that close, whether or not anything stands on it. A mine waits for a body; a fuse waits for a moment, and the game of it is being elsewhere — or having the pack there — when it goes. Only three things set one off: its own clock, the **Bone Whistle**, which bursts it early, and **fire**, which cooks it at once. Each burning fuse shows on your strip, counting down; it ticks wetly at every turn.
+- **Swollen Tick** — a grave-tick fed to the size of a fist and set down still drinking. **Two turns**, then it splits: **35 % of the health** of everything within a cell. The Bloat you can set and walk away from.
+- **Spoiled Liver** — a liver cut warm from a carcass and left to spoil in its own bile. **Three turns**, then it bursts, and everything within a cell is soaked and **rots**: it takes 30 % more damage for three turns. The Gall Sac on a clock, for the moment the pack arrives.
+- **Grave-gas Caul** — a birth-caul stretched over a bellyful of grave-gas. **Four turns**, then it lets go over **two cells** all round: 20 % of the health of everything there. The room you must leave, and the only two-cell burst in the bag.
+- **Mandrake Root** — a root of the vine that grows out of buried men, still shaped like one. **Two turns**, then it shrieks and roots: everything within a cell is **held fast for three tries to walk** — a hold is spent by trying to move, as a snare's is, and striking in place is free. The snare you set ahead of time and lure into.
 
 ## Fire, and grounds that react
 Lay one ground over another and some pairs **react** — the moment the second one lands, on the cells they share, once. Whoever laid the second ground owns what it makes; a burst is a blast and catches everyone in it, you included.
@@ -73,7 +80,7 @@ Lay one ground over another and some pairs **react** — the moment the second o
   - Spore cloud + fire — **the spore flashes**: everyone anywhere in the cloud takes a burst of up to 15 % of their health (less as the cloud thins). The cloud is gone; the fire burns on.
   - Grave Pitch + fire — **the pitch takes fire**: the whole pitch becomes burning ground, 10 % a turn for **four turns**, and lets go of whoever it held.
   - Spined Carapace + fire — **the briar flares**: everyone on the briar takes 12 % at once; the briar is gone.
-  - A buried mine + fire — **the sac cooks**: it bursts at once, as if stepped on. A kill is still yours.
+  - A buried mine or a burning fuse + fire — **the sac cooks**: it bursts at once, as if stepped on, whatever a fuse's clock says. A kill is still yours.
   - Marrow Spikes + rot (Hex of Rot) — **Gangrene**: the shared cells bleed 10 % a turn for four turns, a bleed no cleanse lifts — only a Panacea.
   - Grave Pitch + Marrow Spikes — **the impaling mire**: it holds for four turns, and every struggle to get free costs 8 % of the health. Standing still costs nothing.
   - Glyph of Warding + rot — they cancel: the shared cells go bare.
@@ -81,7 +88,7 @@ Lay one ground over another and some pairs **react** — the moment the second o
   - Glyph of Warding + fire — the ward smothers the fire under it.
 - **The Gnawing Rot is rot, not fire** — it reacts with nothing.
 - **Fires stack.** Two fires on one cell burn hotter: the strongest bites in full, every other at half, and each keeps its own clock. A cell two fires deep glows with a ring of embers, three or more with a fuller, faster one.
-- **Against a lord, an item's share of health is a quarter.** Every item that burns, bleeds or bursts for a share of health — these two, the glyphs, the clouds, the mines, the Ember Vial, a reaction — does a quarter of its number to a lord.
+- **Against a lord, an item's share of health is a quarter.** Every item that burns, bleeds or bursts for a share of health — these two, the glyphs, the clouds, the mines, the fuses, the Ember Vial, a reaction — does a quarter of its number to a lord.
 - **In your bag** the Tallow is a lump of gallows fat bound in a noose with its wick alight, the Pebble a black lump of slag split by glowing cracks.
 
 ## Confusion — when the choosing is taken from you
