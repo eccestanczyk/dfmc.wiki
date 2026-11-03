@@ -127,6 +127,7 @@ When a scene plays, the rest of the interface hides and a dialogue box sits at t
 
 On a gamepad, A advances a scene and B or Start skips it; the stick does nothing under a scene. Any button dismisses a card (the death card, the cleared card), and in the starter chamber A asks and then binds, B backs out — the chamber says so under its buttons on a pad. The stairs card answers A descend, B stay; the town portal's card answers A return to Geistburg, B stay; and on a pad their buttons and hints show those letters instead of keys. X answers no card.
 - A bruise-violet miasma runs along Geistburg's castle edges — south, east and west, and around the west walkway — so the city floats on it rather than on any ground you can reach. The game draws it by default; the classic renderer (`?render=dom`, kept as the fallback for a browser without WebGL and as a safety switch) shows the castle without it.
+- The miasma, in the town and over the halls, is drawn the way the shader site it was learnt from draws its own: at half a screen pixel, scaled up (it is soft, so nothing is lost), and redrawn ten times a second — measured, a step at ten a second changes the picture no more than one at thirty. On a phone it now does about a thirteenth of the work it did.
 
 ## Traps and the interact button
 - A revealed trap tells you what it is: hover it with the mouse, or stand on it, and its name appears with **(active)** or **(inactive)** underneath — active means it can still spring, inactive means it is spent.
