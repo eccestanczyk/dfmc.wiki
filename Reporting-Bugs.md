@@ -9,6 +9,7 @@ Pick a kind, write what happened, press **Send**. You see "Sent. Thank you." and
 You do not have to describe any of this — it is attached for you:
 
 - **Which build you were on**: the live game, the dev build or the test bench. (The bench keeps its own save: nothing you do on the practice level — including its 9999 Scrap — touches your game. A lord's floor there, B10, B20 and on, is the lord's real den, still in the bench's own save.)
+- **The test bench is six small floors**, one per kind of thing, each the size of a dungeon floor: B1 Traps · B2 Ground (glyph and trap ground, the Gasping Lung, the Barrow Cairn) · B3 Consumables (with the mines and fuses) · B4 Places (terrain, the standing effigies and totem, the shrines) · B5 Gates (the keys, plates, levers and the locked door) · B6 Loot (gear, remains, currency, an egg, the loot quarries). Three training dummies stand on every one. The stairs walk them in turn. A link opens any of them: `/dungeon-test/?bench=consumables` (or `?bench=3`), and `/dungeon-test/?room=traps.spring` puts you right beside one thing — the row's name, a dot, the thing's name.
 - **Where you were**: floor, gate, your mon and its level and HP, your position, whether auto-walk was running, how many enemies were alive.
 - **How you were playing**: input mode, viewport size, pixel ratio, browser.
 - **The last 40 messages** from the in-game log, and **the last 20 errors** the page recorded.
