@@ -215,7 +215,7 @@ A **Gullet Worm** (see Items) opens the same throat under you on purpose — the
 
 ![Lashing Tongue](../../play/assets/ui/trap/spring.webp)
 
-A long barbed tongue lolling out of a lipped slit of a mouth in the floor — wet, grooved, hooked with bone along both edges — lying straight with **its tip pointing the way it throws**. Step on it and it lashes out and flings you **4 cells** in that fixed direction. A wall or a body stops you short, unhurt. Whatever is where you land, you land on: an item is picked up, a glyph bites, a plate is pressed, a trap springs. What you land on shows itself when you land, not while you are still in the air.
+A demon's mouth open in the floor, a ring of yellowed teeth around a black throat, and out of it one long wet tongue — grooved, rough, hooked with bone along both edges — lying straight with **its forked tip pointing the way it throws**. Step on it and it lashes out and flings you **4 cells** in that fixed direction. A wall or a body stops you short, unhurt. Whatever is where you land, you land on: an item is picked up, a glyph bites, a plate is pressed, a trap springs. What you land on shows itself when you land, not while you are still in the air.
 
 A revealed one shows you where it throws. A hidden one is a gamble twice over — the throw, and the landing.
 
