@@ -74,8 +74,9 @@ A fuse is buried like a mine — aimed at a cell you can see, one or two away, t
 
 ## Fire, and grounds that react
 Lay one ground over another and some pairs **react** — the moment the second one lands, on the cells they share, once. Whoever laid the second ground owns what it makes; a burst is a blast and catches everyone in it, you included.
-- **Gallows Tallow** — fat rendered from a hanged man, packed round a wick of gut and lit before it is cast. Thrown up to two cells ahead, over walls, it sets the five-cell cross **burning: 8 % of the health a turn** of whatever stands in it, for **four turns**. It never burns you.
-- **Burning Pebble** — a pebble of pyre-slag that never cooled. Thrown at a cell you can see up to three away, that one cell **burns for three turns, 10 % of the health a turn**. Cheap, and the spark for everything below.
+- **Gallows Tallow** — fat rendered from a hanged man, packed round a wick of gut and lit before it is cast. Thrown up to two cells ahead, over walls, it sets the five-cell cross **burning: 8 % of the health a turn** of whatever stands in it, for **four turns**. It never burns you. Its wick is alight wherever you see it, on the floor and in your bag.
+- **Burning Pebble** — a pebble of pyre-slag that never cooled. Thrown at a cell you can see up to three away, that one cell **burns for three turns, 10 % of the health a turn**. Cheap, and the spark for everything below. Its cracks glow and fade like embers.
+- **The Kasha's cart** burns too: live flames over its load of bones, for as long as the cart stands. With **Reduce motion** or **Battery saver** on, all three hold still.
 - **What reacts:**
   - Spore cloud + fire — **the spore flashes**: everyone anywhere in the cloud takes a burst of up to 15 % of their health (less as the cloud thins). The cloud is gone; the fire burns on.
   - Grave Pitch + fire — **the pitch takes fire**: the whole pitch becomes burning ground, 10 % a turn for **four turns**, and lets go of whoever it held.
