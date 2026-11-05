@@ -2,6 +2,14 @@
 
 Player-facing rules for the DFMC games (Herumon Tower and the mystery dungeon).
 
+## Getting the Dungeon
+
+The Dungeon is moving off the website and onto your PC: a download (Windows, 64-bit) that holds the whole game, every picture and sound on your own machine, and keeps your saves as files in your user folder (`%APPDATA%\herumon-dungeon-shell\saves`). Unzip it anywhere and run **HerumonDungeon.exe**. Nothing installs; Windows may warn that the program is unsigned. Steam comes later.
+
+**Bring your beasts with you.** The web page and the download keep separate saves. Before the page goes: in the web game open **Settings › System › Export save** — a small file downloads — then in the download open **Settings › System › Import save** and pick that file. While you have a beast on the web page, its first screen tells you so.
+
+Bug reports still work from the download: the button sends them the same way, marked as coming from the download.
+
 - [[Movement]] — dungeon movement and auto-walk
 - [[Interface]] — screen corners, minimap, bug reports
 - [[Enemies]] — the roster, monster houses and mutants
