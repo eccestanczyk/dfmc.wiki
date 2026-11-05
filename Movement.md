@@ -18,7 +18,7 @@ Source of the public wiki page https://github.com/eccestanczyk/dfmc/wiki/Movemen
 - And nothing is ever drawn over one: the walls lie flat and every creature stands in front of them, but a head, a crest or a lunge that reaches into a wall stops at the wall's edge. Health bars and status icons are not cut.
 
 ## Auto-walk
-1. **Trigger.** **With a mouse, click a floor tile more than one step away and you walk there at once** — one click, in the dungeon, the starter chamber and town alike. The arrows stay on every tile still to cross, the destination outlined, until you arrive. **On touch**, the first tap previews the route and a second tap on the same tile walks it — a finger mis-taps, and the preview is the check. From the map overlay: pick a tile, then tap it again (or press Walk).
+1. **Trigger.** **With a mouse, click a floor tile more than one step away and you walk there at once** — one click, in the dungeon, the starter chamber and town alike. The arrows stay on every tile still to cross, the destination outlined, until you arrive. **On touch**, the first tap previews the route and a second tap on the same tile walks it — a finger mis-taps, and the preview is the check. From the map overlay: pick a tile, then tap it again (or press Walk). **One exception, on both pointers:** a click on a *thing* — a lever, a locked door, an effigy, a shrine, the stairs, the portal — first plots the walk and names what it will do, and the second click walks there and does it (see Interface › the interact button). The floor keeps its one click.
 2. **Where you can go.** Any *revealed* tile, in any room. Destination and every tile on the route must have been seen; unrevealed tiles refuse ("Unexplored — walk there first"). There is no same-room restriction (dropped 2026-09-09). The fog is the only limit.
 
 ### Stone and rubble
@@ -46,7 +46,7 @@ The floor starts buried under drifting smoke. Walk toward a patch and it thins a
 
 ## Tap-to-move (one step)
 - Tapping an adjacent tile moves one step immediately, no preview.
-- Tapping your own tile: touch = Wait; mouse click does nothing (Space waits).
+- Tapping your own tile: touch = Wait; mouse click does nothing (Space waits) — unless you stand on open stairs, the town portal or a lever, where the click is the press (the card opens, the lever is thrown).
 - Walking into a wall does nothing: no step, no turn spent, no step sound — one dull thud per press. It does turn you, though: there is no separate turn key, and a blink that names no cell (the six Self blinks) goes the way you last tried to move.
 
 ## Stairs and leaving
