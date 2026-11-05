@@ -30,7 +30,7 @@ Source of the public wiki page https://github.com/eccestanczyk/dfmc/wiki/Enemies
 - A mutant is one soul grade stronger than its kin: more Attack, Defense and HP, the same Speed.
 - Killing one always drops a piece of gear, rolled a grade band above the floor (the same edge boss loot gets), and pays double Ichor.
 - Bosses, boss escorts and summon-trap clones are never mutants, and none appear on B0.
-- **One more may be lying in wait as a heap of stones**: the Barrow Cairn (see Sleeping enemies) is always a mutant, so a floor from B3 down carries about one extra mutant in five.
+- **One more may be lying in wait as a heap of stones**: the Barrow Cairn (see Sleeping enemies) is always a mutant, so a floor from B3 down carries about one extra mutant in five; and from B4 a **false stairs** (see False stairs) is one more, on about one floor in seven.
 - In the Void Apex an ambush's clones are what everything else there is: level-100 mutants at the floor's soul grade, paying like one.
 
 ## Floor effects
@@ -65,6 +65,12 @@ Source of the public wiki page https://github.com/eccestanczyk/dfmc/wiki/Enemies
 - From B3 down, about one floor in five hides a **Barrow Cairn**: a grey heap of stones in a room that is really a sleeping **mutant**. It looks like any pile — no "z", no health bar, "Barrow Cairn" on the label, nothing on the minimap or the turn bar, and Inspect only says it is quiet.
 - It wakes exactly as any sleeper does: stand beside it and it may stir, hit it and it always does, a Gasping Lung's breath wakes it too. When it stands up the stones burst in a puff, the log says *The cairn stands.*, and the creature is what it was all along — a mutant, one soul grade above its kin, dropping gear and double Ichor when it falls.
 - It never holds a floor's key, never lies in the start room, the monster house or on a room's edge, and never on a floor where the stairs wait for every kill.
+
+## False stairs
+- From B4 down, about one floor in seven has **a second staircase that is not one**: a sleeping **mutant** standing in a room as a stairwell. It looks exactly like the real stairs — the same stone, sealed while they are sealed and open once they open, the same name on hover, the same words on Inspect, no "z", no health bar, nothing on the turn bar.
+- **Step onto any of the eight squares around it and it stands up** — every time, no chance about it. The log says *The stairs stand up.*, and it is what it was all along: a mutant, one soul grade above its kin, dropping gear and double Ichor when it falls. Hit it from beside it and it wakes the same way, with the sleeper's 20% extra damage on that first blow.
+- **Hit it from two squares away or more and the illusion breaks**: a move or a thrown item, as long as it is your own blow. The log says *The stairs were never there.*, it is gone, and it costs you nothing — and pays nothing: no Ichor, no drop, no kill. A mine or burning ground does not break it; they wake it, like any sleeper.
+- It never holds a floor's key, never stands in the start room, in the real stairs' room, in the monster house or on a room's edge, and never on a floor where the stairs wait for every kill. A floor has at most one.
 
 ## The order of a turn
 - A creature's speed is its Speed grade read in three bands, and its codex card prints the one the game uses: **50 energy per tick** at grade 1 (acts every other turn), **100** at grades 2–8 (once per turn), **200** at grades 9–10 (twice per turn). 100 energy is one action.

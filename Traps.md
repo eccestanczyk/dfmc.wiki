@@ -350,6 +350,10 @@ Break it like a stone spire — hit it, it darkens as it weakens, and it bursts 
 - **Breaks into**: rubble, with the spire's Scrap chance
 - **Bench**: the Hazards row, with a dummy standing in its breath
 
+## False stairs
+
+Not a trap either, though it works like one: a second stairwell, sealed or open like the real one, that is really a sleeping creature, from B4 down. Step beside it and it stands up; hit it from two squares away and it was never there. See [Enemies](Enemies), False stairs.
+
 ## Spent circles all look the same
 
 Once an alchemical circle has been sprung — healing, meteor, slow, snare or portal, and both ends of a portal — it settles into the same ash-grey ring with a dark middle, turning very slowly, with **its own rune still in it**. So a spent plate tells you *that* you have been here and *which* trap it was, and never pretends to still be armed. While a circle is live it keeps its own colour: verdigris, ember, tar, slate, violet.

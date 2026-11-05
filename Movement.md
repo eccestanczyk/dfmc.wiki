@@ -130,6 +130,7 @@ The floor starts buried under drifting smoke. Walk toward a patch and it thins a
 - **On a gamepad:** A descends, B stays. On the town portal's card, A walks you back to Geistburg and B stays.
 - What locks a staircase is **not shown until you stand on it**. Once you have, the condition and its progress sit in the corner, and the moment it is met the game says **Stairs unlocked.** (The All-seeing Eye can tell you without the walk.)
 - On the minimap and the full map the stairs are drawn as stairs: red while they are sealed, green once they are open.
+- **Stairs can lie.** From B4 down a second stairwell may be a sleeping creature that stands up when you step beside it; hit it from two squares away and it vanishes (see [Enemies](Enemies), False stairs).
 
 ## Locked stairs
 - A floor key is **spent at the trapdoor**, not when you find it. Walk onto the stairs — or onto any square touching them — and the key turns, the gate opens and the key is gone.
