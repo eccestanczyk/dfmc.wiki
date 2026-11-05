@@ -1,6 +1,6 @@
 # Reporting bugs
 
-Bugs go from inside the game. The Dungeon is a PC download now and the website no longer runs it, so the button in the game is the way to tell us; it needs the internet only for the moment you press Send.
+Bugs go from inside the game. The Dungeon is a PC download (and an Android app) now and the website no longer runs it, so the button in the game is the way to tell us; it needs the internet only for the moment you press Send.
 
 The **Report a bug** button sits bottom-right, above the Bag. It stays on top of every menu, card and window and it always works — report from wherever you are, without losing what you were doing. While a panel is open it sits in the panel's header, beside Close.
 
@@ -10,7 +10,7 @@ Pick a kind, write what happened, press **Send**. You see "Sent. Thank you." and
 
 You do not have to describe any of this — it is attached for you:
 
-- **Which build you were on**: the PC download (later, Steam), and which page of it — the game or the test bench. (The bench keeps its own save: nothing you do on the practice level — including its 9999 Scrap — touches your game. A lord's floor there, B10, B20 and on, is the lord's real den, still in the bench's own save.)
+- **Which build you were on**: the PC download (later, Steam) or the Android app — a report from the phone is marked `android` — and which page of it — the game or the test bench. (The bench keeps its own save: nothing you do on the practice level — including its 9999 Scrap — touches your game. A lord's floor there, B10, B20 and on, is the lord's real den, still in the bench's own save.)
 - **The test bench is six small floors**, one per kind of thing, each the size of a dungeon floor: B1 Traps · B2 Ground (glyph and trap ground, the Gasping Lung, the Barrow Cairn) · B3 Consumables (with the mines and fuses) · B4 Places (terrain, the standing effigies and totem, the shrines) · B5 Gates (the keys, plates, levers and the locked door) · B6 Loot (gear, remains, currency, an egg, the loot quarries). Three training dummies stand on every one. The stairs walk them in turn. It comes with the download: start the game with a floor's name after it — `HerumonDungeon.exe --bench=consumables` (or `--bench=3`) — or with `--room=traps.spring` to stand right beside one thing (the row's name, a dot, the thing's name). With the game already open, the same command takes the open window there.
 - **Where you were**: floor, gate, your mon and its level and HP, your position, whether auto-walk was running, how many enemies were alive.
 - **How you were playing**: input mode, viewport size, pixel ratio, browser.
