@@ -125,7 +125,7 @@ All three are thrown at a cell within three, like the totem, and stand there **f
 - 2026-09-30 — review fix R12 P4.21-01, R13 P4.16-01/P4.19-01/P4.19-02, F6-53: the Kasha now brings loose gear home, the Anchor stays off quickslots and is one per player wherever it lies, a loadout takes from the bank before it buys, and the Chandler counts only your bag.
 
 What is true of all three:
-- **They need room.** Two cells by two of clear floor, with the cell you aimed at somewhere inside it — aim into a corner and the demon fills the corner. No room for him, and you keep the effigy.
+- **They need room.** Two cells by two of clear floor, with the cell you aimed at somewhere inside it — aim into a corner and the demon fills the corner. No room for him, and you keep the effigy. **While you aim, you see the room he will take:** the four cells he will stand on are drawn as a block around the cell under your pointer, and the block shifts as you move across the floor to stay clear of walls, bodies and the other demons. Where no block fits, none is drawn and the aimed cell's ring turns red — the press will say "No room there".
 - **Not in a room with an enemy in it**, asleep or awake. The smoke will not rise there, and you keep the effigy. A corridor is not a room.
 - **The smith and the shopkeep spend your bank, never the Scrap you are carrying.** The Scrap you carry is still the Kasha's fare if you fall; a permanent upgrade is never bought with it. The Kasha sells nothing; it only carries what you give it home.
 - **Opening one costs you nothing.** It is not a turn — nothing on the floor gets a free move while you shop.

@@ -102,6 +102,7 @@ In the bag, open an item's window and press **Slot** to put it on a quickslot; o
 - Slots 5–12 on the action bar hold items. In the bag, press **Slot** on an item and a window shows all twelve slots — pick where it goes (a taken slot is swapped out). Press the key that then shows on the button to take it off. Keys 5 and 6 are the first row; 7 8 9 0 - = add a second, smaller row of six.
 - A slot keeps its item's icon when you run out — wholly grey and still (a potion stops bubbling) until you carry one again.
 - The item fills its slot; the key sits in the top-left corner and the count in the bottom-right, small, clear of the item itself.
+- Aiming an item that takes more than one cell — the three effigies — draws every cell it will take: the block it stands on is outlined in gold around the cell you aim at, and the ring on that cell turns red where no block fits.
 
 ## Picking things up
 When you walk onto something and take it, a short line names it — with its picture — right above your ability buttons, and fades after a couple of seconds. What a beaten enemy drops is not announced: the pieces lie on the floor where it fell (the Message log key still lists them).
