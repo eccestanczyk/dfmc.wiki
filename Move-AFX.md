@@ -1,7 +1,7 @@
 # Move AFX
 Every ability in Herumon Tower plays a composed sound from the AFX bank: 401 moves at three stages plus the 18 class ultimates, **1221 compositions, 173 distinct clips of the 606 in the bank** (2026-09-24). Nothing is synthesised any more; a move with no composition is silent.
 
-The compositions live in `codex/move_vfx.csv` (columns `AFX_S1`, `AFX_S2`, `AFX_S3`, beside the visual `FX_S*` columns) in the public codex, mirrored onto `moves.csv`; the grammar, budgets and rules are in `codex/AFX_SPEC.md` and the gate is `tools/afx_lint.py`. The client plays them through one Web Audio player; the codex review page <https://eccestanczyk.github.io/dfmc/vfx.html> plays the same thing from the same columns, in sync with the effect, and <https://eccestanczyk.github.io/dfmc/audio.html> plays the bank, the event cues and the music beds.
+The compositions live in `codex/move_vfx.csv` (columns `AFX_S1`, `AFX_S2`, `AFX_S3`, beside the visual `FX_S*` columns) in the public codex, mirrored onto `moves.csv`; the grammar, budgets and rules are in `codex/AFX_SPEC.md` and the gate is `tools/afx_lint.py`. The client plays them through one Web Audio player; the review page `workflow/vfx.html` in the dfmc repo plays the same thing from the same columns, in sync with the effect, and `workflow/audio.html` plays the bank, the event cues and the music beds. Both are served locally from `dfmc/workflow/` (`python -m http.server 8000` in the dfmc checkout, then `http://localhost:8000/workflow/<page>`; team pages left the public codex on 2026-11-03).
 
 ## The bank
 
